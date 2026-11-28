@@ -26,7 +26,7 @@
         ],
         [
           "",
-          "0 - 0",
+          "5 - 3",
           ""
         ]
       ]
@@ -74,6 +74,47 @@
     {
       "kind": "text",
       "text": "Goles"
+    },
+    {
+      "kind": "table",
+      "rows": [
+        [
+          "Gol · 1 - 0",
+          "(5') CARO BARROSO, FRANCISCO ALEJANDRO"
+        ],
+        [
+          "Gol · 2 - 0",
+          "(7') HERRERA GARCIA, LUIS ANGEL"
+        ],
+        [
+          "Gol · 2 - 1",
+          "(9') TOSINA LUQUE, DIEGO"
+        ],
+        [
+          "Gol · 2 - 2",
+          "(10') BERLANGA HIDALGO, DAYRON"
+        ],
+        [
+          "Gol · 3 - 2",
+          "(13') RIOS AIDO, FRANCISCO JOSE"
+        ],
+        [
+          "Gol · 3 - 3",
+          "(15') SANCHEZ PEREZ DE AZPILLA, TOMAS"
+        ],
+        [
+          "Gol en propia puerta · 4 - 3",
+          "(31') GIL CODES, RUBÉN"
+        ],
+        [
+          "Gol · 5 - 3",
+          "(39') RIOS AIDO, FRANCISCO JOSE"
+        ]
+      ]
+    },
+    {
+      "kind": "text",
+      "text": "Gol G. Penalti G. Propia Puerta"
     },
     {
       "kind": "table",
@@ -222,6 +263,35 @@
       ]
     },
     {
+      "kind": "heading",
+      "text": "Tarjetas"
+    },
+    {
+      "kind": "table",
+      "rows": [
+        [
+          "Tarjeta amarilla",
+          "(7') CARRASCO MELGAR, PEDRO"
+        ],
+        [
+          "Tarjeta amarilla",
+          "(18') GARCIA JIMENEZ, MIGUEL"
+        ],
+        [
+          "Tarjeta amarilla",
+          "(34') ROMERO MORENO, SERGIO"
+        ],
+        [
+          "Tarjeta amarilla",
+          "(37') RIOS AIDO, FRANCISCO JOSE"
+        ],
+        [
+          "Tarjeta amarilla",
+          "(38') BAZAN MUÑOZ, JUAN ANTONIO"
+        ]
+      ]
+    },
+    {
       "kind": "text",
       "text": "C.D. CÓRDOBA FUTSAL PATRIMONIO"
     },
@@ -325,6 +395,31 @@
         [
           "",
           "TORRES SALAS, VICENTE ANGEL"
+        ]
+      ]
+    },
+    {
+      "kind": "heading",
+      "text": "Tarjetas"
+    },
+    {
+      "kind": "table",
+      "rows": [
+        [
+          "Tarjeta amarilla",
+          "(1') BERLANGA HIDALGO, DAYRON"
+        ],
+        [
+          "Tarjeta amarilla",
+          "(28') BAJO PAVÉS, CARLOS"
+        ],
+        [
+          "Tarjeta amarilla",
+          "(38') TOSINA LUQUE, DIEGO"
+        ],
+        [
+          "Tarjeta amarilla",
+          "(38') BERLANGA HIDALGO, DAYRON"
         ]
       ]
     }
@@ -515,6 +610,5 @@
   ],
   "id": "2645854",
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2645854",
-  "updated_at": "2026-11-28T18:58:17.578600+00:00",
-  "preview": true
+  "updated_at": "2026-11-28T21:44:06.796942+00:00"
 }

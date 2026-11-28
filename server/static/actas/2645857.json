@@ -26,7 +26,7 @@
         ],
         [
           "",
-          "0 - 0",
+          "3 - 6",
           ""
         ]
       ]
@@ -74,6 +74,51 @@
     {
       "kind": "text",
       "text": "Goles"
+    },
+    {
+      "kind": "table",
+      "rows": [
+        [
+          "Gol · 1 - 0",
+          "(6') MORENO PEREZ, SANTOS"
+        ],
+        [
+          "Gol · 1 - 1",
+          "(10') RODRIGUEZ GUERRA, ALBERTO"
+        ],
+        [
+          "Gol · 1 - 2",
+          "(19') LEPE GARCIA, SERGIO"
+        ],
+        [
+          "Gol en propia puerta · 2 - 2",
+          "(22') LOPEZ HERNANDEZ, JOSE IVAN"
+        ],
+        [
+          "Gol en propia puerta · 2 - 3",
+          "(22') TALHA BARRERO, MOHAMED"
+        ],
+        [
+          "Gol · 2 - 4",
+          "(28') LOPEZ HERNANDEZ, JOSE IVAN"
+        ],
+        [
+          "Gol · 3 - 4",
+          "(31') HIDALGO GIL, EDUARDO"
+        ],
+        [
+          "Gol · 3 - 5",
+          "(38') PRUDENCIO MINCHON, PABLO"
+        ],
+        [
+          "Gol · 3 - 6",
+          "(39') DEL VALLE MALDONADO, JUAN MANUEL"
+        ]
+      ]
+    },
+    {
+      "kind": "text",
+      "text": "Gol G. Penalti G. Propia Puerta"
     },
     {
       "kind": "table",
@@ -208,6 +253,35 @@
         [
           "",
           "DEL VALLE CRUZADO, FRANCISCO JOSE"
+        ]
+      ]
+    },
+    {
+      "kind": "heading",
+      "text": "Tarjetas"
+    },
+    {
+      "kind": "table",
+      "rows": [
+        [
+          "Tarjeta amarilla",
+          "(10') HIDALGO GIL, EDUARDO"
+        ],
+        [
+          "Tarjeta amarilla",
+          "(11') PEREZ GARRIDO, IVAN"
+        ],
+        [
+          "Tarjeta amarilla",
+          "(33') RODRIGUEZ ROMERO, JUAN"
+        ],
+        [
+          "Tarjeta amarilla",
+          "(35') BENITEZ GIL, DANIEL"
+        ],
+        [
+          "Tarjeta roja",
+          "(39') BENITEZ GIL, DANIEL"
         ]
       ]
     },
@@ -515,6 +589,5 @@
   ],
   "id": "2645857",
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2645857",
-  "updated_at": "2026-11-28T18:58:17.578600+00:00",
-  "preview": true
+  "updated_at": "2026-11-28T21:44:06.796942+00:00"
 }
