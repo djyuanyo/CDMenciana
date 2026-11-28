@@ -514,13 +514,13 @@
       "date": "2026-11-28",
       "time": "18:45",
       "venue": "Carcabuey - PABELLON MUNICIPAL",
-      "state": "Programado",
-      "played": false,
-      "home_score": null,
-      "away_score": null,
+      "state": "Finalizado",
+      "played": true,
+      "home_score": 6,
+      "away_score": 3,
       "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=49113015&CodGrupo=49113036&CodTemporada=22&CodJornada=7",
       "date_provisional": false,
-      "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPrevio?cod_primaria=1000120&CodActa=2718141",
+      "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2718141&cod_acta=2718141",
       "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=24274894",
       "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=484315"
     },
@@ -574,14 +574,15 @@
       "date": "2026-12-13",
       "time": "",
       "venue": "Carcabuey - PABELLON MUNICIPAL",
-      "state": "Fecha de jornada",
+      "state": "Programado",
       "played": false,
       "home_score": null,
       "away_score": null,
       "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=49113015&CodGrupo=49113036&CodTemporada=22&CodJornada=8",
       "date_provisional": false,
       "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=24274894",
-      "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=433515"
+      "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=433515",
+      "acta_url": ""
     },
     {
       "id": "49113036-8-2",
@@ -593,14 +594,15 @@
       "date": "2026-12-13",
       "time": "",
       "venue": "Palenciana - PABELLÓN MUNICIPAL LEANDRO RUIZ VELASCO",
-      "state": "Fecha de jornada",
+      "state": "Programado",
       "played": false,
       "home_score": null,
       "away_score": null,
       "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=49113015&CodGrupo=49113036&CodTemporada=22&CodJornada=8",
       "date_provisional": false,
       "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=35668504",
-      "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=484315"
+      "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=484315",
+      "acta_url": ""
     },
     {
       "id": "49113036-8-3",
@@ -612,14 +614,15 @@
       "date": "2026-12-13",
       "time": "",
       "venue": "Montemayor - POLIDEPORTIVO MUNICIPAL DE MONTEMAYOR",
-      "state": "Fecha de jornada",
+      "state": "Programado",
       "played": false,
       "home_score": null,
       "away_score": null,
       "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=49113015&CodGrupo=49113036&CodTemporada=22&CodJornada=8",
       "date_provisional": false,
       "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=48774334",
-      "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=40276261"
+      "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=40276261",
+      "acta_url": ""
     },
     {
       "id": "49113036-8",
@@ -631,14 +634,15 @@
       "date": "2026-12-13",
       "time": "",
       "venue": "Luque - PABELLON MUNICIPAL DEPORTES",
-      "state": "Fecha de jornada",
+      "state": "Programado",
       "played": false,
       "home_score": null,
       "away_score": null,
       "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=49113015&CodGrupo=49113036&CodTemporada=22&CodJornada=8",
       "date_provisional": false,
       "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=35246659",
-      "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=48536795"
+      "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=48536795",
+      "acta_url": ""
     },
     {
       "id": "49113036-9",
@@ -1100,6 +1104,22 @@
   "results_status": "verified",
   "scorers": [
     {
+      "name": "GARCIA MARIN, ALFONSO",
+      "team": "C.D. CARCABUEY",
+      "played": 7,
+      "goals": 8,
+      "penalties": 0,
+      "average": 1.1429
+    },
+    {
+      "name": "SANTAELLA GOMEZ, JOSE ANTONIO",
+      "team": "C.D. MIRAGENIL F.S. NOLITO'S",
+      "played": 7,
+      "goals": 7,
+      "penalties": 0,
+      "average": 1.0
+    },
+    {
       "name": "CASTRO VERA, MANUEL",
       "team": "C.D. EGA FUTSAL",
       "played": 5,
@@ -1109,14 +1129,6 @@
     },
     {
       "name": "LEON ALCAIDE, CRISTIAN",
-      "team": "C.D. MIRAGENIL F.S. NOLITO'S",
-      "played": 5,
-      "goals": 6,
-      "penalties": 0,
-      "average": 1.2
-    },
-    {
-      "name": "SANTAELLA GOMEZ, JOSE ANTONIO",
       "team": "C.D. MIRAGENIL F.S. NOLITO'S",
       "played": 6,
       "goals": 6,
@@ -1140,14 +1152,6 @@
       "average": 1.25
     },
     {
-      "name": "PINO AGUILAR, PABLO",
-      "team": "C.D. MIRAGENIL F.S. NOLITO'S",
-      "played": 5,
-      "goals": 5,
-      "penalties": 2,
-      "average": 1.0
-    },
-    {
       "name": "CABRERA ROLDAN, RAFAEL",
       "team": "C.D. EGA FUTSAL",
       "played": 6,
@@ -1156,11 +1160,11 @@
       "average": 0.8333
     },
     {
-      "name": "GARCIA MARIN, ALFONSO",
-      "team": "C.D. CARCABUEY",
+      "name": "PINO AGUILAR, PABLO",
+      "team": "C.D. MIRAGENIL F.S. NOLITO'S",
       "played": 6,
       "goals": 5,
-      "penalties": 0,
+      "penalties": 2,
       "average": 0.8333
     },
     {
@@ -1170,6 +1174,14 @@
       "goals": 5,
       "penalties": 0,
       "average": 0.8333
+    },
+    {
+      "name": "LOPEZ CHAVARINO, SERGIO",
+      "team": "C.D. CARCABUEY",
+      "played": 7,
+      "goals": 5,
+      "penalties": 0,
+      "average": 0.7143
     },
     {
       "name": "ACERO FLORES, MARIO",
@@ -1188,8 +1200,8 @@
       "average": 0.8
     },
     {
-      "name": "LOPEZ CHAVARINO, SERGIO",
-      "team": "C.D. CARCABUEY",
+      "name": "HURTADO MOLINA, CRISTOBAL",
+      "team": "C.D. ASOC. JUVENIL PALENCIANA",
       "played": 6,
       "goals": 4,
       "penalties": 0,
@@ -1204,20 +1216,12 @@
       "average": 0.6667
     },
     {
-      "name": "HURTADO MOLINA, CRISTOBAL",
-      "team": "C.D. ASOC. JUVENIL PALENCIANA",
-      "played": 6,
+      "name": "LOPEZ CHAVARINO, ENRIQUE",
+      "team": "C.D. CARCABUEY",
+      "played": 7,
       "goals": 4,
       "penalties": 0,
-      "average": 0.6667
-    },
-    {
-      "name": "SANCHEZ CASTRO, DANIEL",
-      "team": "C.D. CARCABUEY",
-      "played": 3,
-      "goals": 3,
-      "penalties": 0,
-      "average": 1.0
+      "average": 0.5714
     },
     {
       "name": "TORREBLANCA SOLIS, CRISTIAN",
@@ -1226,6 +1230,14 @@
       "goals": 3,
       "penalties": 0,
       "average": 1.0
+    },
+    {
+      "name": "SANCHEZ CASTRO, DANIEL",
+      "team": "C.D. CARCABUEY",
+      "played": 4,
+      "goals": 3,
+      "penalties": 0,
+      "average": 0.75
     },
     {
       "name": "BERGILLOS PORRAS, ALBERTO",
@@ -1244,8 +1256,16 @@
       "average": 0.6
     },
     {
-      "name": "LOPEZ CHAVARINO, ENRIQUE",
-      "team": "C.D. CARCABUEY",
+      "name": "CABELLO MORON, ALVARO",
+      "team": "C.D. MIRAGENIL F.S. NOLITO'S",
+      "played": 6,
+      "goals": 3,
+      "penalties": 0,
+      "average": 0.5
+    },
+    {
+      "name": "PACHECO ESCOBAR, FRANCISCO ANTONIO",
+      "team": "C.D. VILLA DE BENAMEJI",
       "played": 6,
       "goals": 3,
       "penalties": 0,
@@ -1262,18 +1282,10 @@
     {
       "name": "MILLAN MUÑOZ, ALEJANDRO",
       "team": "C.D. MIRAGENIL F.S. NOLITO'S",
-      "played": 6,
+      "played": 7,
       "goals": 3,
       "penalties": 0,
-      "average": 0.5
-    },
-    {
-      "name": "PACHECO ESCOBAR, FRANCISCO ANTONIO",
-      "team": "C.D. VILLA DE BENAMEJI",
-      "played": 6,
-      "goals": 3,
-      "penalties": 0,
-      "average": 0.5
+      "average": 0.4286
     },
     {
       "name": "RUEDA MORALES, FRANCISCO JAVIER",
@@ -1284,8 +1296,8 @@
       "average": 1.0
     },
     {
-      "name": "SOTO CORTES, RAMON",
-      "team": "C.D. MIRAGENIL F.S. NOLITO'S",
+      "name": "ORELLANA ARIZA, JUAN FRANCISCO",
+      "team": "C.D. ASOC. JUVENIL PALENCIANA",
       "played": 3,
       "goals": 2,
       "penalties": 0,
@@ -1308,14 +1320,6 @@
       "average": 0.6667
     },
     {
-      "name": "ORELLANA ARIZA, JUAN FRANCISCO",
-      "team": "C.D. ASOC. JUVENIL PALENCIANA",
-      "played": 3,
-      "goals": 2,
-      "penalties": 0,
-      "average": 0.6667
-    },
-    {
       "name": "ARCE CID, CARLOS",
       "team": "C.D. MONTILLA FUTSAL",
       "played": 4,
@@ -1324,16 +1328,24 @@
       "average": 0.5
     },
     {
-      "name": "CONTRERAS GOMEZ, DAVID",
-      "team": "C.D. APAGA Y VAMONOS",
+      "name": "SOTO CORTES, RAMON",
+      "team": "C.D. MIRAGENIL F.S. NOLITO'S",
+      "played": 4,
+      "goals": 2,
+      "penalties": 0,
+      "average": 0.5
+    },
+    {
+      "name": "PULIDO MORAL, JOSÉ MARÍA",
+      "team": "C.D. CARCABUEY",
       "played": 5,
       "goals": 2,
       "penalties": 0,
       "average": 0.4
     },
     {
-      "name": "PULIDO CUENCA, MARIO",
-      "team": "C.D. MONTILLA FUTSAL",
+      "name": "CONTRERAS GOMEZ, DAVID",
+      "team": "C.D. APAGA Y VAMONOS",
       "played": 5,
       "goals": 2,
       "penalties": 0,
@@ -1348,16 +1360,8 @@
       "average": 0.4
     },
     {
-      "name": "PULIDO MORAL, JOSÉ MARÍA",
-      "team": "C.D. CARCABUEY",
-      "played": 5,
-      "goals": 2,
-      "penalties": 0,
-      "average": 0.4
-    },
-    {
-      "name": "CABELLO MORON, ALVARO",
-      "team": "C.D. MIRAGENIL F.S. NOLITO'S",
+      "name": "PULIDO CUENCA, MARIO",
+      "team": "C.D. MONTILLA FUTSAL",
       "played": 5,
       "goals": 2,
       "penalties": 0,
@@ -1366,10 +1370,10 @@
     {
       "name": "QUERO LUQUE, RUBEN",
       "team": "C.D. MIRAGENIL F.S. NOLITO'S",
-      "played": 5,
+      "played": 6,
       "goals": 2,
       "penalties": 0,
-      "average": 0.4
+      "average": 0.3333
     },
     {
       "name": "RUZ BUJALANCE, FRANCISCO JOSE",
@@ -1378,6 +1382,22 @@
       "goals": 2,
       "penalties": 0,
       "average": 0.3333
+    },
+    {
+      "name": "ROPERO LUQUE, ANTONIO",
+      "team": "C.D. CARCABUEY",
+      "played": 6,
+      "goals": 2,
+      "penalties": 0,
+      "average": 0.3333
+    },
+    {
+      "name": "LARA GARCIA, JUAN FRANCISCO",
+      "team": "C.D. VILLA DE BENAMEJI",
+      "played": 7,
+      "goals": 2,
+      "penalties": 0,
+      "average": 0.2857
     },
     {
       "name": "LARA SEVILLA, JOSE DAVID",
@@ -1396,16 +1416,8 @@
       "average": 0.2857
     },
     {
-      "name": "LARA GARCIA, JUAN FRANCISCO",
-      "team": "C.D. VILLA DE BENAMEJI",
-      "played": 7,
-      "goals": 2,
-      "penalties": 0,
-      "average": 0.2857
-    },
-    {
-      "name": "OSUNA PRIETO, ISMAEL",
-      "team": "C.D. VILLA DE BENAMEJI",
+      "name": "LEON PEREZ, RUBEN",
+      "team": "C.D. FUTBOL SALA LUQUE",
       "played": 2,
       "goals": 1,
       "penalties": 0,
@@ -1413,6 +1425,22 @@
     },
     {
       "name": "ACERO FLORES, ADRIAN",
+      "team": "C.D. VILLA DE BENAMEJI",
+      "played": 2,
+      "goals": 1,
+      "penalties": 0,
+      "average": 0.5
+    },
+    {
+      "name": "CARRILLO LUNA, FERNANDO",
+      "team": "C.D. APAGA Y VAMONOS",
+      "played": 2,
+      "goals": 1,
+      "penalties": 0,
+      "average": 0.5
+    },
+    {
+      "name": "OSUNA PRIETO, ISMAEL",
       "team": "C.D. VILLA DE BENAMEJI",
       "played": 2,
       "goals": 1,
@@ -1428,32 +1456,24 @@
       "average": 0.5
     },
     {
-      "name": "CASTILLA TRUJILLO, JUAN CARLOS",
-      "team": "C.D. MIRAGENIL F.S. NOLITO'S",
-      "played": 2,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.5
-    },
-    {
-      "name": "CARRILLO LUNA, FERNANDO",
-      "team": "C.D. APAGA Y VAMONOS",
-      "played": 2,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.5
-    },
-    {
-      "name": "LEON PEREZ, RUBEN",
-      "team": "C.D. FUTBOL SALA LUQUE",
-      "played": 2,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.5
-    },
-    {
       "name": "MEMBIELA GARCIA, JORGE",
       "team": "C.D. MIRAGENIL F.S. NOLITO'S",
+      "played": 3,
+      "goals": 1,
+      "penalties": 0,
+      "average": 0.3333
+    },
+    {
+      "name": "CASTILLA TRUJILLO, JUAN CARLOS",
+      "team": "C.D. MIRAGENIL F.S. NOLITO'S",
+      "played": 3,
+      "goals": 1,
+      "penalties": 0,
+      "average": 0.3333
+    },
+    {
+      "name": "MORALES MUÑOZ, JUAN CARLOS",
+      "team": "C.D. EGA FUTSAL",
       "played": 3,
       "goals": 1,
       "penalties": 0,
@@ -1470,18 +1490,26 @@
     {
       "name": "DOMINGUEZ POYATO, FRANCISCO MANUEL",
       "team": "C.D. MIRAGENIL F.S. NOLITO'S",
-      "played": 3,
+      "played": 4,
       "goals": 1,
       "penalties": 0,
-      "average": 0.3333
+      "average": 0.25
     },
     {
-      "name": "MORALES MUÑOZ, JUAN CARLOS",
-      "team": "C.D. EGA FUTSAL",
-      "played": 3,
+      "name": "GOMEZ CUBERO, DANIEL",
+      "team": "C.D. APAGA Y VAMONOS",
+      "played": 4,
       "goals": 1,
       "penalties": 0,
-      "average": 0.3333
+      "average": 0.25
+    },
+    {
+      "name": "CUMPLIDO MESA, MIGUEL",
+      "team": "C.D. EGA FUTSAL",
+      "played": 4,
+      "goals": 1,
+      "penalties": 0,
+      "average": 0.25
     },
     {
       "name": "GAMIZ FERNANDEZ, FRANCISCO",
@@ -1492,7 +1520,7 @@
       "average": 0.25
     },
     {
-      "name": "CUMPLIDO MESA, MIGUEL",
+      "name": "LUQUE JIMENEZ, JACOB LUIS",
       "team": "C.D. EGA FUTSAL",
       "played": 4,
       "goals": 1,
@@ -1508,24 +1536,8 @@
       "average": 0.25
     },
     {
-      "name": "LUQUE JIMENEZ, JACOB LUIS",
-      "team": "C.D. EGA FUTSAL",
-      "played": 4,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.25
-    },
-    {
-      "name": "GOMEZ CUBERO, DANIEL",
+      "name": "BONILLA BONILLA, RAFAEL",
       "team": "C.D. APAGA Y VAMONOS",
-      "played": 4,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.25
-    },
-    {
-      "name": "BRAVO LOPEZ, NACHO",
-      "team": "C.D. FUTBOL SALA LUQUE",
       "played": 5,
       "goals": 1,
       "penalties": 0,
@@ -1540,24 +1552,8 @@
       "average": 0.2
     },
     {
-      "name": "BONILLA BONILLA, RAFAEL",
-      "team": "C.D. APAGA Y VAMONOS",
-      "played": 5,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.2
-    },
-    {
       "name": "CASADO RUZ, RAFAEL",
       "team": "C.D. MONTILLA FUTSAL",
-      "played": 5,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.2
-    },
-    {
-      "name": "ROPERO LUQUE, ANTONIO",
-      "team": "C.D. CARCABUEY",
       "played": 5,
       "goals": 1,
       "penalties": 0,
@@ -1572,12 +1568,12 @@
       "average": 0.2
     },
     {
-      "name": "ESQUIVEL FERNANDEZ, MARCELO",
-      "team": "C.D. MONTILLA FUTSAL",
-      "played": 6,
+      "name": "BRAVO LOPEZ, NACHO",
+      "team": "C.D. FUTBOL SALA LUQUE",
+      "played": 5,
       "goals": 1,
       "penalties": 0,
-      "average": 0.1667
+      "average": 0.2
     },
     {
       "name": "RAMIREZ REINA, JOSE",
@@ -1604,6 +1600,30 @@
       "average": 0.1667
     },
     {
+      "name": "ESQUIVEL FERNANDEZ, MARCELO",
+      "team": "C.D. MONTILLA FUTSAL",
+      "played": 6,
+      "goals": 1,
+      "penalties": 0,
+      "average": 0.1667
+    },
+    {
+      "name": "GARCIA CASADO, JAIME",
+      "team": "C.D. VILLA DE BENAMEJI",
+      "played": 7,
+      "goals": 1,
+      "penalties": 0,
+      "average": 0.1429
+    },
+    {
+      "name": "MOLERO ARJONA, JUAN BAUTISTA",
+      "team": "C.D. VILLA DE BENAMEJI",
+      "played": 7,
+      "goals": 1,
+      "penalties": 0,
+      "average": 0.1429
+    },
+    {
       "name": "JIMENEZ ROMERO, CARLOS",
       "team": "C.D. APAGA Y VAMONOS",
       "played": 7,
@@ -1620,16 +1640,8 @@
       "average": 0.1429
     },
     {
-      "name": "GARCIA CASADO, JAIME",
-      "team": "C.D. VILLA DE BENAMEJI",
-      "played": 7,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.1429
-    },
-    {
-      "name": "MOLERO ARJONA, JUAN BAUTISTA",
-      "team": "C.D. VILLA DE BENAMEJI",
+      "name": "BAENA PEREZ, SAMUEL",
+      "team": "C.D. MIRAGENIL F.S. NOLITO'S",
       "played": 7,
       "goals": 1,
       "penalties": 0,
@@ -2884,7 +2896,7 @@
   "season": "2026-2027",
   "team": "C.D. APAGA Y VAMONOS",
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=49113015&CodGrupo=49113036&CodTemporada=22",
-  "updated_at": "2026-11-28T18:57:22.614760+00:00",
+  "updated_at": "2026-11-28T21:43:13.291515+00:00",
   "rounds": [
     1,
     2,
@@ -3053,14 +3065,15 @@
       "date": "2026-12-13",
       "time": "",
       "venue": "Luque - PABELLON MUNICIPAL DEPORTES",
-      "state": "Fecha de jornada",
+      "state": "Programado",
       "played": false,
       "home_score": null,
       "away_score": null,
       "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=49113015&CodGrupo=49113036&CodTemporada=22&CodJornada=8",
       "date_provisional": false,
       "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=35246659",
-      "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=48536795"
+      "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=48536795",
+      "acta_url": ""
     },
     {
       "id": "49113036-9",
@@ -3180,6 +3193,21 @@
   "standings": [
     {
       "position": 1,
+      "team": "C.D. CARCABUEY",
+      "points": 17,
+      "played": 7,
+      "won": 5,
+      "drawn": 2,
+      "lost": 0,
+      "gf": 26,
+      "ga": 9,
+      "gd": 17,
+      "form": "G G E E G",
+      "sanction": 0,
+      "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000824812_descarga.jpeg"
+    },
+    {
+      "position": 2,
       "team": "C.D. EGA FUTSAL",
       "points": 14,
       "played": 6,
@@ -3194,32 +3222,17 @@
       "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001587127_Escudo_egafutsal.png"
     },
     {
-      "position": 2,
-      "team": "C.D. CARCABUEY",
-      "points": 14,
-      "played": 6,
-      "won": 4,
-      "drawn": 2,
-      "lost": 0,
-      "gf": 20,
-      "ga": 6,
-      "gd": 14,
-      "form": "G G G E E",
-      "sanction": 0,
-      "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000824812_descarga.jpeg"
-    },
-    {
       "position": 3,
       "team": "C.D. MIRAGENIL F.S. NOLITO'S",
       "points": 12,
-      "played": 6,
+      "played": 7,
       "won": 4,
       "drawn": 0,
-      "lost": 2,
-      "gf": 30,
-      "ga": 25,
-      "gd": 5,
-      "form": "G G P G P",
+      "lost": 3,
+      "gf": 33,
+      "ga": 31,
+      "gd": 2,
+      "form": "G P G P P",
       "sanction": 0,
       "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000333205_ESCUDO_MIRAGENIL_3.jpg"
     },
@@ -3343,7 +3356,7 @@
     }
   ],
   "staff_source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=48536795",
-  "staff_updated_at": "2026-11-28T18:57:23.525797+00:00",
+  "staff_updated_at": "2026-11-28T21:43:14.250385+00:00",
   "staff_status": "verified",
   "details_status": "verified"
 }

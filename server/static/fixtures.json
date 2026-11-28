@@ -1853,13 +1853,13 @@
       "date": "2026-11-28",
       "time": "19:30",
       "venue": "VILLALBA DE ALCOR, PABELLON MPAL.",
-      "state": "Programado",
-      "played": false,
-      "home_score": null,
-      "away_score": null,
+      "state": "Finalizado",
+      "played": true,
+      "home_score": 3,
+      "away_score": 6,
       "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=48466108&CodGrupo=48466109&CodTemporada=22&CodJornada=12",
       "date_provisional": false,
-      "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPrevio?cod_primaria=1000120&CodActa=2645857",
+      "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2645857&cod_acta=2645857",
       "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=625715",
       "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=613617"
     },
@@ -1873,13 +1873,13 @@
       "date": "2026-11-28",
       "time": "20:00",
       "venue": "Alcalá De Los Gazules - PICO DEL CAMPO PABELLON POLIDEPORTIVO",
-      "state": "Programado",
-      "played": false,
-      "home_score": null,
-      "away_score": null,
+      "state": "Finalizado",
+      "played": true,
+      "home_score": 5,
+      "away_score": 3,
       "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=48466108&CodGrupo=48466109&CodTemporada=22&CodJornada=12",
       "date_provisional": false,
-      "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPrevio?cod_primaria=1000120&CodActa=2645854",
+      "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2645854&cod_acta=2645854",
       "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=328819",
       "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=12931043"
     },
@@ -4583,10 +4583,10 @@
     {
       "name": "BERLANGA HIDALGO, DAYRON",
       "team": "C.D. CÓRDOBA FUTSAL PATRIMONIO",
-      "played": 11,
-      "goals": 16,
+      "played": 12,
+      "goals": 17,
       "penalties": 0,
-      "average": 1.4545
+      "average": 1.4167
     },
     {
       "name": "CARICOL MARQUEZ, DAVID",
@@ -4613,6 +4613,14 @@
       "average": 1.3
     },
     {
+      "name": "HERRERA GARCIA, LUIS ANGEL",
+      "team": "U.D. ALCHOYANO",
+      "played": 11,
+      "goals": 13,
+      "penalties": 0,
+      "average": 1.1818
+    },
+    {
       "name": "LEÑA FERNÁNDEZ, SAMUEL",
       "team": "C.D. DECORSENECA",
       "played": 11,
@@ -4629,8 +4637,8 @@
       "average": 1.3333
     },
     {
-      "name": "HERRERA GARCIA, LUIS ANGEL",
-      "team": "U.D. ALCHOYANO",
+      "name": "MORENO PEREZ, SANTOS",
+      "team": "C.D. VILLALBA F.S.",
       "played": 10,
       "goals": 12,
       "penalties": 0,
@@ -4653,12 +4661,12 @@
       "average": 1.2222
     },
     {
-      "name": "MORENO PEREZ, SANTOS",
-      "team": "C.D. VILLALBA F.S.",
-      "played": 9,
-      "goals": 11,
+      "name": "RODRIGUEZ GUERRA, ALBERTO",
+      "team": "C.D. LA PALMA F.S. SMURFIT WESTROCK",
+      "played": 8,
+      "goals": 10,
       "penalties": 0,
-      "average": 1.2222
+      "average": 1.25
     },
     {
       "name": "ORTIZ DE GALISTEO TORTI, JUAN CARLOS",
@@ -4679,18 +4687,10 @@
     {
       "name": "MUÑOZ LARIOS, MARCOS JOSE",
       "team": "C.D. CÓRDOBA FUTSAL PATRIMONIO",
-      "played": 10,
+      "played": 11,
       "goals": 10,
       "penalties": 0,
-      "average": 1.0
-    },
-    {
-      "name": "RODRIGUEZ GUERRA, ALBERTO",
-      "team": "C.D. LA PALMA F.S. SMURFIT WESTROCK",
-      "played": 7,
-      "goals": 9,
-      "penalties": 0,
-      "average": 1.2857
+      "average": 0.9091
     },
     {
       "name": "MOYANO PULIDO, ANTONIO JESUS",
@@ -4711,10 +4711,10 @@
     {
       "name": "WARSCHKE ACERO, GONZALO",
       "team": "C.D. LA PALMA F.S. SMURFIT WESTROCK",
-      "played": 10,
+      "played": 11,
       "goals": 9,
       "penalties": 0,
-      "average": 0.9
+      "average": 0.8182
     },
     {
       "name": "MATEO RODRIGUEZ, FRANCISCO",
@@ -4725,12 +4725,20 @@
       "average": 1.1429
     },
     {
-      "name": "CORTABARRA CASTELLON, AGUSTIN",
-      "team": "U.D. ALCHOYANO",
-      "played": 7,
+      "name": "TOSINA LUQUE, DIEGO",
+      "team": "C.D. CÓRDOBA FUTSAL PATRIMONIO",
+      "played": 8,
       "goals": 8,
       "penalties": 0,
-      "average": 1.1429
+      "average": 1.0
+    },
+    {
+      "name": "CORTABARRA CASTELLON, AGUSTIN",
+      "team": "U.D. ALCHOYANO",
+      "played": 8,
+      "goals": 8,
+      "penalties": 0,
+      "average": 1.0
     },
     {
       "name": "CALLERO ORTIZ, SERGIO",
@@ -4751,10 +4759,10 @@
     {
       "name": "ZAFRA SANCHEZ, MANUEL",
       "team": "C.D. CÓRDOBA FUTSAL PATRIMONIO",
-      "played": 10,
+      "played": 11,
       "goals": 8,
       "penalties": 0,
-      "average": 0.8
+      "average": 0.7273
     },
     {
       "name": "ALVAREZ BENITEZ, DAVID",
@@ -4773,20 +4781,20 @@
       "average": 1.1667
     },
     {
-      "name": "TOSINA LUQUE, DIEGO",
-      "team": "C.D. CÓRDOBA FUTSAL PATRIMONIO",
-      "played": 7,
-      "goals": 7,
-      "penalties": 0,
-      "average": 1.0
-    },
-    {
       "name": "GUIJARRO VALLES, RAFAEL",
       "team": "CIRCULO MERCANTIL E INDUSTRIAL",
       "played": 7,
       "goals": 7,
       "penalties": 0,
       "average": 1.0
+    },
+    {
+      "name": "LOPEZ HERNANDEZ, JOSE IVAN",
+      "team": "C.D. LA PALMA F.S. SMURFIT WESTROCK",
+      "played": 8,
+      "goals": 7,
+      "penalties": 0,
+      "average": 0.875
     },
     {
       "name": "BORJAS LOZANO, RAFAEL",
@@ -4811,14 +4819,6 @@
       "goals": 6,
       "penalties": 0,
       "average": 1.0
-    },
-    {
-      "name": "LOPEZ HERNANDEZ, JOSE IVAN",
-      "team": "C.D. LA PALMA F.S. SMURFIT WESTROCK",
-      "played": 7,
-      "goals": 6,
-      "penalties": 0,
-      "average": 0.8571
     },
     {
       "name": "SUAZO TORRES, ALEJANDRO",
@@ -4861,16 +4861,16 @@
       "average": 0.6667
     },
     {
-      "name": "CARRILLO RUBIO, ANTONIO JESUS",
-      "team": "C.D. APAGA Y VAMONOS RAVI OBRAS & SERVICIOS",
+      "name": "RIOS AIDO, FRANCISCO JOSE",
+      "team": "U.D. ALCHOYANO",
       "played": 10,
       "goals": 6,
       "penalties": 0,
       "average": 0.6
     },
     {
-      "name": "RODRIGUEZ SOTILLO, RUBÉN",
-      "team": "C.D. CÓRDOBA FUTSAL PATRIMONIO",
+      "name": "CARRILLO RUBIO, ANTONIO JESUS",
+      "team": "C.D. APAGA Y VAMONOS RAVI OBRAS & SERVICIOS",
       "played": 10,
       "goals": 6,
       "penalties": 0,
@@ -4887,6 +4887,14 @@
     {
       "name": "RUIZ PALOMINO, PABLO",
       "team": "HAMAR CLUB DEPORTIVO GSPORT CIUDAD INMOBILIARIA",
+      "played": 11,
+      "goals": 6,
+      "penalties": 0,
+      "average": 0.5455
+    },
+    {
+      "name": "RODRIGUEZ SOTILLO, RUBÉN",
+      "team": "C.D. CÓRDOBA FUTSAL PATRIMONIO",
       "played": 11,
       "goals": 6,
       "penalties": 0,
@@ -4925,14 +4933,6 @@
       "average": 0.7143
     },
     {
-      "name": "ROMERO MORENO, SERGIO",
-      "team": "U.D. ALCHOYANO",
-      "played": 7,
-      "goals": 5,
-      "penalties": 0,
-      "average": 0.7143
-    },
-    {
       "name": "SAUCES JIMENEZ, RAFAEL",
       "team": "C.D. SANTAELLA 2010",
       "played": 8,
@@ -4943,6 +4943,22 @@
     {
       "name": "BAQUERO BEGINES, ALEJANDRO",
       "team": "HAMAR CLUB DEPORTIVO GSPORT CIUDAD INMOBILIARIA",
+      "played": 8,
+      "goals": 5,
+      "penalties": 0,
+      "average": 0.625
+    },
+    {
+      "name": "ROMERO MORENO, SERGIO",
+      "team": "U.D. ALCHOYANO",
+      "played": 8,
+      "goals": 5,
+      "penalties": 0,
+      "average": 0.625
+    },
+    {
+      "name": "PRUDENCIO MINCHON, PABLO",
+      "team": "C.D. LA PALMA F.S. SMURFIT WESTROCK",
       "played": 8,
       "goals": 5,
       "penalties": 0,
@@ -4965,20 +4981,28 @@
       "average": 0.5556
     },
     {
-      "name": "BAJO PAVÉS, CARLOS",
-      "team": "C.D. CÓRDOBA FUTSAL PATRIMONIO",
-      "played": 9,
-      "goals": 5,
-      "penalties": 0,
-      "average": 0.5556
-    },
-    {
       "name": "CALDERON LOZADA, GUILLERMO",
       "team": "C.D. DEPORTE Y OCIO (ADYO)",
       "played": 9,
       "goals": 5,
       "penalties": 0,
       "average": 0.5556
+    },
+    {
+      "name": "SANCHEZ PEREZ DE AZPILLA, TOMAS",
+      "team": "C.D. CÓRDOBA FUTSAL PATRIMONIO",
+      "played": 10,
+      "goals": 5,
+      "penalties": 0,
+      "average": 0.5
+    },
+    {
+      "name": "BAJO PAVÉS, CARLOS",
+      "team": "C.D. CÓRDOBA FUTSAL PATRIMONIO",
+      "played": 10,
+      "goals": 5,
+      "penalties": 0,
+      "average": 0.5
     },
     {
       "name": "LAINEZ TAPIA, ANTONIO",
@@ -5045,14 +5069,6 @@
       "average": 0.5714
     },
     {
-      "name": "PRUDENCIO MINCHON, PABLO",
-      "team": "C.D. LA PALMA F.S. SMURFIT WESTROCK",
-      "played": 7,
-      "goals": 4,
-      "penalties": 0,
-      "average": 0.5714
-    },
-    {
       "name": "GALLEGO FERNANDEZ, DIEGO",
       "team": "C.D. ISLEÑO SAN FERNANDO F.S.",
       "played": 8,
@@ -5077,40 +5093,8 @@
       "average": 0.5
     },
     {
-      "name": "RODRIGUEZ ROMERO, JUAN",
-      "team": "C.D. VILLALBA F.S.",
-      "played": 8,
-      "goals": 4,
-      "penalties": 0,
-      "average": 0.5
-    },
-    {
-      "name": "PEREZ GARRIDO, IVAN",
-      "team": "C.D. VILLALBA F.S.",
-      "played": 8,
-      "goals": 4,
-      "penalties": 0,
-      "average": 0.5
-    },
-    {
-      "name": "RIOS AIDO, FRANCISCO JOSE",
-      "team": "U.D. ALCHOYANO",
-      "played": 9,
-      "goals": 4,
-      "penalties": 0,
-      "average": 0.4444
-    },
-    {
       "name": "BORRALLO LOPEZ, CARLOS",
       "team": "C.D. APAGA Y VAMONOS RAVI OBRAS & SERVICIOS",
-      "played": 9,
-      "goals": 4,
-      "penalties": 0,
-      "average": 0.4444
-    },
-    {
-      "name": "SANCHEZ PEREZ DE AZPILLA, TOMAS",
-      "team": "C.D. CÓRDOBA FUTSAL PATRIMONIO",
       "played": 9,
       "goals": 4,
       "penalties": 0,
@@ -5125,8 +5109,24 @@
       "average": 0.4444
     },
     {
+      "name": "RODRIGUEZ ROMERO, JUAN",
+      "team": "C.D. VILLALBA F.S.",
+      "played": 9,
+      "goals": 4,
+      "penalties": 0,
+      "average": 0.4444
+    },
+    {
       "name": "JULIAN PAEZ, SERGIO",
       "team": "C.D. UNION DEPORTIVA LOS AMIGOS",
+      "played": 9,
+      "goals": 4,
+      "penalties": 0,
+      "average": 0.4444
+    },
+    {
+      "name": "PEREZ GARRIDO, IVAN",
+      "team": "C.D. VILLALBA F.S.",
       "played": 9,
       "goals": 4,
       "penalties": 0,
@@ -5181,22 +5181,6 @@
       "average": 0.75
     },
     {
-      "name": "VAZQUEZ ALVAREZ, MARCOS",
-      "team": "U.D. ALCHOYANO",
-      "played": 5,
-      "goals": 3,
-      "penalties": 0,
-      "average": 0.6
-    },
-    {
-      "name": "RGUIGUE MEKLAA, SOUFIANE",
-      "team": "C.D. LA PALMA F.S. SMURFIT WESTROCK",
-      "played": 6,
-      "goals": 3,
-      "penalties": 0,
-      "average": 0.5
-    },
-    {
       "name": "CAMPAÑA POZO, FRANCISCO JAVIER",
       "team": "C.D. SANTAELLA 2010",
       "played": 6,
@@ -5205,24 +5189,24 @@
       "average": 0.5
     },
     {
-      "name": "BENITEZ GIL, DANIEL",
-      "team": "C.D. VILLALBA F.S.",
+      "name": "VAZQUEZ ALVAREZ, MARCOS",
+      "team": "U.D. ALCHOYANO",
       "played": 6,
       "goals": 3,
       "penalties": 0,
       "average": 0.5
     },
     {
-      "name": "SUCINO MORENO, PABLO",
-      "team": "C.D. ISLEÑO SAN FERNANDO F.S.",
+      "name": "RGUIGUE MEKLAA, SOUFIANE",
+      "team": "C.D. LA PALMA F.S. SMURFIT WESTROCK",
       "played": 7,
       "goals": 3,
       "penalties": 0,
       "average": 0.4286
     },
     {
-      "name": "LARA LUQUE, SAMUEL",
-      "team": "C.D. CÓRDOBA FUTSAL PATRIMONIO",
+      "name": "SUCINO MORENO, PABLO",
+      "team": "C.D. ISLEÑO SAN FERNANDO F.S.",
       "played": 7,
       "goals": 3,
       "penalties": 0,
@@ -5237,12 +5221,28 @@
       "average": 0.4286
     },
     {
+      "name": "BENITEZ GIL, DANIEL",
+      "team": "C.D. VILLALBA F.S.",
+      "played": 7,
+      "goals": 3,
+      "penalties": 0,
+      "average": 0.4286
+    },
+    {
       "name": "MONTERO MIRANDA, DIEGO",
       "team": "C.D. UNION DEPORTIVA LOS AMIGOS",
       "played": 7,
       "goals": 3,
       "penalties": 0,
       "average": 0.4286
+    },
+    {
+      "name": "LARA LUQUE, SAMUEL",
+      "team": "C.D. CÓRDOBA FUTSAL PATRIMONIO",
+      "played": 8,
+      "goals": 3,
+      "penalties": 0,
+      "average": 0.375
     },
     {
       "name": "SANCHEZ SANCHEZ, CARLOS",
@@ -5309,14 +5309,6 @@
       "average": 0.3333
     },
     {
-      "name": "VERANO VALENCIA, JESUS",
-      "team": "U.D. ALCHOYANO",
-      "played": 9,
-      "goals": 3,
-      "penalties": 0,
-      "average": 0.3333
-    },
-    {
       "name": "CUBERO CUBERO, JESUS",
       "team": "C.D. APAGA Y VAMONOS RAVI OBRAS & SERVICIOS",
       "played": 9,
@@ -5365,8 +5357,24 @@
       "average": 0.3
     },
     {
+      "name": "DEL VALLE MALDONADO, JUAN MANUEL",
+      "team": "C.D. LA PALMA F.S. SMURFIT WESTROCK",
+      "played": 10,
+      "goals": 3,
+      "penalties": 0,
+      "average": 0.3
+    },
+    {
       "name": "RAMOS ORTAS, SAMUEL",
       "team": "C.D. DECORSENECA",
+      "played": 10,
+      "goals": 3,
+      "penalties": 0,
+      "average": 0.3
+    },
+    {
+      "name": "VERANO VALENCIA, JESUS",
+      "team": "U.D. ALCHOYANO",
       "played": 10,
       "goals": 3,
       "penalties": 0,
@@ -5423,6 +5431,14 @@
     {
       "name": "MARTINEZ GUTIERREZ, IGNACIO ANTONIO",
       "team": "C.D. ISLEÑO SAN FERNANDO F.S.",
+      "played": 3,
+      "goals": 2,
+      "penalties": 0,
+      "average": 0.6667
+    },
+    {
+      "name": "CARO BARROSO, FRANCISCO ALEJANDRO",
+      "team": "U.D. ALCHOYANO",
       "played": 3,
       "goals": 2,
       "penalties": 0,
@@ -5493,14 +5509,6 @@
       "average": 0.2857
     },
     {
-      "name": "RODRIGUEZ RODRIGUEZ, JORGE",
-      "team": "U.D. ALCHOYANO",
-      "played": 7,
-      "goals": 2,
-      "penalties": 0,
-      "average": 0.2857
-    },
-    {
       "name": "VEGA CORBELLA, FRANCISCO",
       "team": "C.D. UNION DEPORTIVA LOS AMIGOS",
       "played": 7,
@@ -5511,6 +5519,14 @@
     {
       "name": "LOPEZ ARCE, JOSE ANGEL",
       "team": "C.D. DEPORTE Y OCIO (ADYO)",
+      "played": 8,
+      "goals": 2,
+      "penalties": 0,
+      "average": 0.25
+    },
+    {
+      "name": "RODRIGUEZ RODRIGUEZ, JORGE",
+      "team": "U.D. ALCHOYANO",
       "played": 8,
       "goals": 2,
       "penalties": 0,
@@ -5557,14 +5573,6 @@
       "average": 0.2222
     },
     {
-      "name": "DEL VALLE MALDONADO, JUAN MANUEL",
-      "team": "C.D. LA PALMA F.S. SMURFIT WESTROCK",
-      "played": 9,
-      "goals": 2,
-      "penalties": 0,
-      "average": 0.2222
-    },
-    {
       "name": "PEREZ CORTES, ANIBAL",
       "team": "HAMAR CLUB DEPORTIVO GSPORT CIUDAD INMOBILIARIA",
       "played": 9,
@@ -5591,6 +5599,14 @@
     {
       "name": "BERMUDO NAVARRO, CRISTIAN",
       "team": "C.D. DEPORTE Y OCIO (ADYO)",
+      "played": 10,
+      "goals": 2,
+      "penalties": 0,
+      "average": 0.2
+    },
+    {
+      "name": "LEPE GARCIA, SERGIO",
+      "team": "C.D. LA PALMA F.S. SMURFIT WESTROCK",
       "played": 10,
       "goals": 2,
       "penalties": 0,
@@ -5677,24 +5693,8 @@
       "average": 0.5
     },
     {
-      "name": "CARO BARROSO, FRANCISCO ALEJANDRO",
-      "team": "U.D. ALCHOYANO",
-      "played": 2,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.5
-    },
-    {
       "name": "RODRIGUEZ GOMEZ, RAMON JESUS",
       "team": "C.D. SANTAELLA 2010",
-      "played": 2,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.5
-    },
-    {
-      "name": "PEREZ GARRIDO, CARLOS",
-      "team": "C.D. VILLALBA F.S.",
       "played": 2,
       "goals": 1,
       "penalties": 0,
@@ -5717,8 +5717,8 @@
       "average": 0.3333
     },
     {
-      "name": "CUERDA RODRIGUEZ, ANTONIO JESUS",
-      "team": "C.D. LA PALMA F.S. SMURFIT WESTROCK",
+      "name": "PEREZ GARRIDO, CARLOS",
+      "team": "C.D. VILLALBA F.S.",
       "played": 3,
       "goals": 1,
       "penalties": 0,
@@ -5731,14 +5731,6 @@
       "goals": 1,
       "penalties": 0,
       "average": 0.3333
-    },
-    {
-      "name": "GIL CODES, RUBÉN",
-      "team": "C.D. CÓRDOBA FUTSAL PATRIMONIO",
-      "played": 4,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.25
     },
     {
       "name": "GARCIA REDONDO, RODRIGO",
@@ -5757,7 +5749,7 @@
       "average": 0.25
     },
     {
-      "name": "BEL MAMOUN KHARBOUCH, ILYAS",
+      "name": "CUERDA RODRIGUEZ, ANTONIO JESUS",
       "team": "C.D. LA PALMA F.S. SMURFIT WESTROCK",
       "played": 4,
       "goals": 1,
@@ -5781,6 +5773,14 @@
       "average": 0.25
     },
     {
+      "name": "GIL CODES, RUBÉN",
+      "team": "C.D. CÓRDOBA FUTSAL PATRIMONIO",
+      "played": 5,
+      "goals": 1,
+      "penalties": 0,
+      "average": 0.2
+    },
+    {
       "name": "GONZALEZ SANABRIA, CARLOS",
       "team": "CIRCULO MERCANTIL E INDUSTRIAL",
       "played": 5,
@@ -5789,24 +5789,16 @@
       "average": 0.2
     },
     {
-      "name": "CARRASCO MELGAR, PEDRO",
-      "team": "U.D. ALCHOYANO",
-      "played": 5,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.2
-    },
-    {
-      "name": "PICHARDO SORIANO, ANTONIO JOSE",
-      "team": "C.D. LA PALMA F.S. SMURFIT WESTROCK",
-      "played": 5,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.2
-    },
-    {
       "name": "BARRERA RODRIGUEZ, DAVID",
       "team": "CD CÁDIZ FUTSAL YOU ASESORÍA",
+      "played": 5,
+      "goals": 1,
+      "penalties": 0,
+      "average": 0.2
+    },
+    {
+      "name": "BEL MAMOUN KHARBOUCH, ILYAS",
+      "team": "C.D. LA PALMA F.S. SMURFIT WESTROCK",
       "played": 5,
       "goals": 1,
       "penalties": 0,
@@ -5845,6 +5837,22 @@
       "average": 0.1667
     },
     {
+      "name": "CARRASCO MELGAR, PEDRO",
+      "team": "U.D. ALCHOYANO",
+      "played": 6,
+      "goals": 1,
+      "penalties": 0,
+      "average": 0.1667
+    },
+    {
+      "name": "PICHARDO SORIANO, ANTONIO JOSE",
+      "team": "C.D. LA PALMA F.S. SMURFIT WESTROCK",
+      "played": 6,
+      "goals": 1,
+      "penalties": 0,
+      "average": 0.1667
+    },
+    {
       "name": "FLOR GARCIA, RAUL",
       "team": "C.D. BENALUP",
       "played": 7,
@@ -5863,14 +5871,6 @@
     {
       "name": "MURILLO PULIDO, ALEJANDRO",
       "team": "C.D. DECORSENECA",
-      "played": 7,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.1429
-    },
-    {
-      "name": "GARCIA JIMENEZ, MIGUEL",
-      "team": "U.D. ALCHOYANO",
       "played": 7,
       "goals": 1,
       "penalties": 0,
@@ -5925,6 +5925,22 @@
       "average": 0.125
     },
     {
+      "name": "GARCIA JIMENEZ, MIGUEL",
+      "team": "U.D. ALCHOYANO",
+      "played": 8,
+      "goals": 1,
+      "penalties": 0,
+      "average": 0.125
+    },
+    {
+      "name": "HIDALGO GIL, EDUARDO",
+      "team": "C.D. VILLALBA F.S.",
+      "played": 8,
+      "goals": 1,
+      "penalties": 0,
+      "average": 0.125
+    },
+    {
       "name": "GRANADOS MOYANO, FRANCISCO",
       "team": "C.D. SANTAELLA 2010",
       "played": 8,
@@ -5949,14 +5965,6 @@
       "average": 0.1111
     },
     {
-      "name": "MARQUEZ ROMERO, DANIEL",
-      "team": "U.D. ALCHOYANO",
-      "played": 9,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.1111
-    },
-    {
       "name": "LEDESMA REVUELTO, MARIO DANIEL",
       "team": "C.D. DECORSENECA",
       "played": 9,
@@ -5973,14 +5981,6 @@
       "average": 0.1111
     },
     {
-      "name": "LEPE GARCIA, SERGIO",
-      "team": "C.D. LA PALMA F.S. SMURFIT WESTROCK",
-      "played": 9,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.1111
-    },
-    {
       "name": "LOPEZ FEIJOO, RAUL",
       "team": "HAMAR CLUB DEPORTIVO GSPORT CIUDAD INMOBILIARIA",
       "played": 9,
@@ -5991,6 +5991,14 @@
     {
       "name": "GOMEZ ROSA, MIGUEL",
       "team": "C.D. SANTAELLA 2010",
+      "played": 10,
+      "goals": 1,
+      "penalties": 0,
+      "average": 0.1
+    },
+    {
+      "name": "MARQUEZ ROMERO, DANIEL",
+      "team": "U.D. ALCHOYANO",
       "played": 10,
       "goals": 1,
       "penalties": 0,
@@ -7783,7 +7791,7 @@
   "season": "2026-2027",
   "team": "C.D. APAGA Y VAMONOS RAVI OBRAS & SERVICIOS",
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=48466108&CodGrupo=48466109&CodTemporada=22",
-  "updated_at": "2026-11-28T18:57:13.991146+00:00",
+  "updated_at": "2026-11-28T21:43:04.562070+00:00",
   "rounds": [
     1,
     2,
@@ -8427,14 +8435,14 @@
       "position": 3,
       "team": "C.D. CÓRDOBA FUTSAL PATRIMONIO",
       "points": 24,
-      "played": 11,
+      "played": 12,
       "won": 8,
       "drawn": 0,
-      "lost": 3,
-      "gf": 69,
-      "ga": 43,
-      "gd": 26,
-      "form": "G G G G G",
+      "lost": 4,
+      "gf": 72,
+      "ga": 48,
+      "gd": 24,
+      "form": "G G G G P",
       "sanction": 0,
       "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001254_04404.jpg"
     },
@@ -8455,6 +8463,21 @@
     },
     {
       "position": 5,
+      "team": "U.D. ALCHOYANO",
+      "points": 20,
+      "played": 12,
+      "won": 6,
+      "drawn": 2,
+      "lost": 4,
+      "gf": 50,
+      "ga": 37,
+      "gd": 13,
+      "form": "P E E G G",
+      "sanction": 0,
+      "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001162576_PCD_UD_ALCHOYANO___3288.jpg"
+    },
+    {
+      "position": 6,
       "team": "C.D. BENALUP",
       "points": 20,
       "played": 11,
@@ -8469,7 +8492,7 @@
       "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001011207_LOGO_CD_BENALUP.jpg"
     },
     {
-      "position": 6,
+      "position": 7,
       "team": "C.D. SANTAELLA 2010",
       "points": 18,
       "played": 12,
@@ -8484,7 +8507,7 @@
       "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000818866_escudo_c.d._santaella_2010__1_.jpg"
     },
     {
-      "position": 7,
+      "position": 8,
       "team": "C.D. ALCALA DE GUADAIRA F.S.",
       "points": 17,
       "played": 12,
@@ -8497,21 +8520,6 @@
       "form": "G P E P P",
       "sanction": 0,
       "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/01875.png"
-    },
-    {
-      "position": 8,
-      "team": "U.D. ALCHOYANO",
-      "points": 17,
-      "played": 11,
-      "won": 5,
-      "drawn": 2,
-      "lost": 4,
-      "gf": 45,
-      "ga": 34,
-      "gd": 11,
-      "form": "G P E E G",
-      "sanction": 0,
-      "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001162576_PCD_UD_ALCHOYANO___3288.jpg"
     },
     {
       "position": 9,
@@ -8591,15 +8599,15 @@
     {
       "position": 14,
       "team": "C.D. LA PALMA F.S. SMURFIT WESTROCK",
-      "points": 7,
-      "played": 11,
-      "won": 1,
+      "points": 10,
+      "played": 12,
+      "won": 2,
       "drawn": 4,
       "lost": 6,
-      "gf": 39,
-      "ga": 47,
-      "gd": -8,
-      "form": "P E E P E",
+      "gf": 45,
+      "ga": 50,
+      "gd": -5,
+      "form": "E E P E G",
       "sanction": 0,
       "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001802982_LA_PALMA_F__TBOL_SALA_LOGO_COLOR_1.jpg"
     },
@@ -8622,13 +8630,13 @@
       "position": 16,
       "team": "C.D. VILLALBA F.S.",
       "points": 1,
-      "played": 11,
+      "played": 12,
       "won": 0,
       "drawn": 1,
-      "lost": 10,
-      "gf": 27,
-      "ga": 73,
-      "gd": -46,
+      "lost": 11,
+      "gf": 30,
+      "ga": 79,
+      "gd": -49,
       "form": "P P P P P",
       "sanction": 0,
       "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000287509_IMG_0133.JPG"
@@ -8726,7 +8734,7 @@
     }
   ],
   "staff_source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=2137495",
-  "staff_updated_at": "2026-11-28T18:57:15.254432+00:00",
+  "staff_updated_at": "2026-11-28T21:43:05.513406+00:00",
   "staff_status": "verified",
   "details_status": "verified"
 }
