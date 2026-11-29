@@ -503,19 +503,19 @@
           "rows": [
             [
               "Convocados",
-              "9"
+              "11"
             ],
             [
               "Titular",
-              "5"
+              "6"
             ],
             [
               "Suplente",
-              "4"
+              "5"
             ],
             [
               "Jugados",
-              "9"
+              "11"
             ]
           ]
         },
@@ -554,7 +554,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-11-10T09:59:16.989912+00:00"
+      "profile_updated_at": "2026-11-29T08:53:21.876996+00:00"
     },
     {
       "id": "3c0131be23e4d6a1",
@@ -567,19 +567,19 @@
           "rows": [
             [
               "Convocados",
-              "9"
+              "12"
             ],
             [
               "Titular",
-              "6"
+              "8"
             ],
             [
               "Suplente",
-              "3"
+              "4"
             ],
             [
               "Jugados",
-              "8"
+              "11"
             ]
           ]
         },
@@ -588,11 +588,11 @@
           "rows": [
             [
               "Total",
-              "2"
+              "3"
             ],
             [
               "Tarjeta amarilla",
-              "1"
+              "2"
             ],
             [
               "Doble tarjeta amarilla",
@@ -609,16 +609,16 @@
           "rows": [
             [
               "Total",
-              "7"
+              "8"
             ],
             [
               "Goles por partido",
-              "0.8"
+              "0.7"
             ]
           ]
         }
       ],
-      "profile_updated_at": "2026-11-09T18:55:19.945394+00:00"
+      "profile_updated_at": "2026-11-29T08:53:26.919217+00:00"
     },
     {
       "id": "1ef176cc66be8aa7",
@@ -631,19 +631,19 @@
           "rows": [
             [
               "Convocados",
-              "9"
+              "12"
             ],
             [
               "Titular",
-              "6"
+              "8"
             ],
             [
               "Suplente",
-              "3"
+              "4"
             ],
             [
               "Jugados",
-              "8"
+              "11"
             ]
           ]
         },
@@ -673,16 +673,16 @@
           "rows": [
             [
               "Total",
-              "4"
+              "6"
             ],
             [
               "Goles por partido",
-              "0.4"
+              "0.5"
             ]
           ]
         }
       ],
-      "profile_updated_at": "2026-11-09T18:55:17.921692+00:00"
+      "profile_updated_at": "2026-11-29T08:53:27.951267+00:00"
     },
     {
       "id": "ac72319400e67e46",
@@ -695,11 +695,11 @@
           "rows": [
             [
               "Convocados",
-              "9"
+              "11"
             ],
             [
               "Titular",
-              "8"
+              "10"
             ],
             [
               "Suplente",
@@ -707,7 +707,7 @@
             ],
             [
               "Jugados",
-              "9"
+              "11"
             ]
           ]
         },
@@ -716,11 +716,11 @@
           "rows": [
             [
               "Total",
-              "4"
+              "5"
             ],
             [
               "Tarjeta amarilla",
-              "2"
+              "3"
             ],
             [
               "Doble tarjeta amarilla",
@@ -737,7 +737,7 @@
           "rows": [
             [
               "Total",
-              "8"
+              "10"
             ],
             [
               "Goles por partido",
@@ -746,7 +746,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-11-10T09:59:31.765626+00:00"
+      "profile_updated_at": "2026-11-29T08:53:22.917441+00:00"
     },
     {
       "id": "dd814acc39561f97",
@@ -759,19 +759,19 @@
           "rows": [
             [
               "Convocados",
-              "9"
+              "12"
             ],
             [
               "Titular",
-              "8"
+              "10"
             ],
             [
               "Suplente",
-              "1"
+              "2"
             ],
             [
               "Jugados",
-              "9"
+              "12"
             ]
           ]
         },
@@ -780,15 +780,15 @@
           "rows": [
             [
               "Total",
-              "3"
+              "5"
             ],
             [
               "Tarjeta amarilla",
-              "3"
+              "5"
             ],
             [
               "Doble tarjeta amarilla",
-              "0"
+              "1"
             ],
             [
               "Tarjeta roja",
@@ -801,16 +801,16 @@
           "rows": [
             [
               "Total",
-              "14"
+              "17"
             ],
             [
               "Goles por partido",
-              "1.6"
+              "1.4"
             ]
           ]
         }
       ],
-      "profile_updated_at": "2026-11-10T09:59:32.745107+00:00"
+      "profile_updated_at": "2026-11-29T08:53:23.861981+00:00"
     },
     {
       "id": "4cda7aba32a7d43d",
@@ -1271,79 +1271,15 @@
           "rows": [
             [
               "Convocados",
-              "6"
+              "10"
             ],
             [
               "Titular",
-              "0"
+              "1"
             ],
             [
               "Suplente",
-              "6"
-            ],
-            [
-              "Jugados",
-              "4"
-            ]
-          ]
-        },
-        {
-          "title": "Sanciones",
-          "rows": [
-            [
-              "Total",
-              "2"
-            ],
-            [
-              "Tarjeta amarilla",
-              "2"
-            ],
-            [
-              "Doble tarjeta amarilla",
-              "0"
-            ],
-            [
-              "Tarjeta roja",
-              "0"
-            ]
-          ]
-        },
-        {
-          "title": "Goles",
-          "rows": [
-            [
-              "Total",
-              "4"
-            ],
-            [
-              "Goles por partido",
-              "0.7"
-            ]
-          ]
-        }
-      ],
-      "profile_updated_at": "2026-11-05T11:02:18.776191+00:00"
-    },
-    {
-      "id": "022f7507e8a28576",
-      "name": "BAJO PAVÉS, CARLOS",
-      "profile_url": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=2031160&codacta=2645790&nueva_ventana=",
-      "photo": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAgAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCAC0AJYDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD2Q0UtGKgBKKKKAEopcUYoASilpcUANxRinYooAZikxT8UlADMUYp1JQAwimkVIaaRQAwimkU8000ARminGigC9SUtFACUUUUAFFLVW/1C10uze7vJlihTqzUAWqjknhhBMsqIPVmArxfxJ40nv7tjpks8MAGd7FlH4Ada4fU9dvZiXn1GefuVYnGfoay9rrZI2VHS7Z9LNreloCWv7cYOOZBU1tf2d6M211DN/uODXyYuuI0h3ShG6A4P9BVtdZmEqvBcYdeQyPtYUc8lug9nF7M+ryKTFfPei/E7xBpLpFNeLcoThVueQ3tu7H8a7zTPjJpF1dpbX9tLZuxwXY7lH41ammQ6bR6PikpsM8VzCssLq8bDIZTkGnVRAhpppxNNoAaaaafTTQAwiilIooAuUlFFABRSUtAAK8s+JfiGSO8/s+NzLDHhmjVR8re5r026k8q2kkAztUnrXzvrl9DNqF0U+ZmkZm3EgDn61lVfQ2oxu7nP3WsfeAjDEdRI2CPxrFub2O7fJTDdgrZx+dO1KUzOS0C+xQ9aqRtO0PHT1yBRGKtcuTd7EfmeTJyzFfpUzPK67gBkeoz+oqGUq6/MMkDHBpkKyDK/w9RzWlupGq0LUd25JSRR68dz9DVgzxyg+Y4A6gnqKzzBI04xnOe4pJ0dHJIwfUDGamybC8ktT1HwH44u9BuIrW6leW1bKiMv8oyOOe3Sve7W7iu7aOaJ1ZJFDAg54NfH2m71yWOR29jX0t8PLlb3wrZz/aA21fLaNV27SMDn3/nxTWmhMtdTsc000ZoqjMSg0UUANopTRQMs0lKabQIWikpKAEmz5L4AJx3HFfM2qW7XOqXEu0/NKflAADc/yr6YlUyQugJBZSMg14Rb+HZbm6kkuZSlukjAgnuCQc5rCs7WZ04aPM2jitTs0ChI0ywHT3pml+E768Jl8to4u55rvlu/C1o/ll1KocErzmugsPGHhuYLa2tzEO20jaDWHPUtojsVOk5as82XwBdXLggbUZsA1uQ/D23twpzkgc+9eiPPB5QkRVx2IFcfrniqazleK2t/McDgGsuepPRM3dOlBXaMqbwpFE+5UBx0rOudDikyGTn6VWl8TeILmXaXtoVPUMcGr1iL6WXzHv0dDyYx8w+meKtU5R1bMvaRloonNy6VJYtISgKY4rvfhfqtzE93CpUWygMV5yGPH9D+VVbq186zkEibTtz61B8PtyajfrhgAi9OnU/5/OuilJvc5K8VHY9ih1fpk1fh1FX7iuRVjU8crIcg1tc5bHZJMr96k4Nc3bXxGATWrDd7h1p3EX6KjWUEUUAW6SjNJTEFJRmkzQA78a8umsILiyuomcvCLmQnaeHG48Z9Oa9QzXns6KGu0jUojXUgUe2cVzYp2ijtwUOaTOBuWsXEqJYQiKIY4iDtjOATkgAZ7kiufhW2uZy62iFAwDExhcfkSO1eiXNkscEsMduZBKMMAw+Ye9UdO8MyrKCUSCHdu2A7ifqawjUjy+Z3OjPm0tY29IVf7H8pwysgwAx6VwviNnMrrFke45NeiRwqiNjgbeK5C9hVrx9y5BPSsIPW50VKfuI5YaDKmhrcwt/pLP8AMhxuA7HJqSHT7i1NvIJAX5D9ATzxjA549a69NLhkt8hf1xTItNS2yyxj3J5Nbyr3VrGMcJrzXILZjNbFH6lcfnUHhxX0zWEtMAi5R2Zvdccfr+tXQAswI4z1qrYN53iVYX27oHZ1YDqCDwf89qKUndGdSCtK/ZnZoalBqulTKa7TySZWI6Vdt7kjHNUAaehwaaA6CK4yvWisuKYgdaKYrHX0lLSUxBSUUUAGea5DVYwuqTpkn58/TIB/rXXVzGvr5V/v2kCRc59SOK58UvcOzAy5apmm0UgNx1oWREPl5zmqF/qqWVo8jEAAd6p6PqBuImuZVwJPug+leetj3HM1pLqG3jeSfsMgA9K47Vb/AE9735p44Hk5VWcAt+FXdS0uFbybUIvMaSRdvzMSAPQe1c9NYXUh817Ulf723mtIqJjOb2NzS9RWNmgmwyg4DitK4kRl+UjB9K5HbLEoG0KB2qxBeSptjbLBuOO1KUeoo1baGjIeSR61W0mNP+EieUE7yWDE+gBAApDJk49619MsViZpio3sxbOcnB/lWtKN3ocleoop36mutTLUKVMtdp5ZIKfTFp9ADlbFFNopjO8NJRRVkCUUUUgErA8VRk2UUoH3XwT9R/8AWroMVWv7MX1jLbnALDgnse1RVjzQaNKM+SakeUaxaG9a3ByYg4Lgd6o3viCPQ0BuLC4MQ4V4wGX8fSt6VGgneGVSrqdpU1IYoJvlkQFSOQe9eUnZ2ke3bm1TKdpJ4g1YJ9ksoIYH6PIwJA55x+FVdT0LXJLL7Rc38cSCTYVUcDtmtZo4LNQ8JZGHQqxB/Ssu4MUwbcgcE5Yvzk+tapLoW1L+Y4jUItWS4iisLky5wXZgNo9ea3LC2ktoY/tEheQDJJ7mrEjxoTtA+tQPK0xzTnK6sYNJO45FMk6gDvXVxJ5aKo4wK5a3kEMqOeu4V1+BwRW1BbnFinewqiplqNakFdJxjxTxTRTqACiiigDvKMUopa0IG4oxTwKNtIBmKUCn4o20Act4t0uF7YX6jbMhCkjow965Paeo613/AInwPDt2cdNn/oQrzfzynuP5V5+Kiuc9XByfs7lp7M3CkBwp+mazZ9LjgJ2yu2evpU0+rCFM9D2rFbWS5bLEmsVzWsdblAjuUVc88ioQQie9RNOZGLvwM8VDLN1NWlbcxk7vQmaUlxXcWcnnWMEndkGfr3rz1Hyc5rrvCupw3FwukzrtkKF4XB+9jqD/ADrai7Ssc2JjeNzbHFPBqw1gdzKHxgZ5qI2s6jIUMPVTmuo4QBpwaoCSpwwIPvSh6AJ91FQ7qKdgPRacBSCnDpVECgUuKUA4z29aQuo77j7dKADFL5bEE4Ax2J5qtJO7t5aEKenFaNvEI0QdcjPNA7HF+NtV+yJFpCxh3uU8yRt2PLUEFeO+SCPwrhsA8f5FbfjV2bxfcbjkKqKvsNucfmT+dc7I5B4rzK8nKb8j2cLBRprzEu7USRHHpXMXKTxMcKCPWuikmJXAb6VnzzYB3Y4qYyaLlFXMVWdj82fxqSQDZzSSMWckcD2pr7iOBxVmYq+lXdMnNtrWn3AODHOoJ9FY7W/Q1ngk9qmiBe5hjXlmdQB7k0RdmKaumj2SRf3gIqm48q5IGQjHt2q6xzIg9x/OoJY98rexruPLFVXLbXw49GGakbSoZOiMh9VP9DVy3h3Ba1IYgvXrVAc2dDOfluAB/tp/hRXTzQgKDjPNFMC8ilzgf/qqUKFHAz7mpAojj2j8T61DI2CFqjMbNyBuPJ6VHgqCxHTiluT/AKXCo7im3Um1gg6k1LLRDAMXZB781tqMBfoay1TF1GfVPzrSU/KD6Ej/AD+VAmeb/ES18rW4LoDCzQ4Jx1ZSf6EflXFSPkcHFepfEKxNzoSXaAFrWQM3rtbg/rg/hXk8u5T7V51eNqjPWws7015ETsSxqvNtYcmnSNgZqpM+RnrWaN2RSqqtgAZPelCAR1Gpyw4/GpWJC4qiLFdl9K1/C2nNqHiCDjKQHzmP+70/XFZaoXOMV6z4C8OfYtEa9mTE94Qy5HIjH3fz5P5VpSV5HPWlywZft7dmkDHoOaSKPc27HUk1vy2wt7R3x8xGBVBIArbccAYruR5yH26AKtXsbZlXPVait4wZAPSrE/y3sIHUgimA+6+WFGwOeKKS+O22j69fWimIumQFA3rVSR/3g+lR+cVto/ZQKilk/fqM5ymaAJ7xsXNs3bGKjf8AeXzZzSXvMML+lOtlDtvxSH0Lu3Do3oMc1LG/zMh/i6fWonBwDxUJY9c9KZJcniiubeSCZA0cqlGU9weDXjmv6FLo981rLlkPMUn99f8AEd69dSbzR1+fvVfULC01K1a2vI96Hof4kPqD61jVpc68zehW9lLXY8JntSvfiqMlud22u/1fwpe2LOYEa8th914xlh9V6/lxXKyweXL8ysrdwwxXA4uLsz1oyjNXizLisz1pz2hLgCt+yspLrasEUkjHoEQk10+l+BZ55BNqJMEXB2Agu3+H+eKcYyk9BTlCCvJmB4R8JvrGoLJKpFlEcyt0B77R7n+VewRRqrBQAFUAKB0AqC2ghsrZLa1iEcSDCqv+etSl/KXsXNd1OnyI8utV9pK/Qg1KUFo4x0BzVdI8KXbHIpboEuDkEDrQvzqM46VqYk9mnzA9+tRag2y8t+3zY/OrNrw34Y6Vn6m/+lRH0YUC6l3UADbR896KfdLvhTHTNFMaM+4JEQApkxJuIM/3KKKBF29UC0HJ4xUliMwrRRR1DoWpuCo7Yqv1zRRQIg5R8qSDV9fnjG70oopDZUmHl4K8HNMdEmCtIiscdWGaKKljRPbIqKAoAHoOBUnUmiimgEnYxKoXuT/KqkBMsmWP/wBaiimIbdAA8etORQI6KKBli06mszVv9cg9WoooDqaTOfssZ45ooooGj//Z",
-      "stats": [
-        {
-          "title": "Partidos",
-          "rows": [
-            [
-              "Convocados",
               "9"
-            ],
-            [
-              "Titular",
-              "4"
-            ],
-            [
-              "Suplente",
-              "5"
             ],
             [
               "Jugados",
@@ -1356,11 +1292,11 @@
           "rows": [
             [
               "Total",
-              "2"
+              "4"
             ],
             [
               "Tarjeta amarilla",
-              "2"
+              "5"
             ],
             [
               "Doble tarjeta amarilla",
@@ -1377,16 +1313,80 @@
           "rows": [
             [
               "Total",
-              "4"
+              "8"
             ],
             [
               "Goles por partido",
-              "0.4"
+              "0.8"
             ]
           ]
         }
       ],
-      "profile_updated_at": "2026-11-10T09:59:33.796888+00:00"
+      "profile_updated_at": "2026-11-29T08:53:28.912403+00:00"
+    },
+    {
+      "id": "022f7507e8a28576",
+      "name": "BAJO PAVÉS, CARLOS",
+      "profile_url": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=2031160&codacta=2645790&nueva_ventana=",
+      "photo": "data:image/jpeg;base64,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",
+      "stats": [
+        {
+          "title": "Partidos",
+          "rows": [
+            [
+              "Convocados",
+              "11"
+            ],
+            [
+              "Titular",
+              "5"
+            ],
+            [
+              "Suplente",
+              "6"
+            ],
+            [
+              "Jugados",
+              "10"
+            ]
+          ]
+        },
+        {
+          "title": "Sanciones",
+          "rows": [
+            [
+              "Total",
+              "2"
+            ],
+            [
+              "Tarjeta amarilla",
+              "3"
+            ],
+            [
+              "Doble tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Tarjeta roja",
+              "0"
+            ]
+          ]
+        },
+        {
+          "title": "Goles",
+          "rows": [
+            [
+              "Total",
+              "5"
+            ],
+            [
+              "Goles por partido",
+              "0.5"
+            ]
+          ]
+        }
+      ],
+      "profile_updated_at": "2026-11-29T08:53:24.929860+00:00"
     },
     {
       "id": "9dd6f91323ebabe1",
@@ -1450,7 +1450,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-11-28T18:58:21.573376+00:00",
+      "profile_updated_at": "2026-11-28T21:44:14.743967+00:00",
       "stats_round": 12
     },
     {
@@ -1515,7 +1515,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-11-28T18:58:26.212812+00:00",
+      "profile_updated_at": "2026-11-28T21:44:18.775128+00:00",
       "stats_round": 12
     },
     {
@@ -1580,7 +1580,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-11-28T18:58:35.225930+00:00",
+      "profile_updated_at": "2026-11-28T21:44:27.564968+00:00",
       "stats_round": 12
     },
     {
@@ -1645,7 +1645,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-11-28T18:58:40.195256+00:00",
+      "profile_updated_at": "2026-11-28T21:44:32.722330+00:00",
       "stats_round": 12
     },
     {
@@ -1710,7 +1710,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-11-28T18:58:42.188615+00:00",
+      "profile_updated_at": "2026-11-28T21:44:34.565335+00:00",
       "stats_round": 12
     },
     {
@@ -1775,7 +1775,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-11-28T18:58:36.423479+00:00",
+      "profile_updated_at": "2026-11-28T21:44:28.574275+00:00",
       "stats_round": 12
     },
     {
@@ -1905,7 +1905,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-11-28T18:58:25.602913+00:00",
+      "profile_updated_at": "2026-11-28T21:44:17.771307+00:00",
       "stats_round": 12
     },
     {
@@ -1970,7 +1970,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-11-28T18:58:27.385216+00:00",
+      "profile_updated_at": "2026-11-28T21:44:20.760323+00:00",
       "stats_round": 12
     },
     {
@@ -2035,7 +2035,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-11-28T18:58:30.435540+00:00",
+      "profile_updated_at": "2026-11-28T21:44:22.704489+00:00",
       "stats_round": 12
     },
     {
@@ -2100,7 +2100,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-11-28T18:58:33.177592+00:00",
+      "profile_updated_at": "2026-11-28T21:44:25.838835+00:00",
       "stats_round": 12
     },
     {
@@ -2165,7 +2165,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-11-28T18:58:37.208305+00:00",
+      "profile_updated_at": "2026-11-28T21:44:29.575361+00:00",
       "stats_round": 12
     },
     {
@@ -2230,7 +2230,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-11-28T18:58:44.430932+00:00",
+      "profile_updated_at": "2026-11-28T21:44:36.768956+00:00",
       "stats_round": 12
     }
   ],

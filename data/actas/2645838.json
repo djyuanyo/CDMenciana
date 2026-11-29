@@ -432,8 +432,8 @@
       "photo": "data:image/jpeg;base64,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",
       "competition_summary": {
         "goals": 0,
-        "starts": 3,
-        "called": 6,
+        "starts": 4,
+        "called": 7,
         "played": null,
         "team": "C.D. UNION DEPORTIVA LOS AMIGOS",
         "source": "actas oficiales RFAF"
@@ -592,9 +592,9 @@
       "profile_updated_at": "2026-11-15T09:32:10.550840+00:00",
       "competition_summary": {
         "goals": 4,
-        "starts": 6,
-        "called": 8,
-        "played": 8,
+        "starts": 7,
+        "called": 9,
+        "played": 9,
         "team": "C.D. UNION DEPORTIVA LOS AMIGOS",
         "source": "actas oficiales RFAF"
       }
@@ -664,9 +664,9 @@
       "profile_updated_at": "2026-11-15T09:32:12.531376+00:00",
       "competition_summary": {
         "goals": 2,
-        "starts": 3,
-        "called": 10,
-        "played": 6,
+        "starts": 4,
+        "called": 11,
+        "played": 7,
         "team": "C.D. UNION DEPORTIVA LOS AMIGOS",
         "source": "actas oficiales RFAF"
       }
@@ -737,7 +737,7 @@
       "competition_summary": {
         "goals": 0,
         "starts": 1,
-        "called": 9,
+        "called": 10,
         "played": null,
         "team": "C.D. UNION DEPORTIVA LOS AMIGOS",
         "source": "actas oficiales RFAF"
@@ -879,10 +879,10 @@
       ],
       "profile_updated_at": "2026-11-15T09:32:14.535290+00:00",
       "competition_summary": {
-        "goals": 4,
+        "goals": 5,
         "starts": 3,
-        "called": 8,
-        "played": 5,
+        "called": 9,
+        "played": 6,
         "team": "C.D. UNION DEPORTIVA LOS AMIGOS",
         "source": "actas oficiales RFAF"
       }
@@ -951,10 +951,10 @@
       ],
       "profile_updated_at": "2026-11-15T09:32:15.536136+00:00",
       "competition_summary": {
-        "goals": 2,
+        "goals": 3,
         "starts": 0,
-        "called": 9,
-        "played": 6,
+        "called": 10,
+        "played": 7,
         "team": "C.D. UNION DEPORTIVA LOS AMIGOS",
         "source": "actas oficiales RFAF"
       }
@@ -982,8 +982,8 @@
       "competition_summary": {
         "goals": 1,
         "starts": 2,
-        "called": 6,
-        "played": 5,
+        "called": 7,
+        "played": 6,
         "team": "C.D. UNION DEPORTIVA LOS AMIGOS",
         "source": "actas oficiales RFAF"
       },
@@ -1000,7 +1000,7 @@
           "rows": [
             [
               "Convocados",
-              "10"
+              "11"
             ],
             [
               "Titular",
@@ -1008,11 +1008,11 @@
             ],
             [
               "Suplente",
-              "5"
+              "6"
             ],
             [
               "Jugados",
-              "9"
+              "10"
             ]
           ]
         },
@@ -1051,12 +1051,12 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-11-23T21:30:44.419158+00:00",
+      "profile_updated_at": "2026-11-29T08:53:03.917014+00:00",
       "competition_summary": {
         "goals": 1,
         "starts": 5,
-        "called": 10,
-        "played": 9,
+        "called": 11,
+        "played": 10,
         "team": "C.D. SANTAELLA 2010",
         "source": "actas oficiales RFAF"
       }
@@ -1072,11 +1072,11 @@
           "rows": [
             [
               "Convocados",
-              "11"
+              "12"
             ],
             [
               "Titular",
-              "9"
+              "10"
             ],
             [
               "Suplente",
@@ -1084,7 +1084,7 @@
             ],
             [
               "Jugados",
-              "10"
+              "11"
             ]
           ]
         },
@@ -1123,12 +1123,12 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-11-23T21:30:41.403227+00:00",
+      "profile_updated_at": "2026-11-29T08:53:01.261610+00:00",
       "competition_summary": {
         "goals": 7,
-        "starts": 9,
-        "called": 11,
-        "played": 11,
+        "starts": 10,
+        "called": 12,
+        "played": 12,
         "team": "C.D. SANTAELLA 2010",
         "source": "actas oficiales RFAF"
       }
@@ -1195,7 +1195,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-11-23T21:30:42.419133+00:00",
+      "profile_updated_at": "2026-11-29T08:53:01.948339+00:00",
       "competition_summary": {
         "goals": 5,
         "starts": 5,
@@ -1269,10 +1269,10 @@
       ],
       "profile_updated_at": "2026-11-23T21:30:40.408541+00:00",
       "competition_summary": {
-        "goals": 10,
-        "starts": 8,
-        "called": 10,
-        "played": 10,
+        "goals": 12,
+        "starts": 9,
+        "called": 11,
+        "played": 11,
         "team": "C.D. SANTAELLA 2010",
         "source": "actas oficiales RFAF"
       }
@@ -1339,7 +1339,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-11-23T21:30:45.403314+00:00",
+      "profile_updated_at": "2026-11-29T08:53:04.921239+00:00",
       "competition_summary": {
         "goals": 3,
         "starts": 3,
@@ -1414,8 +1414,8 @@
       "profile_updated_at": "2026-11-18T04:30:53.762724+00:00",
       "competition_summary": {
         "goals": 0,
-        "starts": 1,
-        "called": 4,
+        "starts": 2,
+        "called": 5,
         "played": null,
         "team": "C.D. SANTAELLA 2010",
         "source": "actas oficiales RFAF"
@@ -1427,10 +1427,10 @@
       "profile_url": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=117001&codacta=2645838&nueva_ventana=",
       "photo": "data:image/jpeg;base64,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",
       "competition_summary": {
-        "goals": 0,
-        "starts": 0,
-        "called": 1,
-        "played": null,
+        "goals": 1,
+        "starts": 1,
+        "called": 2,
+        "played": 2,
         "team": "C.D. SANTAELLA 2010",
         "source": "actas oficiales RFAF"
       },
@@ -1444,7 +1444,7 @@
       "competition_summary": {
         "goals": 0,
         "starts": 1,
-        "called": 9,
+        "called": 10,
         "played": null,
         "team": "C.D. SANTAELLA 2010",
         "source": "actas oficiales RFAF"
@@ -1477,7 +1477,7 @@
           "rows": [
             [
               "Convocados",
-              "8"
+              "9"
             ],
             [
               "Titular",
@@ -1485,11 +1485,11 @@
             ],
             [
               "Suplente",
-              "7"
+              "8"
             ],
             [
               "Jugados",
-              "8"
+              "9"
             ]
           ]
         },
@@ -1519,21 +1519,21 @@
           "rows": [
             [
               "Total",
-              "1"
+              "3"
             ],
             [
               "Goles por partido",
-              "0.1"
+              "0.3"
             ]
           ]
         }
       ],
-      "profile_updated_at": "2026-11-23T21:30:46.413334+00:00",
+      "profile_updated_at": "2026-11-29T08:53:05.921862+00:00",
       "competition_summary": {
-        "goals": 1,
+        "goals": 3,
         "starts": 1,
-        "called": 8,
-        "played": 8,
+        "called": 9,
+        "played": 9,
         "team": "C.D. SANTAELLA 2010",
         "source": "actas oficiales RFAF"
       }
