@@ -456,7 +456,8 @@
         "played": null,
         "team": "CD CÁDIZ FUTSAL YOU ASESORÍA",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats": []
     },
     {
       "id": "10d1eedf93d262c3",
@@ -470,7 +471,8 @@
         "played": null,
         "team": "CD CÁDIZ FUTSAL YOU ASESORÍA",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats": []
     },
     {
       "id": "a2cb3f9d6344f6a3",
@@ -484,7 +486,8 @@
         "played": 9,
         "team": "CD CÁDIZ FUTSAL YOU ASESORÍA",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats": []
     },
     {
       "id": "da51f2067791853b",
@@ -498,7 +501,8 @@
         "played": 8,
         "team": "CD CÁDIZ FUTSAL YOU ASESORÍA",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats": []
     },
     {
       "id": "7b4259890e371901",
@@ -512,7 +516,8 @@
         "played": 8,
         "team": "CD CÁDIZ FUTSAL YOU ASESORÍA",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats": []
     },
     {
       "id": "521f80bf5f0b7124",
@@ -526,7 +531,8 @@
         "played": null,
         "team": "CD CÁDIZ FUTSAL YOU ASESORÍA",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats": []
     },
     {
       "id": "3e1d3f32bf91ded3",
@@ -540,7 +546,8 @@
         "played": 8,
         "team": "CD CÁDIZ FUTSAL YOU ASESORÍA",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats": []
     },
     {
       "id": "b38d4118c5f7a420",
@@ -554,7 +561,8 @@
         "played": 11,
         "team": "CD CÁDIZ FUTSAL YOU ASESORÍA",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats": []
     },
     {
       "id": "b1cdaf8783995735",
@@ -568,7 +576,8 @@
         "played": 11,
         "team": "CD CÁDIZ FUTSAL YOU ASESORÍA",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats": []
     },
     {
       "id": "c64557124a8bee8c",
@@ -582,7 +591,8 @@
         "played": 8,
         "team": "CD CÁDIZ FUTSAL YOU ASESORÍA",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats": []
     },
     {
       "id": "663bb679ee1350e6",
@@ -596,7 +606,8 @@
         "played": 4,
         "team": "CD CÁDIZ FUTSAL YOU ASESORÍA",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats": []
     },
     {
       "id": "3e9cc846adb08689",
@@ -610,7 +621,8 @@
         "played": null,
         "team": "CD CÁDIZ FUTSAL YOU ASESORÍA",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats": []
     },
     {
       "id": "9979ff2bf83fa6ff",
@@ -624,7 +636,8 @@
         "played": null,
         "team": "C.D. SANTAELLA 2010",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats": []
     },
     {
       "id": "8b8d05d9dcdfafcd",
@@ -638,7 +651,65 @@
         "played": 11,
         "team": "C.D. SANTAELLA 2010",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats": [
+        {
+          "title": "Partidos",
+          "rows": [
+            [
+              "Convocados",
+              "11"
+            ],
+            [
+              "Titular",
+              "9"
+            ],
+            [
+              "Suplente",
+              "2"
+            ],
+            [
+              "Jugados",
+              "11"
+            ]
+          ]
+        },
+        {
+          "title": "Sanciones",
+          "rows": [
+            [
+              "Total",
+              "7"
+            ],
+            [
+              "Tarjeta amarilla",
+              "7"
+            ],
+            [
+              "Doble tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Tarjeta roja",
+              "1"
+            ]
+          ]
+        },
+        {
+          "title": "Goles",
+          "rows": [
+            [
+              "Total",
+              "12"
+            ],
+            [
+              "Goles por partido",
+              "1.1"
+            ]
+          ]
+        }
+      ],
+      "profile_updated_at": "2026-11-29T17:57:20.930711+00:00"
     },
     {
       "id": "33bd9afd8bad729d",
@@ -652,7 +723,8 @@
         "played": 2,
         "team": "C.D. SANTAELLA 2010",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats": []
     },
     {
       "id": "e1c2fb1e46465009",
@@ -666,7 +738,8 @@
         "played": 7,
         "team": "C.D. SANTAELLA 2010",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats": []
     },
     {
       "id": "2b91c96f6ef37be2",
@@ -730,7 +803,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-11-29T08:53:01.261610+00:00",
+      "profile_updated_at": "2026-11-29T17:57:21.904121+00:00",
       "competition_summary": {
         "goals": 7,
         "starts": 10,
@@ -802,7 +875,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-11-29T08:53:03.917014+00:00",
+      "profile_updated_at": "2026-11-29T17:57:24.870161+00:00",
       "competition_summary": {
         "goals": 1,
         "starts": 5,
@@ -874,7 +947,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-11-29T08:53:05.921862+00:00",
+      "profile_updated_at": "2026-11-29T17:57:26.882157+00:00",
       "competition_summary": {
         "goals": 3,
         "starts": 1,
@@ -896,7 +969,8 @@
         "played": null,
         "team": "C.D. SANTAELLA 2010",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats": []
     },
     {
       "id": "b19d79c558e062ab",
@@ -960,7 +1034,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-11-29T08:53:02.926027+00:00",
+      "profile_updated_at": "2026-11-29T17:57:23.880492+00:00",
       "competition_summary": {
         "goals": 2,
         "starts": 7,
@@ -982,7 +1056,8 @@
         "played": 6,
         "team": "C.D. SANTAELLA 2010",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats": []
     },
     {
       "id": "b63949d2ff3bd4c9",
@@ -996,7 +1071,8 @@
         "played": 8,
         "team": "C.D. SANTAELLA 2010",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats": []
     }
   ],
   "staff": [
