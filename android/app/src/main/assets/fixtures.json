@@ -1893,13 +1893,13 @@
       "date": "2026-11-29",
       "time": "12:00",
       "venue": "Benalup-Casas Viejas - 28 DE FEBRERO PABELLON MPAL",
-      "state": "Programado",
-      "played": false,
-      "home_score": null,
-      "away_score": null,
+      "state": "Finalizado",
+      "played": true,
+      "home_score": 3,
+      "away_score": 2,
       "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=48466108&CodGrupo=48466109&CodTemporada=22&CodJornada=12",
       "date_provisional": false,
-      "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPrevio?cod_primaria=1000120&CodActa=2645852",
+      "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2645852&cod_acta=2645852",
       "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=4131731",
       "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=5907625"
     },
@@ -1913,13 +1913,13 @@
       "date": "2026-11-29",
       "time": "12:30",
       "venue": "San Fernando - PABELLON BAHIA SUR",
-      "state": "Programado",
-      "played": false,
-      "home_score": null,
-      "away_score": null,
+      "state": "Finalizado",
+      "played": true,
+      "home_score": 1,
+      "away_score": 2,
       "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=48466108&CodGrupo=48466109&CodTemporada=22&CodJornada=12",
       "date_provisional": false,
-      "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPrevio?cod_primaria=1000120&CodActa=2645856",
+      "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2645856&cod_acta=2645856",
       "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=2065721",
       "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=1013915"
     },
@@ -4641,10 +4641,10 @@
     {
       "name": "JIMENEZ CARRASCO, IVAN",
       "team": "C.D. BENALUP",
-      "played": 9,
+      "played": 10,
       "goals": 12,
       "penalties": 0,
-      "average": 1.3333
+      "average": 1.2
     },
     {
       "name": "MORENO PEREZ, SANTOS",
@@ -4705,10 +4705,10 @@
     {
       "name": "MOYANO PULIDO, ANTONIO JESUS",
       "team": "C.D. DEPORTE Y OCIO (ADYO)",
-      "played": 8,
+      "played": 9,
       "goals": 9,
       "penalties": 0,
-      "average": 1.125
+      "average": 1.0
     },
     {
       "name": "SALVADOR FERNANDEZ, FERNANDO",
@@ -4717,6 +4717,14 @@
       "goals": 9,
       "penalties": 0,
       "average": 0.9
+    },
+    {
+      "name": "MORALES RODRIGUEZ, IVAN",
+      "team": "HAMAR CLUB DEPORTIVO GSPORT CIUDAD INMOBILIARIA",
+      "played": 11,
+      "goals": 9,
+      "penalties": 0,
+      "average": 0.8182
     },
     {
       "name": "WARSCHKE ACERO, GONZALO",
@@ -4759,14 +4767,6 @@
       "average": 1.0
     },
     {
-      "name": "MORALES RODRIGUEZ, IVAN",
-      "team": "HAMAR CLUB DEPORTIVO GSPORT CIUDAD INMOBILIARIA",
-      "played": 10,
-      "goals": 8,
-      "penalties": 0,
-      "average": 0.8
-    },
-    {
       "name": "ZAFRA SANCHEZ, MANUEL",
       "team": "C.D. CÓRDOBA FUTSAL PATRIMONIO",
       "played": 11,
@@ -4783,16 +4783,16 @@
       "average": 0.6667
     },
     {
-      "name": "MUÑOZ ROLDAN, JESUS",
-      "team": "HAMAR CLUB DEPORTIVO GSPORT CIUDAD INMOBILIARIA",
-      "played": 6,
-      "goals": 7,
-      "penalties": 0,
-      "average": 1.1667
-    },
-    {
       "name": "GUIJARRO VALLES, RAFAEL",
       "team": "CIRCULO MERCANTIL E INDUSTRIAL",
+      "played": 7,
+      "goals": 7,
+      "penalties": 0,
+      "average": 1.0
+    },
+    {
+      "name": "MUÑOZ ROLDAN, JESUS",
+      "team": "HAMAR CLUB DEPORTIVO GSPORT CIUDAD INMOBILIARIA",
       "played": 7,
       "goals": 7,
       "penalties": 0,
@@ -4975,14 +4975,6 @@
       "average": 0.625
     },
     {
-      "name": "LOZANO BARRETO, NICOLAS AGUSTIN",
-      "team": "C.D. DEPORTE Y OCIO (ADYO)",
-      "played": 8,
-      "goals": 5,
-      "penalties": 0,
-      "average": 0.625
-    },
-    {
       "name": "BELGRANO PAEZ, BRYAN",
       "team": "C.D. ISLEÑO SAN FERNANDO F.S.",
       "played": 9,
@@ -4991,7 +4983,15 @@
       "average": 0.5556
     },
     {
-      "name": "CALDERON LOZADA, GUILLERMO",
+      "name": "COBELO DORADO, CHRISTIAN",
+      "team": "C.D. BENALUP",
+      "played": 9,
+      "goals": 5,
+      "penalties": 0,
+      "average": 0.5556
+    },
+    {
+      "name": "LOZANO BARRETO, NICOLAS AGUSTIN",
       "team": "C.D. DEPORTE Y OCIO (ADYO)",
       "played": 9,
       "goals": 5,
@@ -5007,8 +5007,24 @@
       "average": 0.5
     },
     {
+      "name": "ENRIQUEZ PEÑA, MANUEL JESUS",
+      "team": "C.D. BENALUP",
+      "played": 10,
+      "goals": 5,
+      "penalties": 0,
+      "average": 0.5
+    },
+    {
       "name": "BAJO PAVÉS, CARLOS",
       "team": "C.D. CÓRDOBA FUTSAL PATRIMONIO",
+      "played": 10,
+      "goals": 5,
+      "penalties": 0,
+      "average": 0.5
+    },
+    {
+      "name": "CALDERON LOZADA, GUILLERMO",
+      "team": "C.D. DEPORTE Y OCIO (ADYO)",
       "played": 10,
       "goals": 5,
       "penalties": 0,
@@ -5071,6 +5087,14 @@
       "average": 0.8
     },
     {
+      "name": "PEREZ MUÑOZ, SAMUEL",
+      "team": "C.D. ISLEÑO SAN FERNANDO F.S.",
+      "played": 5,
+      "goals": 4,
+      "penalties": 0,
+      "average": 0.8
+    },
+    {
       "name": "MOLERO PEÑA, JOSE MARIA",
       "team": "C.D. OLIMPIC DE TRIANA",
       "played": 7,
@@ -5087,22 +5111,6 @@
       "average": 0.5
     },
     {
-      "name": "DELIS LOPEZ, JOSE",
-      "team": "C.D. DEPORTE Y OCIO (ADYO)",
-      "played": 8,
-      "goals": 4,
-      "penalties": 0,
-      "average": 0.5
-    },
-    {
-      "name": "COBELO DORADO, CHRISTIAN",
-      "team": "C.D. BENALUP",
-      "played": 8,
-      "goals": 4,
-      "penalties": 0,
-      "average": 0.5
-    },
-    {
       "name": "BORRALLO LOPEZ, CARLOS",
       "team": "C.D. APAGA Y VAMONOS RAVI OBRAS & SERVICIOS",
       "played": 9,
@@ -5111,8 +5119,8 @@
       "average": 0.4444
     },
     {
-      "name": "ENRIQUEZ PEÑA, MANUEL JESUS",
-      "team": "C.D. BENALUP",
+      "name": "DELIS LOPEZ, JOSE",
+      "team": "C.D. DEPORTE Y OCIO (ADYO)",
       "played": 9,
       "goals": 4,
       "penalties": 0,
@@ -5183,14 +5191,6 @@
       "average": 1.0
     },
     {
-      "name": "PEREZ MUÑOZ, SAMUEL",
-      "team": "C.D. ISLEÑO SAN FERNANDO F.S.",
-      "played": 4,
-      "goals": 3,
-      "penalties": 0,
-      "average": 0.75
-    },
-    {
       "name": "CAMPAÑA POZO, FRANCISCO JAVIER",
       "team": "C.D. SANTAELLA 2010",
       "played": 6,
@@ -5223,14 +5223,6 @@
       "average": 0.4286
     },
     {
-      "name": "RUIZ PEÑA, PABLO",
-      "team": "C.D. BENALUP",
-      "played": 7,
-      "goals": 3,
-      "penalties": 0,
-      "average": 0.4286
-    },
-    {
       "name": "BENITEZ GIL, DANIEL",
       "team": "C.D. VILLALBA F.S.",
       "played": 7,
@@ -5255,15 +5247,7 @@
       "average": 0.375
     },
     {
-      "name": "SANCHEZ SANCHEZ, CARLOS",
-      "team": "C.D. ISLEÑO SAN FERNANDO F.S.",
-      "played": 8,
-      "goals": 3,
-      "penalties": 0,
-      "average": 0.375
-    },
-    {
-      "name": "BREA PARRADO, CHRISTIAN",
+      "name": "RUIZ PEÑA, PABLO",
       "team": "C.D. BENALUP",
       "played": 8,
       "goals": 3,
@@ -5273,22 +5257,6 @@
     {
       "name": "DOPICO UROZ, JESUS VICENTE",
       "team": "CD CÁDIZ FUTSAL YOU ASESORÍA",
-      "played": 8,
-      "goals": 3,
-      "penalties": 0,
-      "average": 0.375
-    },
-    {
-      "name": "MATEOS CASTELLET, JAIME",
-      "team": "C.D. BENALUP",
-      "played": 8,
-      "goals": 3,
-      "penalties": 0,
-      "average": 0.375
-    },
-    {
-      "name": "RODRIGUEZ CALZADO, DANIEL",
-      "team": "C.D. DEPORTE Y OCIO (ADYO)",
       "played": 8,
       "goals": 3,
       "penalties": 0,
@@ -5311,8 +5279,48 @@
       "average": 0.3333
     },
     {
+      "name": "LOPEZ ARCE, JOSE ANGEL",
+      "team": "C.D. DEPORTE Y OCIO (ADYO)",
+      "played": 9,
+      "goals": 3,
+      "penalties": 0,
+      "average": 0.3333
+    },
+    {
       "name": "BONILLA ACEITUNO, JUAN",
       "team": "C.D. APAGA Y VAMONOS RAVI OBRAS & SERVICIOS",
+      "played": 9,
+      "goals": 3,
+      "penalties": 0,
+      "average": 0.3333
+    },
+    {
+      "name": "SANCHEZ SANCHEZ, CARLOS",
+      "team": "C.D. ISLEÑO SAN FERNANDO F.S.",
+      "played": 9,
+      "goals": 3,
+      "penalties": 0,
+      "average": 0.3333
+    },
+    {
+      "name": "BREA PARRADO, CHRISTIAN",
+      "team": "C.D. BENALUP",
+      "played": 9,
+      "goals": 3,
+      "penalties": 0,
+      "average": 0.3333
+    },
+    {
+      "name": "MATEOS CASTELLET, JAIME",
+      "team": "C.D. BENALUP",
+      "played": 9,
+      "goals": 3,
+      "penalties": 0,
+      "average": 0.3333
+    },
+    {
+      "name": "RODRIGUEZ CALZADO, DANIEL",
+      "team": "C.D. DEPORTE Y OCIO (ADYO)",
       "played": 9,
       "goals": 3,
       "penalties": 0,
@@ -5345,14 +5353,6 @@
     {
       "name": "RUIZ MANCHA, JUAN RAMON",
       "team": "C.D. DECORSENECA",
-      "played": 10,
-      "goals": 3,
-      "penalties": 0,
-      "average": 0.3
-    },
-    {
-      "name": "CARMONA CARMONA, ALEJANDRO",
-      "team": "C.D. DEPORTE Y OCIO (ADYO)",
       "played": 10,
       "goals": 3,
       "penalties": 0,
@@ -5397,6 +5397,14 @@
       "goals": 3,
       "penalties": 0,
       "average": 0.3
+    },
+    {
+      "name": "CARMONA CARMONA, ALEJANDRO",
+      "team": "C.D. DEPORTE Y OCIO (ADYO)",
+      "played": 11,
+      "goals": 3,
+      "penalties": 0,
+      "average": 0.2727
     },
     {
       "name": "CAMPOS ESCALERA, PABLO",
@@ -5471,14 +5479,6 @@
       "average": 0.5
     },
     {
-      "name": "BERNAL MORENO, JAVIER",
-      "team": "HAMAR CLUB DEPORTIVO GSPORT CIUDAD INMOBILIARIA",
-      "played": 4,
-      "goals": 2,
-      "penalties": 0,
-      "average": 0.5
-    },
-    {
       "name": "GOMEZ VERDUGO, JOSE",
       "team": "C.D. SANTAELLA 2010",
       "played": 4,
@@ -5493,6 +5493,14 @@
       "goals": 2,
       "penalties": 0,
       "average": 0.5
+    },
+    {
+      "name": "BERNAL MORENO, JAVIER",
+      "team": "HAMAR CLUB DEPORTIVO GSPORT CIUDAD INMOBILIARIA",
+      "played": 5,
+      "goals": 2,
+      "penalties": 0,
+      "average": 0.4
     },
     {
       "name": "ENRIQUEZ GONZALEZ, JOSE LUIS",
@@ -5525,14 +5533,6 @@
       "goals": 2,
       "penalties": 0,
       "average": 0.2857
-    },
-    {
-      "name": "LOPEZ ARCE, JOSE ANGEL",
-      "team": "C.D. DEPORTE Y OCIO (ADYO)",
-      "played": 8,
-      "goals": 2,
-      "penalties": 0,
-      "average": 0.25
     },
     {
       "name": "RODRIGUEZ RODRIGUEZ, JORGE",
@@ -5575,14 +5575,6 @@
       "average": 0.2222
     },
     {
-      "name": "PAREJA GONZALEZ, JESUS",
-      "team": "C.D. DEPORTE Y OCIO (ADYO)",
-      "played": 9,
-      "goals": 2,
-      "penalties": 0,
-      "average": 0.2222
-    },
-    {
       "name": "PEREZ CORTES, ANIBAL",
       "team": "HAMAR CLUB DEPORTIVO GSPORT CIUDAD INMOBILIARIA",
       "played": 9,
@@ -5615,6 +5607,14 @@
       "average": 0.2
     },
     {
+      "name": "PAREJA GONZALEZ, JESUS",
+      "team": "C.D. DEPORTE Y OCIO (ADYO)",
+      "played": 10,
+      "goals": 2,
+      "penalties": 0,
+      "average": 0.2
+    },
+    {
       "name": "LEPE GARCIA, SERGIO",
       "team": "C.D. LA PALMA F.S. SMURFIT WESTROCK",
       "played": 10,
@@ -5625,6 +5625,14 @@
     {
       "name": "FLORES RUBIANO, DANIEL",
       "team": "C.D. DECORSENECA",
+      "played": 10,
+      "goals": 2,
+      "penalties": 0,
+      "average": 0.2
+    },
+    {
+      "name": "LOPEZ FEIJOO, RAUL",
+      "team": "HAMAR CLUB DEPORTIVO GSPORT CIUDAD INMOBILIARIA",
       "played": 10,
       "goals": 2,
       "penalties": 0,
@@ -5815,14 +5823,6 @@
       "average": 0.2
     },
     {
-      "name": "JIMENEZ PEÑA, ALEJANDRO",
-      "team": "C.D. BENALUP",
-      "played": 6,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.1667
-    },
-    {
       "name": "REINA COTO, MANUEL",
       "team": "CIRCULO MERCANTIL E INDUSTRIAL",
       "played": 6,
@@ -5863,7 +5863,15 @@
       "average": 0.1667
     },
     {
-      "name": "FLOR GARCIA, RAUL",
+      "name": "ESTUDILLO CASTELLANO, MANUEL ALEJANDRO",
+      "team": "C.D. BENALUP",
+      "played": 7,
+      "goals": 1,
+      "penalties": 0,
+      "average": 0.1429
+    },
+    {
+      "name": "JIMENEZ PEÑA, ALEJANDRO",
       "team": "C.D. BENALUP",
       "played": 7,
       "goals": 1,
@@ -5903,6 +5911,14 @@
       "average": 0.125
     },
     {
+      "name": "FLOR GARCIA, RAUL",
+      "team": "C.D. BENALUP",
+      "played": 8,
+      "goals": 1,
+      "penalties": 0,
+      "average": 0.125
+    },
+    {
       "name": "FERNANDEZ MATEO, IGNACIO",
       "team": "C.D. OLIMPIC DE TRIANA",
       "played": 8,
@@ -5913,22 +5929,6 @@
     {
       "name": "VIGO PATRON, ALEJANDRO",
       "team": "CD CÁDIZ FUTSAL YOU ASESORÍA",
-      "played": 8,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.125
-    },
-    {
-      "name": "ROMERO VILCHES, DAVID",
-      "team": "C.D. ISLEÑO SAN FERNANDO F.S.",
-      "played": 8,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.125
-    },
-    {
-      "name": "CURBELO PEREZ, MARCOS AURELIO",
-      "team": "C.D. ISLEÑO SAN FERNANDO F.S.",
       "played": 8,
       "goals": 1,
       "penalties": 0,
@@ -5983,16 +5983,24 @@
       "average": 0.1111
     },
     {
-      "name": "BAENA LOZADA, MIGUEL",
-      "team": "C.D. DEPORTE Y OCIO (ADYO)",
+      "name": "ROMERO VILCHES, DAVID",
+      "team": "C.D. ISLEÑO SAN FERNANDO F.S.",
       "played": 9,
       "goals": 1,
       "penalties": 0,
       "average": 0.1111
     },
     {
-      "name": "LOPEZ FEIJOO, RAUL",
-      "team": "HAMAR CLUB DEPORTIVO GSPORT CIUDAD INMOBILIARIA",
+      "name": "CURBELO PEREZ, MARCOS AURELIO",
+      "team": "C.D. ISLEÑO SAN FERNANDO F.S.",
+      "played": 9,
+      "goals": 1,
+      "penalties": 0,
+      "average": 0.1111
+    },
+    {
+      "name": "BAENA LOZADA, MIGUEL",
+      "team": "C.D. DEPORTE Y OCIO (ADYO)",
       "played": 9,
       "goals": 1,
       "penalties": 0,
@@ -6015,16 +6023,8 @@
       "average": 0.1
     },
     {
-      "name": "VELA ACEDO, SERGIO",
-      "team": "C.D. BENALUP",
-      "played": 10,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.1
-    },
-    {
-      "name": "EL DAHER, LAUTARO",
-      "team": "HAMAR CLUB DEPORTIVO GSPORT CIUDAD INMOBILIARIA",
+      "name": "LOPEZ MOLINA, MANUEL",
+      "team": "C.D. DEPORTE Y OCIO (ADYO)",
       "played": 10,
       "goals": 1,
       "penalties": 0,
@@ -6033,6 +6033,22 @@
     {
       "name": "BAENA PRIEGO, ALBERTO",
       "team": "C.D. APAGA Y VAMONOS RAVI OBRAS & SERVICIOS",
+      "played": 11,
+      "goals": 1,
+      "penalties": 0,
+      "average": 0.0909
+    },
+    {
+      "name": "VELA ACEDO, SERGIO",
+      "team": "C.D. BENALUP",
+      "played": 11,
+      "goals": 1,
+      "penalties": 0,
+      "average": 0.0909
+    },
+    {
+      "name": "EL DAHER, LAUTARO",
+      "team": "HAMAR CLUB DEPORTIVO GSPORT CIUDAD INMOBILIARIA",
       "played": 11,
       "goals": 1,
       "penalties": 0,
@@ -7801,7 +7817,7 @@
   "season": "2026-2027",
   "team": "C.D. APAGA Y VAMONOS RAVI OBRAS & SERVICIOS",
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=48466108&CodGrupo=48466109&CodTemporada=22",
-  "updated_at": "2026-11-29T08:47:33.620901+00:00",
+  "updated_at": "2026-11-29T17:50:22.789992+00:00",
   "rounds": [
     1,
     2,
@@ -8459,6 +8475,21 @@
     },
     {
       "position": 4,
+      "team": "C.D. BENALUP",
+      "points": 23,
+      "played": 12,
+      "won": 7,
+      "drawn": 2,
+      "lost": 3,
+      "gf": 47,
+      "ga": 43,
+      "gd": 4,
+      "form": "G G P G G",
+      "sanction": 0,
+      "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001011207_LOGO_CD_BENALUP.jpg"
+    },
+    {
+      "position": 5,
       "team": "C.D. APAGA Y VAMONOS RAVI OBRAS & SERVICIOS",
       "points": 22,
       "played": 12,
@@ -8473,7 +8504,7 @@
       "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000296951_Escudo_oficial_Apaga_y_Vamonos.JPG"
     },
     {
-      "position": 5,
+      "position": 6,
       "team": "U.D. ALCHOYANO",
       "points": 20,
       "played": 12,
@@ -8486,21 +8517,6 @@
       "form": "P E E G G",
       "sanction": 0,
       "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001162576_PCD_UD_ALCHOYANO___3288.jpg"
-    },
-    {
-      "position": 6,
-      "team": "C.D. BENALUP",
-      "points": 20,
-      "played": 11,
-      "won": 6,
-      "drawn": 2,
-      "lost": 3,
-      "gf": 44,
-      "ga": 41,
-      "gd": 3,
-      "form": "G G G P G",
-      "sanction": 0,
-      "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001011207_LOGO_CD_BENALUP.jpg"
     },
     {
       "position": 7,
@@ -8519,6 +8535,21 @@
     },
     {
       "position": 8,
+      "team": "HAMAR CLUB DEPORTIVO GSPORT CIUDAD INMOBILIARIA",
+      "points": 18,
+      "played": 12,
+      "won": 5,
+      "drawn": 3,
+      "lost": 4,
+      "gf": 44,
+      "ga": 52,
+      "gd": -8,
+      "form": "P G E G G",
+      "sanction": 0,
+      "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000844206_20201013_014741.jpg"
+    },
+    {
+      "position": 9,
       "team": "C.D. ALCALA DE GUADAIRA F.S.",
       "points": 17,
       "played": 12,
@@ -8533,47 +8564,32 @@
       "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/01875.png"
     },
     {
-      "position": 9,
+      "position": 10,
       "team": "C.D. DEPORTE Y OCIO (ADYO)",
       "points": 16,
-      "played": 11,
+      "played": 12,
       "won": 5,
       "drawn": 1,
-      "lost": 5,
-      "gf": 49,
-      "ga": 38,
-      "gd": 11,
-      "form": "G P G G P",
+      "lost": 6,
+      "gf": 51,
+      "ga": 41,
+      "gd": 10,
+      "form": "P G G P P",
       "sanction": 0,
       "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0002205899_logo_ADYO_512x512.jpg"
-    },
-    {
-      "position": 10,
-      "team": "HAMAR CLUB DEPORTIVO GSPORT CIUDAD INMOBILIARIA",
-      "points": 15,
-      "played": 11,
-      "won": 4,
-      "drawn": 3,
-      "lost": 4,
-      "gf": 42,
-      "ga": 51,
-      "gd": -9,
-      "form": "E P G E G",
-      "sanction": 0,
-      "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000844206_20201013_014741.jpg"
     },
     {
       "position": 11,
       "team": "C.D. ISLEÑO SAN FERNANDO F.S.",
       "points": 15,
-      "played": 11,
+      "played": 12,
       "won": 4,
       "drawn": 3,
-      "lost": 4,
-      "gf": 32,
-      "ga": 43,
-      "gd": -11,
-      "form": "P P P G E",
+      "lost": 5,
+      "gf": 33,
+      "ga": 45,
+      "gd": -12,
+      "form": "P P G E P",
       "sanction": 0,
       "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001284111_logo_isle_90_.png"
     },
@@ -8745,7 +8761,7 @@
     }
   ],
   "staff_source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=2137495",
-  "staff_updated_at": "2026-11-29T08:47:34.557756+00:00",
+  "staff_updated_at": "2026-11-29T17:50:23.888872+00:00",
   "staff_status": "verified",
   "details_status": "verified"
 }
