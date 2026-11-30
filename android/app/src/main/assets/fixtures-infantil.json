@@ -734,10 +734,10 @@
       "date": "2026-11-28",
       "time": "18:00",
       "venue": "Luque - PABELLON MUNICIPAL DEPORTES",
-      "state": "Fecha de jornada",
-      "played": false,
-      "home_score": null,
-      "away_score": null,
+      "state": "Finalizado",
+      "played": true,
+      "home_score": 5,
+      "away_score": 4,
       "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=49520234&CodGrupo=49520774&CodTemporada=22&CodJornada=8",
       "date_provisional": false,
       "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2745980&cod_acta=2745980",
@@ -754,10 +754,10 @@
       "date": "2026-11-28",
       "time": "18:00",
       "venue": "Encinas Reales - PABELLON MUNICIPAL",
-      "state": "Fecha de jornada",
-      "played": false,
-      "home_score": null,
-      "away_score": null,
+      "state": "Finalizado",
+      "played": true,
+      "home_score": 5,
+      "away_score": 2,
       "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=49520234&CodGrupo=49520774&CodTemporada=22&CodJornada=8",
       "date_provisional": false,
       "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2745983&cod_acta=2745983",
@@ -774,13 +774,13 @@
       "date": "2026-11-29",
       "time": "12:00",
       "venue": "Palenciana - PABELLÓN MUNICIPAL LEANDRO RUIZ VELASCO",
-      "state": "Fecha de jornada",
-      "played": false,
-      "home_score": null,
-      "away_score": null,
+      "state": "Finalizado",
+      "played": true,
+      "home_score": 4,
+      "away_score": 2,
       "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=49520234&CodGrupo=49520774&CodTemporada=22&CodJornada=8",
       "date_provisional": false,
-      "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPrevio?cod_primaria=1000120&CodActa=2745982",
+      "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2745982&cod_acta=2745982",
       "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=48920677",
       "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=2129925"
     },
@@ -794,7 +794,7 @@
       "date": "2026-11-30",
       "time": "19:30",
       "venue": "Doña Mencia - PMD ALCALDE JULIO PRIEGO (PABELLON)",
-      "state": "Fecha de jornada",
+      "state": "Programado",
       "played": false,
       "home_score": null,
       "away_score": null,
@@ -1774,20 +1774,20 @@
       "average": 1.875
     },
     {
+      "name": "SÁNCHEZ LARA, AITOR",
+      "team": "C.D. ENCINAS REALES C.F.",
+      "played": 6,
+      "goals": 14,
+      "penalties": 0,
+      "average": 2.3333
+    },
+    {
       "name": "SEVILLA ARROYO, JUAN",
       "team": "C.D. TOXAR",
       "played": 8,
       "goals": 14,
       "penalties": 0,
       "average": 1.75
-    },
-    {
-      "name": "LAMA CAMACHO, ALBERTO",
-      "team": "C.D. MENCIANA CENTRO CICLOTURISTA SUBBETICA",
-      "played": 7,
-      "goals": 12,
-      "penalties": 0,
-      "average": 1.7143
     },
     {
       "name": "GRANADO MUÑOZ, LUIS",
@@ -1798,12 +1798,12 @@
       "average": 1.7143
     },
     {
-      "name": "SÁNCHEZ LARA, AITOR",
-      "team": "C.D. ENCINAS REALES C.F.",
-      "played": 5,
-      "goals": 11,
+      "name": "LAMA CAMACHO, ALBERTO",
+      "team": "C.D. MENCIANA CENTRO CICLOTURISTA SUBBETICA",
+      "played": 7,
+      "goals": 12,
       "penalties": 0,
-      "average": 2.2
+      "average": 1.7143
     },
     {
       "name": "CANO AGUILERA, MANUEL",
@@ -1832,10 +1832,10 @@
     {
       "name": "AGUILAR ARJONA, MARTIN",
       "team": "C.D. ASOC. JUVENIL PALENCIANA",
-      "played": 7,
+      "played": 8,
       "goals": 9,
       "penalties": 0,
-      "average": 1.2857
+      "average": 1.125
     },
     {
       "name": "SERRANO MONTILLA, DANIEL",
@@ -1846,12 +1846,36 @@
       "average": 1.3333
     },
     {
+      "name": "MEJÍAS HUETO, IGNACIO",
+      "team": "C.D. ASOC. JUVENIL PALENCIANA",
+      "played": 7,
+      "goals": 8,
+      "penalties": 0,
+      "average": 1.1429
+    },
+    {
       "name": "JIMENEZ CORDOBA, ANGELA",
       "team": "C.D. MENCIANA CENTRO CICLOTURISTA SUBBETICA",
       "played": 7,
       "goals": 8,
       "penalties": 0,
       "average": 1.1429
+    },
+    {
+      "name": "ORTIZ JURADO, HECTOR",
+      "team": "C. D. FÚTBOL SALA LUQUE",
+      "played": 7,
+      "goals": 8,
+      "penalties": 0,
+      "average": 1.1429
+    },
+    {
+      "name": "CALERO JIMÉNEZ, ANGEL",
+      "team": "C.D. MIRAGENIL F.S. CODIMAR",
+      "played": 6,
+      "goals": 7,
+      "penalties": 0,
+      "average": 1.1667
     },
     {
       "name": "MUÑOZ REJANO, EZEQUIEL",
@@ -1862,40 +1886,32 @@
       "average": 1.1667
     },
     {
-      "name": "MEJÍAS HUETO, IGNACIO",
-      "team": "C.D. ASOC. JUVENIL PALENCIANA",
-      "played": 6,
+      "name": "CASADO PÉREZ, MARTÍN",
+      "team": "C.D. ENCINAS REALES C.F.",
+      "played": 8,
       "goals": 7,
       "penalties": 0,
-      "average": 1.1667
-    },
-    {
-      "name": "CASTELL REQUENA, ESTEBAN",
-      "team": "C.D. MIRAGENIL F.S. CODIMAR",
-      "played": 6,
-      "goals": 6,
-      "penalties": 0,
-      "average": 1.0
+      "average": 0.875
     },
     {
       "name": "ESPADAS DE LA TORRE, MARIO",
       "team": "C.D. ASOC. JUVENIL PALENCIANA",
-      "played": 6,
+      "played": 7,
       "goals": 6,
       "penalties": 0,
-      "average": 1.0
+      "average": 0.8571
     },
     {
-      "name": "ORTIZ JURADO, HECTOR",
-      "team": "C. D. FÚTBOL SALA LUQUE",
-      "played": 6,
+      "name": "ESPADAS DE LA TORRE, JOSE ANGEL",
+      "team": "C.D. ASOC. JUVENIL PALENCIANA",
+      "played": 7,
       "goals": 6,
       "penalties": 0,
-      "average": 1.0
+      "average": 0.8571
     },
     {
-      "name": "CASADO PÉREZ, MARTÍN",
-      "team": "C.D. ENCINAS REALES C.F.",
+      "name": "CASTELL REQUENA, ESTEBAN",
+      "team": "C.D. MIRAGENIL F.S. CODIMAR",
       "played": 7,
       "goals": 6,
       "penalties": 0,
@@ -1910,14 +1926,6 @@
       "average": 1.25
     },
     {
-      "name": "MARTÍN CÁLIZ, ALEJANDRO",
-      "team": "C.D. BOCA F.S. PRIEGO",
-      "played": 5,
-      "goals": 5,
-      "penalties": 0,
-      "average": 1.0
-    },
-    {
       "name": "GALLEGO SALAMANCA, JORGE",
       "team": "C.D. TOXAR",
       "played": 5,
@@ -1928,30 +1936,14 @@
     {
       "name": "SÁNCHEZ BERMÚDEZ, DANIEL",
       "team": "C.D. BOCA F.S. PRIEGO",
-      "played": 5,
-      "goals": 5,
-      "penalties": 0,
-      "average": 1.0
-    },
-    {
-      "name": "SOME LOPEZ, ALVARO",
-      "team": "C.D. ARAS FUTSAL",
       "played": 6,
       "goals": 5,
       "penalties": 0,
       "average": 0.8333
     },
     {
-      "name": "COBOS AYORA, HUGO",
-      "team": "C.D. ASOC. JUVENIL PALENCIANA",
-      "played": 6,
-      "goals": 5,
-      "penalties": 0,
-      "average": 0.8333
-    },
-    {
-      "name": "ESPADAS DE LA TORRE, JOSE ANGEL",
-      "team": "C.D. ASOC. JUVENIL PALENCIANA",
+      "name": "MARTÍN CÁLIZ, ALEJANDRO",
+      "team": "C.D. BOCA F.S. PRIEGO",
       "played": 6,
       "goals": 5,
       "penalties": 0,
@@ -1974,6 +1966,22 @@
       "average": 0.7143
     },
     {
+      "name": "COBOS AYORA, HUGO",
+      "team": "C.D. ASOC. JUVENIL PALENCIANA",
+      "played": 7,
+      "goals": 5,
+      "penalties": 0,
+      "average": 0.7143
+    },
+    {
+      "name": "SOME LOPEZ, ALVARO",
+      "team": "C.D. ARAS FUTSAL",
+      "played": 7,
+      "goals": 5,
+      "penalties": 0,
+      "average": 0.7143
+    },
+    {
       "name": "ALMANSA POLO, ALEJANDRO",
       "team": "C.D. MENCIANA CENTRO CICLOTURISTA SUBBETICA",
       "played": 7,
@@ -1990,6 +1998,14 @@
       "average": 0.7143
     },
     {
+      "name": "OSUNA CAÑETE, DIEGO",
+      "team": "C. D. FÚTBOL SALA LUQUE",
+      "played": 8,
+      "goals": 5,
+      "penalties": 0,
+      "average": 0.625
+    },
+    {
       "name": "CORPAS CRIADO, NATALIA MARIA",
       "team": "C.D. CABRA F.S.",
       "played": 8,
@@ -2000,22 +2016,6 @@
     {
       "name": "PEREZ PIÑA, PABLO",
       "team": "C.D. MIRAGENIL F.S. CODIMAR",
-      "played": 4,
-      "goals": 4,
-      "penalties": 0,
-      "average": 1.0
-    },
-    {
-      "name": "QUINTERO POSTIGO, VÍCTOR",
-      "team": "C.D. BOCA F.S. PRIEGO",
-      "played": 4,
-      "goals": 4,
-      "penalties": 0,
-      "average": 1.0
-    },
-    {
-      "name": "CARRILLO AGUILERA, ELÍAS",
-      "team": "C.D. BOCA F.S. PRIEGO",
       "played": 5,
       "goals": 4,
       "penalties": 0,
@@ -2030,8 +2030,8 @@
       "average": 0.8
     },
     {
-      "name": "CALERO JIMÉNEZ, ANGEL",
-      "team": "C.D. MIRAGENIL F.S. CODIMAR",
+      "name": "QUINTERO POSTIGO, VÍCTOR",
+      "team": "C.D. BOCA F.S. PRIEGO",
       "played": 5,
       "goals": 4,
       "penalties": 0,
@@ -2046,7 +2046,23 @@
       "average": 0.6667
     },
     {
-      "name": "MONTES MARTIN, ALEJANDRO",
+      "name": "CARRILLO AGUILERA, ELÍAS",
+      "team": "C.D. BOCA F.S. PRIEGO",
+      "played": 6,
+      "goals": 4,
+      "penalties": 0,
+      "average": 0.6667
+    },
+    {
+      "name": "CALIZ SANCHEZ, ALONSO",
+      "team": "C.D. TOXAR",
+      "played": 7,
+      "goals": 4,
+      "penalties": 0,
+      "average": 0.5714
+    },
+    {
+      "name": "CABALLERO MOLINA, JAVIER",
       "team": "C.D. ARAS FUTSAL",
       "played": 7,
       "goals": 4,
@@ -2054,8 +2070,16 @@
       "average": 0.5714
     },
     {
-      "name": "CALIZ SANCHEZ, ALONSO",
-      "team": "C.D. TOXAR",
+      "name": "MERINO CEJUDO, SAMUEL",
+      "team": "C.D. MIRAGENIL F.S. CODIMAR",
+      "played": 7,
+      "goals": 4,
+      "penalties": 0,
+      "average": 0.5714
+    },
+    {
+      "name": "MONTES MARTIN, ALEJANDRO",
+      "team": "C.D. ARAS FUTSAL",
       "played": 7,
       "goals": 4,
       "penalties": 0,
@@ -2070,14 +2094,6 @@
       "average": 1.5
     },
     {
-      "name": "MARIN CAMPOS, PAULA",
-      "team": "C. D. ALBENDÍN CAPRICHO DEL GUADAJOZ",
-      "played": 5,
-      "goals": 3,
-      "penalties": 0,
-      "average": 0.6
-    },
-    {
       "name": "ARROYO MONTES, DANIEL",
       "team": "C.D. CABRA F.S.",
       "played": 5,
@@ -2086,12 +2102,28 @@
       "average": 0.6
     },
     {
-      "name": "GARCIA BORREGO, CRISTIAN",
-      "team": "C.D. MIRAGENIL F.S. CODIMAR",
+      "name": "MARIN CAMPOS, PAULA",
+      "team": "C. D. ALBENDÍN CAPRICHO DEL GUADAJOZ",
       "played": 5,
       "goals": 3,
       "penalties": 0,
       "average": 0.6
+    },
+    {
+      "name": "GARCIA BORREGO, CRISTIAN",
+      "team": "C.D. MIRAGENIL F.S. CODIMAR",
+      "played": 6,
+      "goals": 3,
+      "penalties": 0,
+      "average": 0.5
+    },
+    {
+      "name": "ROMERO MONTES, MANUEL",
+      "team": "C.D. BOCA F.S. PRIEGO",
+      "played": 6,
+      "goals": 3,
+      "penalties": 0,
+      "average": 0.5
     },
     {
       "name": "LUNA MEJIAS, ROQUE",
@@ -2102,40 +2134,8 @@
       "average": 0.5
     },
     {
-      "name": "CABALLERO MOLINA, JAVIER",
-      "team": "C.D. ARAS FUTSAL",
-      "played": 6,
-      "goals": 3,
-      "penalties": 0,
-      "average": 0.5
-    },
-    {
-      "name": "MERINO CEJUDO, SAMUEL",
-      "team": "C.D. MIRAGENIL F.S. CODIMAR",
-      "played": 6,
-      "goals": 3,
-      "penalties": 0,
-      "average": 0.5
-    },
-    {
-      "name": "OSUNA CAÑETE, DIEGO",
-      "team": "C. D. FÚTBOL SALA LUQUE",
-      "played": 7,
-      "goals": 3,
-      "penalties": 0,
-      "average": 0.4286
-    },
-    {
-      "name": "MESA HURTADO, ÁNGEL",
+      "name": "BAREAS ALGAR, JESÚS",
       "team": "C.D. ENCINAS REALES C.F.",
-      "played": 7,
-      "goals": 3,
-      "penalties": 0,
-      "average": 0.4286
-    },
-    {
-      "name": "LOPEZ JIMENEZ, MANUEL",
-      "team": "C. D. FÚTBOL SALA LUQUE",
       "played": 7,
       "goals": 3,
       "penalties": 0,
@@ -2150,6 +2150,38 @@
       "average": 0.4286
     },
     {
+      "name": "EXPOSITO MARIN, CARLOS",
+      "team": "C. D. FÚTBOL SALA LUQUE",
+      "played": 8,
+      "goals": 3,
+      "penalties": 0,
+      "average": 0.375
+    },
+    {
+      "name": "TELLADO LÓPEZ, DAVID",
+      "team": "C.D. ARAS FUTSAL",
+      "played": 8,
+      "goals": 3,
+      "penalties": 0,
+      "average": 0.375
+    },
+    {
+      "name": "LOPEZ JIMENEZ, MANUEL",
+      "team": "C. D. FÚTBOL SALA LUQUE",
+      "played": 8,
+      "goals": 3,
+      "penalties": 0,
+      "average": 0.375
+    },
+    {
+      "name": "MESA HURTADO, ÁNGEL",
+      "team": "C.D. ENCINAS REALES C.F.",
+      "played": 8,
+      "goals": 3,
+      "penalties": 0,
+      "average": 0.375
+    },
+    {
       "name": "MOYANO NUCETE, JESUS",
       "team": "C. D. ALBENDÍN CAPRICHO DEL GUADAJOZ",
       "played": 3,
@@ -2160,30 +2192,14 @@
     {
       "name": "RUIZ GONZÁLEZ, JESÚS",
       "team": "C.D. ARAS FUTSAL",
-      "played": 4,
-      "goals": 2,
-      "penalties": 0,
-      "average": 0.5
-    },
-    {
-      "name": "PONTES ARJONA, GABRIELA DEL CARMEN",
-      "team": "C.D. ASOC. JUVENIL PALENCIANA",
       "played": 5,
       "goals": 2,
-      "penalties": 1,
+      "penalties": 0,
       "average": 0.4
     },
     {
       "name": "DE LAS MORENAS GALVEZ, LUCAS",
       "team": "C.D. TOXAR",
-      "played": 5,
-      "goals": 2,
-      "penalties": 0,
-      "average": 0.4
-    },
-    {
-      "name": "ROMERO MONTES, MANUEL",
-      "team": "C.D. BOCA F.S. PRIEGO",
       "played": 5,
       "goals": 2,
       "penalties": 0,
@@ -2198,16 +2214,32 @@
       "average": 0.4
     },
     {
-      "name": "BONILLA CASTRO, ISAAC",
-      "team": "C.D. CABRA F.S.",
+      "name": "GUTIÉRREZ MATAS, MANUELA",
+      "team": "C.D. BOCA F.S. PRIEGO",
+      "played": 5,
+      "goals": 2,
+      "penalties": 0,
+      "average": 0.4
+    },
+    {
+      "name": "MONTES GARCÍA, ALBERTO",
+      "team": "C.D. BOCA F.S. PRIEGO",
       "played": 6,
       "goals": 2,
       "penalties": 0,
       "average": 0.3333
     },
     {
-      "name": "BAREAS ALGAR, JESÚS",
-      "team": "C.D. ENCINAS REALES C.F.",
+      "name": "PONTES ARJONA, GABRIELA DEL CARMEN",
+      "team": "C.D. ASOC. JUVENIL PALENCIANA",
+      "played": 6,
+      "goals": 2,
+      "penalties": 1,
+      "average": 0.3333
+    },
+    {
+      "name": "BONILLA CASTRO, ISAAC",
+      "team": "C.D. CABRA F.S.",
       "played": 6,
       "goals": 2,
       "penalties": 0,
@@ -2222,64 +2254,16 @@
       "average": 0.3333
     },
     {
-      "name": "MARTIN GRANADOS, RUBEN",
-      "team": "C.D. MIRAGENIL F.S. CODIMAR",
-      "played": 6,
+      "name": "ARROYO CHACON, DAVID",
+      "team": "C.D. CABRA F.S.",
+      "played": 7,
       "goals": 2,
       "penalties": 0,
-      "average": 0.3333
+      "average": 0.2857
     },
     {
       "name": "POZO QUESADA, MARCOS",
       "team": "C.D. ASOC. JUVENIL PALENCIANA",
-      "played": 6,
-      "goals": 2,
-      "penalties": 0,
-      "average": 0.3333
-    },
-    {
-      "name": "MONTES GARCÍA, ALBERTO",
-      "team": "C.D. BOCA F.S. PRIEGO",
-      "played": 6,
-      "goals": 2,
-      "penalties": 0,
-      "average": 0.3333
-    },
-    {
-      "name": "LOZANO DELGADO, GERMAN",
-      "team": "C.D. ENCINAS REALES C.F.",
-      "played": 7,
-      "goals": 2,
-      "penalties": 0,
-      "average": 0.2857
-    },
-    {
-      "name": "TELLADO LÓPEZ, DAVID",
-      "team": "C.D. ARAS FUTSAL",
-      "played": 7,
-      "goals": 2,
-      "penalties": 0,
-      "average": 0.2857
-    },
-    {
-      "name": "LEBRÓN SÁNCHEZ, ISRAEL",
-      "team": "C.D. ENCINAS REALES C.F.",
-      "played": 7,
-      "goals": 2,
-      "penalties": 0,
-      "average": 0.2857
-    },
-    {
-      "name": "BAENA RABADAN, PACO",
-      "team": "C. D. FÚTBOL SALA LUQUE",
-      "played": 7,
-      "goals": 2,
-      "penalties": 0,
-      "average": 0.2857
-    },
-    {
-      "name": "ARROYO CHACON, DAVID",
-      "team": "C.D. CABRA F.S.",
       "played": 7,
       "goals": 2,
       "penalties": 0,
@@ -2294,6 +2278,14 @@
       "average": 0.2857
     },
     {
+      "name": "MARTIN GRANADOS, RUBEN",
+      "team": "C.D. MIRAGENIL F.S. CODIMAR",
+      "played": 7,
+      "goals": 2,
+      "penalties": 0,
+      "average": 0.2857
+    },
+    {
       "name": "CASTRO LUQUE, ANTONIO",
       "team": "C.D. CABRA F.S.",
       "played": 7,
@@ -2302,24 +2294,48 @@
       "average": 0.2857
     },
     {
-      "name": "EXPOSITO MARIN, CARLOS",
-      "team": "C. D. FÚTBOL SALA LUQUE",
+      "name": "ROJAS GONCHUK, AARON",
+      "team": "C.D. ASOC. JUVENIL PALENCIANA",
       "played": 7,
       "goals": 2,
       "penalties": 0,
       "average": 0.2857
     },
     {
-      "name": "MURIEL JURADO, ANTONIO JESUS",
-      "team": "C.D. MIRAGENIL F.S. CODIMAR",
-      "played": 3,
-      "goals": 1,
+      "name": "LOZANO DELGADO, GERMAN",
+      "team": "C.D. ENCINAS REALES C.F.",
+      "played": 8,
+      "goals": 2,
       "penalties": 0,
-      "average": 0.3333
+      "average": 0.25
     },
     {
-      "name": "ORTIZ GIL, RAFAEL",
-      "team": "C.D. BOCA F.S. PRIEGO",
+      "name": "LEBRÓN SÁNCHEZ, ISRAEL",
+      "team": "C.D. ENCINAS REALES C.F.",
+      "played": 8,
+      "goals": 2,
+      "penalties": 0,
+      "average": 0.25
+    },
+    {
+      "name": "BAENA RABADAN, PACO",
+      "team": "C. D. FÚTBOL SALA LUQUE",
+      "played": 8,
+      "goals": 2,
+      "penalties": 0,
+      "average": 0.25
+    },
+    {
+      "name": "NAVALÓN MELERO, MOISÉS",
+      "team": "C.D. ASOC. JUVENIL PALENCIANA",
+      "played": 2,
+      "goals": 1,
+      "penalties": 0,
+      "average": 0.5
+    },
+    {
+      "name": "MURIEL JURADO, ANTONIO JESUS",
+      "team": "C.D. MIRAGENIL F.S. CODIMAR",
       "played": 3,
       "goals": 1,
       "penalties": 0,
@@ -2334,15 +2350,7 @@
       "average": 0.3333
     },
     {
-      "name": "GUTIÉRREZ MATAS, MANUELA",
-      "team": "C.D. BOCA F.S. PRIEGO",
-      "played": 4,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.25
-    },
-    {
-      "name": "VALDIVIA NOCETE, HUGO",
+      "name": "ORTIZ GIL, RAFAEL",
       "team": "C.D. BOCA F.S. PRIEGO",
       "played": 4,
       "goals": 1,
@@ -2352,30 +2360,6 @@
     {
       "name": "LEIVA TORRALBO, JORGE",
       "team": "C.D. ARAS FUTSAL",
-      "played": 4,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.25
-    },
-    {
-      "name": "RUIZ-RUANO MATAS, MARTÍN",
-      "team": "C.D. BOCA F.S. PRIEGO",
-      "played": 5,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.2
-    },
-    {
-      "name": "LEON VALLE, ANGEL",
-      "team": "C. D. ALBENDÍN CAPRICHO DEL GUADAJOZ",
-      "played": 5,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.2
-    },
-    {
-      "name": "CARMONA PALOS, DAVID",
-      "team": "C.D. MIRAGENIL F.S. CODIMAR",
       "played": 5,
       "goals": 1,
       "penalties": 0,
@@ -2390,8 +2374,8 @@
       "average": 0.2
     },
     {
-      "name": "CERVERA VISO, IVÁN",
-      "team": "C.D. ARAS FUTSAL",
+      "name": "LEON VALLE, ANGEL",
+      "team": "C. D. ALBENDÍN CAPRICHO DEL GUADAJOZ",
       "played": 5,
       "goals": 1,
       "penalties": 0,
@@ -2406,12 +2390,12 @@
       "average": 0.2
     },
     {
-      "name": "ORTIZ JURADO, ANGELICA",
-      "team": "C. D. FÚTBOL SALA LUQUE",
-      "played": 6,
+      "name": "VALDIVIA NOCETE, HUGO",
+      "team": "C.D. BOCA F.S. PRIEGO",
+      "played": 5,
       "goals": 1,
       "penalties": 0,
-      "average": 0.1667
+      "average": 0.2
     },
     {
       "name": "NAVARRO ORTIZ, MARTIN",
@@ -2430,16 +2414,16 @@
       "average": 0.1667
     },
     {
-      "name": "ROJAS GONCHUK, AARON",
-      "team": "C.D. ASOC. JUVENIL PALENCIANA",
+      "name": "RUIZ-RUANO MATAS, MARTÍN",
+      "team": "C.D. BOCA F.S. PRIEGO",
       "played": 6,
       "goals": 1,
       "penalties": 0,
       "average": 0.1667
     },
     {
-      "name": "CABRERA AGUILAR, MARIO",
-      "team": "C.D. ASOC. JUVENIL PALENCIANA",
+      "name": "CARMONA PALOS, DAVID",
+      "team": "C.D. MIRAGENIL F.S. CODIMAR",
       "played": 6,
       "goals": 1,
       "penalties": 0,
@@ -2452,6 +2436,30 @@
       "goals": 1,
       "penalties": 0,
       "average": 0.1667
+    },
+    {
+      "name": "CERVERA VISO, IVÁN",
+      "team": "C.D. ARAS FUTSAL",
+      "played": 6,
+      "goals": 1,
+      "penalties": 0,
+      "average": 0.1667
+    },
+    {
+      "name": "CABRERA AGUILAR, MARIO",
+      "team": "C.D. ASOC. JUVENIL PALENCIANA",
+      "played": 7,
+      "goals": 1,
+      "penalties": 0,
+      "average": 0.1429
+    },
+    {
+      "name": "ORTIZ JURADO, ANGELICA",
+      "team": "C. D. FÚTBOL SALA LUQUE",
+      "played": 7,
+      "goals": 1,
+      "penalties": 0,
+      "average": 0.1429
     },
     {
       "name": "OSUNA BAENA, MANUEL",
@@ -3352,7 +3360,7 @@
   "season": "2026-2027",
   "team": "C.D. MENCIANA CENTRO CICLOTURISTA SUBBETICA",
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=49520234&CodGrupo=49520774&CodTemporada=22",
-  "updated_at": "2026-11-29T17:52:14.273592+00:00",
+  "updated_at": "2026-11-30T00:14:12.173488+00:00",
   "rounds": [
     1,
     2,
@@ -3525,7 +3533,7 @@
       "date": "2026-11-30",
       "time": "19:30",
       "venue": "Doña Mencia - PMD ALCALDE JULIO PRIEGO (PABELLON)",
-      "state": "Fecha de jornada",
+      "state": "Programado",
       "played": false,
       "home_score": null,
       "away_score": null,
@@ -3933,7 +3941,7 @@
     }
   ],
   "staff_source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=34369965",
-  "staff_updated_at": "2026-11-28T02:00:57.093497+00:00",
-  "staff_status": "cached",
-  "details_status": "pending"
+  "staff_updated_at": "2026-11-30T00:14:12.792204+00:00",
+  "staff_status": "verified",
+  "details_status": "verified"
 }
