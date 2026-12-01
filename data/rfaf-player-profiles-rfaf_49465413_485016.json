@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T11:51:56.749837+00:00",
+  "updated_at": "2026-12-01T12:02:19.421129+00:00",
   "profiles": {
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=41413481&codacta=2718896&nueva_ventana=": {
       "name": "GARCÍA PÉREZ, ADRIÁN",
@@ -132,7 +132,7 @@
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32792076&codacta=2718896&nueva_ventana=": {
       "name": "PEREZ REYES, MARIO",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32792076&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32792076&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -140,19 +140,19 @@
           "rows": [
             [
               "Convocados",
-              "4"
+              "6"
             ],
             [
               "Titular",
-              "3"
+              "4"
             ],
             [
               "Suplente",
-              "1"
+              "2"
             ],
             [
               "Jugados",
-              "4"
+              "6"
             ]
           ]
         },
@@ -186,19 +186,18 @@
             ],
             [
               "Goles por partido",
-              "0.3"
+              "0.2"
             ]
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:08.325092+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:22.292716+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=45756575&codacta=2718896&nueva_ventana=": {
       "name": "TRUJILLO MARTÍNEZ, GUILLERMO",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=45756575&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=45756575&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -206,11 +205,11 @@
           "rows": [
             [
               "Convocados",
-              "4"
+              "6"
             ],
             [
               "Titular",
-              "3"
+              "5"
             ],
             [
               "Suplente",
@@ -218,7 +217,7 @@
             ],
             [
               "Jugados",
-              "3"
+              "5"
             ]
           ]
         },
@@ -252,15 +251,14 @@
             ],
             [
               "Goles por partido",
-              "0.5"
+              "0.3"
             ]
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:18.501351+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:32.288040+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=41522239&codacta=2718896&nueva_ventana=": {
       "name": "MAIRELES RAMÍREZ, MANUEL",
@@ -325,143 +323,12 @@
       ],
       "updated_at": "2026-11-26T05:15:14.735138+00:00",
       "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7
+      "stats_round": 7,
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=38114138&codacta=2718896&nueva_ventana=": {
       "name": "GONZALEZ DELGADO, MARCOS",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=38114138&codacta=2718907&nueva_ventana=0",
-      "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
-      "sections": [
-        {
-          "title": "Partidos",
-          "rows": [
-            [
-              "Convocados",
-              "4"
-            ],
-            [
-              "Titular",
-              "1"
-            ],
-            [
-              "Suplente",
-              "3"
-            ],
-            [
-              "Jugados",
-              "3"
-            ]
-          ]
-        },
-        {
-          "title": "Sanciones",
-          "rows": [
-            [
-              "Total",
-              "1"
-            ],
-            [
-              "Tarjeta amarilla",
-              "1"
-            ],
-            [
-              "Doble tarjeta amarilla",
-              "0"
-            ],
-            [
-              "Tarjeta roja",
-              "0"
-            ]
-          ]
-        },
-        {
-          "title": "Goles",
-          "rows": [
-            [
-              "Total",
-              "0"
-            ],
-            [
-              "Goles por partido",
-              "0.0"
-            ]
-          ]
-        }
-      ],
-      "updated_at": "2026-11-12T11:09:09.313606+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
-    },
-    "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=41621166&codacta=2718896&nueva_ventana=": {
-      "name": "LUQUE PÉREZ, JOSÉ",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=41621166&codacta=2718907&nueva_ventana=0",
-      "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
-      "sections": [
-        {
-          "title": "Partidos",
-          "rows": [
-            [
-              "Convocados",
-              "4"
-            ],
-            [
-              "Titular",
-              "1"
-            ],
-            [
-              "Suplente",
-              "3"
-            ],
-            [
-              "Jugados",
-              "3"
-            ]
-          ]
-        },
-        {
-          "title": "Sanciones",
-          "rows": [
-            [
-              "Total",
-              "0"
-            ],
-            [
-              "Tarjeta amarilla",
-              "0"
-            ],
-            [
-              "Doble tarjeta amarilla",
-              "0"
-            ],
-            [
-              "Tarjeta roja",
-              "0"
-            ]
-          ]
-        },
-        {
-          "title": "Goles",
-          "rows": [
-            [
-              "Total",
-              "0"
-            ],
-            [
-              "Goles por partido",
-              "0.0"
-            ]
-          ]
-        }
-      ],
-      "updated_at": "2026-11-12T11:09:19.299113+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
-    },
-    "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=46198671&codacta=2718896&nueva_ventana=": {
-      "name": "RUIZ FERNÁNDEZ, MARIO",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=46198671&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=38114138&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -490,6 +357,71 @@
           "rows": [
             [
               "Total",
+              "1"
+            ],
+            [
+              "Tarjeta amarilla",
+              "1"
+            ],
+            [
+              "Doble tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Tarjeta roja",
+              "0"
+            ]
+          ]
+        },
+        {
+          "title": "Goles",
+          "rows": [
+            [
+              "Total",
+              "0"
+            ],
+            [
+              "Goles por partido",
+              "0.0"
+            ]
+          ]
+        }
+      ],
+      "updated_at": "2026-12-01T12:02:23.265172+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
+    },
+    "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=41621166&codacta=2718896&nueva_ventana=": {
+      "name": "LUQUE PÉREZ, JOSÉ",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=41621166&codacta=2718920&nueva_ventana=0",
+      "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
+      "sections": [
+        {
+          "title": "Partidos",
+          "rows": [
+            [
+              "Convocados",
+              "6"
+            ],
+            [
+              "Titular",
+              "1"
+            ],
+            [
+              "Suplente",
+              "5"
+            ],
+            [
+              "Jugados",
+              "4"
+            ]
+          ]
+        },
+        {
+          "title": "Sanciones",
+          "rows": [
+            [
+              "Total",
               "0"
             ],
             [
@@ -520,10 +452,74 @@
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:13.489067+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:33.105173+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
+    },
+    "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=46198671&codacta=2718896&nueva_ventana=": {
+      "name": "RUIZ FERNÁNDEZ, MARIO",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=46198671&codacta=2718920&nueva_ventana=0",
+      "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
+      "sections": [
+        {
+          "title": "Partidos",
+          "rows": [
+            [
+              "Convocados",
+              "6"
+            ],
+            [
+              "Titular",
+              "2"
+            ],
+            [
+              "Suplente",
+              "4"
+            ],
+            [
+              "Jugados",
+              "4"
+            ]
+          ]
+        },
+        {
+          "title": "Sanciones",
+          "rows": [
+            [
+              "Total",
+              "0"
+            ],
+            [
+              "Tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Doble tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Tarjeta roja",
+              "0"
+            ]
+          ]
+        },
+        {
+          "title": "Goles",
+          "rows": [
+            [
+              "Total",
+              "0"
+            ],
+            [
+              "Goles por partido",
+              "0.0"
+            ]
+          ]
+        }
+      ],
+      "updated_at": "2026-12-01T12:02:27.102809+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=49791280&codacta=2718896&nueva_ventana=": {
       "name": "DELGADO ROMÁN, HUGO",
@@ -588,7 +584,8 @@
       ],
       "updated_at": "2026-11-26T05:15:16.732146+00:00",
       "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7
+      "stats_round": 7,
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=30800742&codacta=2718891&nueva_ventana=": {
       "name": "RODRÍGUEZ JIMÉNEZ, LUCAS",
@@ -1669,7 +1666,7 @@
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=45834497&codacta=2718892&nueva_ventana=": {
       "name": "MONTILLA ALTEZ, ISMAEL",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=45834497&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=45834497&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -1677,11 +1674,11 @@
           "rows": [
             [
               "Convocados",
-              "3"
+              "5"
             ],
             [
               "Titular",
-              "2"
+              "4"
             ],
             [
               "Suplente",
@@ -1689,7 +1686,7 @@
             ],
             [
               "Jugados",
-              "3"
+              "5"
             ]
           ]
         },
@@ -1728,14 +1725,13 @@
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:06.741202+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:20.298469+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32752743&codacta=2718896&nueva_ventana=": {
       "name": "MARIN URBANO, ADRIAN",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32752743&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32752743&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -1743,19 +1739,19 @@
           "rows": [
             [
               "Convocados",
-              "4"
+              "6"
             ],
             [
               "Titular",
-              "3"
+              "4"
             ],
             [
               "Suplente",
-              "1"
+              "2"
             ],
             [
               "Jugados",
-              "4"
+              "5"
             ]
           ]
         },
@@ -1785,7 +1781,7 @@
           "rows": [
             [
               "Total",
-              "4"
+              "6"
             ],
             [
               "Goles por partido",
@@ -1794,14 +1790,13 @@
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:12.470487+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:26.100382+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32753076&codacta=2718896&nueva_ventana=": {
       "name": "GORDILLO MOLINA, JUAN JOSE",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32753076&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32753076&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -1809,7 +1804,7 @@
           "rows": [
             [
               "Convocados",
-              "2"
+              "4"
             ],
             [
               "Titular",
@@ -1817,11 +1812,11 @@
             ],
             [
               "Suplente",
-              "1"
+              "3"
             ],
             [
               "Jugados",
-              "2"
+              "4"
             ]
           ]
         },
@@ -1851,7 +1846,7 @@
           "rows": [
             [
               "Total",
-              "1"
+              "2"
             ],
             [
               "Goles por partido",
@@ -1860,14 +1855,13 @@
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:14.314936+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:28.090846+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=25147085&codacta=2718896&nueva_ventana=": {
       "name": "DE LA TORRE RAMIREZ, RODRIGO",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=25147085&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=25147085&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -1875,19 +1869,19 @@
           "rows": [
             [
               "Convocados",
-              "4"
+              "7"
             ],
             [
               "Titular",
-              "2"
+              "3"
             ],
             [
               "Suplente",
-              "2"
+              "4"
             ],
             [
               "Jugados",
-              "4"
+              "6"
             ]
           ]
         },
@@ -1917,19 +1911,18 @@
           "rows": [
             [
               "Total",
-              "2"
+              "4"
             ],
             [
               "Goles por partido",
-              "0.5"
+              "0.6"
             ]
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:17.300875+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:31.275679+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32752553&codacta=2718892&nueva_ventana=": {
       "name": "ÉCIJA BUJALANCE, SERGIO",
@@ -1994,11 +1987,12 @@
       ],
       "updated_at": "2026-11-26T05:15:22.529973+00:00",
       "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7
+      "stats_round": 7,
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=18930956&codacta=2718892&nueva_ventana=": {
       "name": "CORTES BLANCA, SOFIA",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=18930956&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=18930956&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -2006,11 +2000,11 @@
           "rows": [
             [
               "Convocados",
-              "3"
+              "5"
             ],
             [
               "Titular",
-              "0"
+              "2"
             ],
             [
               "Suplente",
@@ -2018,7 +2012,7 @@
             ],
             [
               "Jugados",
-              "3"
+              "5"
             ]
           ]
         },
@@ -2057,14 +2051,13 @@
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:10.293674+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:24.099162+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=22326017&codacta=2718896&nueva_ventana=": {
       "name": "JURADO ORDOÑEZ, MARCOS",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=22326017&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=22326017&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -2072,7 +2065,7 @@
           "rows": [
             [
               "Convocados",
-              "4"
+              "6"
             ],
             [
               "Titular",
@@ -2080,11 +2073,11 @@
             ],
             [
               "Suplente",
-              "3"
+              "5"
             ],
             [
               "Jugados",
-              "4"
+              "6"
             ]
           ]
         },
@@ -2114,23 +2107,22 @@
           "rows": [
             [
               "Total",
-              "2"
+              "4"
             ],
             [
               "Goles por partido",
-              "0.5"
+              "0.7"
             ]
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:16.484098+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:30.090852+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32752967&codacta=2718892&nueva_ventana=": {
       "name": "PRIEGO MONTES, LUIS",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32752967&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32752967&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -2138,7 +2130,7 @@
           "rows": [
             [
               "Convocados",
-              "3"
+              "6"
             ],
             [
               "Titular",
@@ -2146,11 +2138,11 @@
             ],
             [
               "Suplente",
-              "2"
+              "5"
             ],
             [
               "Jugados",
-              "3"
+              "5"
             ]
           ]
         },
@@ -2159,11 +2151,11 @@
           "rows": [
             [
               "Total",
-              "0"
+              "1"
             ],
             [
               "Tarjeta amarilla",
-              "0"
+              "1"
             ],
             [
               "Doble tarjeta amarilla",
@@ -2180,19 +2172,18 @@
           "rows": [
             [
               "Total",
-              "1"
+              "5"
             ],
             [
               "Goles por partido",
-              "0.3"
+              "0.8"
             ]
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:20.296552+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:34.317452+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=8499406&codacta=2718896&nueva_ventana=": {
       "name": "VERA TORRES, RAFAEL",
@@ -2257,7 +2248,8 @@
       ],
       "updated_at": "2026-11-26T05:15:15.537764+00:00",
       "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7
+      "stats_round": 7,
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=8499440&codacta=2718896&nueva_ventana=": {
       "name": "JIMENEZ POYATO, JOSE ANTONIO",
@@ -2322,7 +2314,8 @@
       ],
       "updated_at": "2026-11-26T05:15:19.694011+00:00",
       "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7
+      "stats_round": 7,
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=15704994&codacta=2718896&nueva_ventana=": {
       "name": "MONTES MESA, ALVARO",
@@ -2387,11 +2380,12 @@
       ],
       "updated_at": "2026-11-26T05:15:21.519349+00:00",
       "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7
+      "stats_round": 7,
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=27016442&codacta=2718896&nueva_ventana=": {
       "name": "TORO BRIONES, DANIEL",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=27016442&codacta=2718916&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=27016442&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -2399,11 +2393,11 @@
           "rows": [
             [
               "Convocados",
-              "2"
+              "3"
             ],
             [
               "Titular",
-              "1"
+              "2"
             ],
             [
               "Suplente",
@@ -2411,7 +2405,7 @@
             ],
             [
               "Jugados",
-              "1"
+              "2"
             ]
           ]
         },
@@ -2450,10 +2444,9 @@
           ]
         }
       ],
-      "updated_at": "2026-11-26T05:15:24.715812+00:00",
-      "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:21.095970+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32752892&codacta=2718896&nueva_ventana=": {
       "name": "MONTES RECIO, SERGIO",
@@ -2519,7 +2512,7 @@
       "updated_at": "2026-11-26T05:15:13.548256+00:00",
       "stats_signature": "7248ffe47b5a0090",
       "stats_round": 7,
-      "failed_at": "2026-11-28T19:00:08.041325+00:00"
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=8499457&codacta=2718896&nueva_ventana=": {
       "name": "GOMEZ CUBERO, PABLO",
@@ -2584,7 +2577,8 @@
       ],
       "updated_at": "2026-11-26T05:15:18.561235+00:00",
       "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7
+      "stats_round": 7,
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=26220225&codacta=2718896&nueva_ventana=": {
       "name": "ABOUELALAM EL BARHMI, ADAM",
@@ -2649,11 +2643,12 @@
       ],
       "updated_at": "2026-11-26T05:15:23.735970+00:00",
       "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7
+      "stats_round": 7,
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=38114064&codacta=2718896&nueva_ventana=": {
       "name": "GONZALEZ DELGADO, LEO",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=38114064&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=38114064&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -2661,7 +2656,7 @@
           "rows": [
             [
               "Convocados",
-              "3"
+              "4"
             ],
             [
               "Titular",
@@ -2669,7 +2664,7 @@
             ],
             [
               "Suplente",
-              "3"
+              "4"
             ],
             [
               "Jugados",
@@ -2712,14 +2707,13 @@
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:11.310675+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:25.240173+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=36764049&codacta=2718896&nueva_ventana=": {
       "name": "ESCALONA QUIRÓS, JUAN ANTONIO",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=36764049&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=36764049&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -2778,10 +2772,9 @@
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:15.321642+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:29.097797+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=41524062&codacta=2718896&nueva_ventana=": {
       "name": "GARCÍA MIRANDA, JESÚS",
@@ -2847,7 +2840,7 @@
       "updated_at": "2026-11-12T11:09:21.302860+00:00",
       "stats_signature": "10b01ec8302af0a6",
       "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=50093929&codacta=2718896&nueva_ventana=": {
       "name": "RAMÍREZ PÉREZ, DIEGO",
@@ -2912,7 +2905,8 @@
       ],
       "updated_at": "2026-11-26T05:15:20.691182+00:00",
       "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7
+      "stats_round": 7,
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=25301986&codacta=2718897&nueva_ventana=": {
       "name": "VERDUGO MORALES, JOSE FRANCISCO",
@@ -3285,7 +3279,7 @@
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32792076&codacta=2718891&nueva_ventana=": {
       "name": "PEREZ REYES, MARIO",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32792076&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32792076&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -3293,19 +3287,19 @@
           "rows": [
             [
               "Convocados",
-              "4"
+              "6"
             ],
             [
               "Titular",
-              "3"
+              "4"
             ],
             [
               "Suplente",
-              "1"
+              "2"
             ],
             [
               "Jugados",
-              "4"
+              "6"
             ]
           ]
         },
@@ -3339,19 +3333,18 @@
             ],
             [
               "Goles por partido",
-              "0.3"
+              "0.2"
             ]
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:08.325092+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:22.292716+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=45756575&codacta=2718891&nueva_ventana=": {
       "name": "TRUJILLO MARTÍNEZ, GUILLERMO",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=45756575&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=45756575&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -3359,11 +3352,11 @@
           "rows": [
             [
               "Convocados",
-              "4"
+              "6"
             ],
             [
               "Titular",
-              "3"
+              "5"
             ],
             [
               "Suplente",
@@ -3371,7 +3364,7 @@
             ],
             [
               "Jugados",
-              "3"
+              "5"
             ]
           ]
         },
@@ -3405,15 +3398,14 @@
             ],
             [
               "Goles por partido",
-              "0.5"
+              "0.3"
             ]
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:18.501351+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:32.288040+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=41522239&codacta=2718891&nueva_ventana=": {
       "name": "MAIRELES RAMÍREZ, MANUEL",
@@ -3478,11 +3470,12 @@
       ],
       "updated_at": "2026-11-26T05:15:14.735138+00:00",
       "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7
+      "stats_round": 7,
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=38114138&codacta=2718891&nueva_ventana=": {
       "name": "GONZALEZ DELGADO, MARCOS",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=38114138&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=38114138&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -3490,7 +3483,7 @@
           "rows": [
             [
               "Convocados",
-              "4"
+              "5"
             ],
             [
               "Titular",
@@ -3498,7 +3491,7 @@
             ],
             [
               "Suplente",
-              "3"
+              "4"
             ],
             [
               "Jugados",
@@ -3541,10 +3534,9 @@
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:09.313606+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:23.265172+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=34679956&codacta=2718892&nueva_ventana=": {
       "name": "RUIZ RUIZ, AITOR MANUEL",
@@ -4060,7 +4052,7 @@
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32752743&codacta=2718892&nueva_ventana=": {
       "name": "MARIN URBANO, ADRIAN",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32752743&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32752743&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -4068,19 +4060,19 @@
           "rows": [
             [
               "Convocados",
-              "4"
+              "6"
             ],
             [
               "Titular",
-              "3"
+              "4"
             ],
             [
               "Suplente",
-              "1"
+              "2"
             ],
             [
               "Jugados",
-              "4"
+              "5"
             ]
           ]
         },
@@ -4110,7 +4102,7 @@
           "rows": [
             [
               "Total",
-              "4"
+              "6"
             ],
             [
               "Goles por partido",
@@ -4119,146 +4111,13 @@
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:12.470487+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:26.100382+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32753076&codacta=2718892&nueva_ventana=": {
       "name": "GORDILLO MOLINA, JUAN JOSE",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32753076&codacta=2718907&nueva_ventana=0",
-      "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
-      "sections": [
-        {
-          "title": "Partidos",
-          "rows": [
-            [
-              "Convocados",
-              "2"
-            ],
-            [
-              "Titular",
-              "1"
-            ],
-            [
-              "Suplente",
-              "1"
-            ],
-            [
-              "Jugados",
-              "2"
-            ]
-          ]
-        },
-        {
-          "title": "Sanciones",
-          "rows": [
-            [
-              "Total",
-              "0"
-            ],
-            [
-              "Tarjeta amarilla",
-              "0"
-            ],
-            [
-              "Doble tarjeta amarilla",
-              "0"
-            ],
-            [
-              "Tarjeta roja",
-              "0"
-            ]
-          ]
-        },
-        {
-          "title": "Goles",
-          "rows": [
-            [
-              "Total",
-              "1"
-            ],
-            [
-              "Goles por partido",
-              "0.5"
-            ]
-          ]
-        }
-      ],
-      "updated_at": "2026-11-12T11:09:14.314936+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
-    },
-    "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=25147085&codacta=2718892&nueva_ventana=": {
-      "name": "DE LA TORRE RAMIREZ, RODRIGO",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=25147085&codacta=2718907&nueva_ventana=0",
-      "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
-      "sections": [
-        {
-          "title": "Partidos",
-          "rows": [
-            [
-              "Convocados",
-              "4"
-            ],
-            [
-              "Titular",
-              "2"
-            ],
-            [
-              "Suplente",
-              "2"
-            ],
-            [
-              "Jugados",
-              "4"
-            ]
-          ]
-        },
-        {
-          "title": "Sanciones",
-          "rows": [
-            [
-              "Total",
-              "0"
-            ],
-            [
-              "Tarjeta amarilla",
-              "0"
-            ],
-            [
-              "Doble tarjeta amarilla",
-              "0"
-            ],
-            [
-              "Tarjeta roja",
-              "0"
-            ]
-          ]
-        },
-        {
-          "title": "Goles",
-          "rows": [
-            [
-              "Total",
-              "2"
-            ],
-            [
-              "Goles por partido",
-              "0.5"
-            ]
-          ]
-        }
-      ],
-      "updated_at": "2026-11-12T11:09:17.300875+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
-    },
-    "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=22326017&codacta=2718892&nueva_ventana=": {
-      "name": "JURADO ORDOÑEZ, MARCOS",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=22326017&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32753076&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -4317,10 +4176,139 @@
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:16.484098+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:28.090846+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
+    },
+    "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=25147085&codacta=2718892&nueva_ventana=": {
+      "name": "DE LA TORRE RAMIREZ, RODRIGO",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=25147085&codacta=2718920&nueva_ventana=0",
+      "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
+      "sections": [
+        {
+          "title": "Partidos",
+          "rows": [
+            [
+              "Convocados",
+              "7"
+            ],
+            [
+              "Titular",
+              "3"
+            ],
+            [
+              "Suplente",
+              "4"
+            ],
+            [
+              "Jugados",
+              "6"
+            ]
+          ]
+        },
+        {
+          "title": "Sanciones",
+          "rows": [
+            [
+              "Total",
+              "0"
+            ],
+            [
+              "Tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Doble tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Tarjeta roja",
+              "0"
+            ]
+          ]
+        },
+        {
+          "title": "Goles",
+          "rows": [
+            [
+              "Total",
+              "4"
+            ],
+            [
+              "Goles por partido",
+              "0.6"
+            ]
+          ]
+        }
+      ],
+      "updated_at": "2026-12-01T12:02:31.275679+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
+    },
+    "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=22326017&codacta=2718892&nueva_ventana=": {
+      "name": "JURADO ORDOÑEZ, MARCOS",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=22326017&codacta=2718920&nueva_ventana=0",
+      "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
+      "sections": [
+        {
+          "title": "Partidos",
+          "rows": [
+            [
+              "Convocados",
+              "6"
+            ],
+            [
+              "Titular",
+              "1"
+            ],
+            [
+              "Suplente",
+              "5"
+            ],
+            [
+              "Jugados",
+              "6"
+            ]
+          ]
+        },
+        {
+          "title": "Sanciones",
+          "rows": [
+            [
+              "Total",
+              "0"
+            ],
+            [
+              "Tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Doble tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Tarjeta roja",
+              "0"
+            ]
+          ]
+        },
+        {
+          "title": "Goles",
+          "rows": [
+            [
+              "Total",
+              "4"
+            ],
+            [
+              "Goles por partido",
+              "0.7"
+            ]
+          ]
+        }
+      ],
+      "updated_at": "2026-12-01T12:02:30.090852+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=8499406&codacta=2718892&nueva_ventana=": {
       "name": "VERA TORRES, RAFAEL",
@@ -4385,7 +4373,8 @@
       ],
       "updated_at": "2026-11-26T05:15:15.537764+00:00",
       "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7
+      "stats_round": 7,
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=8499440&codacta=2718892&nueva_ventana=": {
       "name": "JIMENEZ POYATO, JOSE ANTONIO",
@@ -4450,7 +4439,8 @@
       ],
       "updated_at": "2026-11-26T05:15:19.694011+00:00",
       "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7
+      "stats_round": 7,
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=15704994&codacta=2718892&nueva_ventana=": {
       "name": "MONTES MESA, ALVARO",
@@ -4515,7 +4505,8 @@
       ],
       "updated_at": "2026-11-26T05:15:21.519349+00:00",
       "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7
+      "stats_round": 7,
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=25301986&codacta=2806232&nueva_ventana=": {
       "name": "VERDUGO MORALES, JOSE FRANCISCO",
@@ -5108,7 +5099,7 @@
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=45834497&codacta=2718899&nueva_ventana=": {
       "name": "MONTILLA ALTEZ, ISMAEL",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=45834497&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=45834497&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -5116,11 +5107,11 @@
           "rows": [
             [
               "Convocados",
-              "3"
+              "5"
             ],
             [
               "Titular",
-              "2"
+              "4"
             ],
             [
               "Suplente",
@@ -5128,7 +5119,7 @@
             ],
             [
               "Jugados",
-              "3"
+              "5"
             ]
           ]
         },
@@ -5167,14 +5158,13 @@
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:06.741202+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:20.298469+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32752743&codacta=2718899&nueva_ventana=": {
       "name": "MARIN URBANO, ADRIAN",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32752743&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32752743&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -5182,19 +5172,19 @@
           "rows": [
             [
               "Convocados",
-              "4"
+              "6"
             ],
             [
               "Titular",
-              "3"
+              "4"
             ],
             [
               "Suplente",
-              "1"
+              "2"
             ],
             [
               "Jugados",
-              "4"
+              "5"
             ]
           ]
         },
@@ -5224,7 +5214,7 @@
           "rows": [
             [
               "Total",
-              "4"
+              "6"
             ],
             [
               "Goles por partido",
@@ -5233,14 +5223,13 @@
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:12.470487+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:26.100382+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=25147085&codacta=2718899&nueva_ventana=": {
       "name": "DE LA TORRE RAMIREZ, RODRIGO",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=25147085&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=25147085&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -5248,19 +5237,19 @@
           "rows": [
             [
               "Convocados",
-              "4"
+              "7"
             ],
             [
               "Titular",
-              "2"
+              "3"
             ],
             [
               "Suplente",
-              "2"
+              "4"
             ],
             [
               "Jugados",
-              "4"
+              "6"
             ]
           ]
         },
@@ -5290,23 +5279,22 @@
           "rows": [
             [
               "Total",
-              "2"
+              "4"
             ],
             [
               "Goles por partido",
-              "0.5"
+              "0.6"
             ]
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:17.300875+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:31.275679+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=18930956&codacta=2718899&nueva_ventana=": {
       "name": "CORTES BLANCA, SOFIA",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=18930956&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=18930956&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -5314,11 +5302,11 @@
           "rows": [
             [
               "Convocados",
-              "3"
+              "5"
             ],
             [
               "Titular",
-              "0"
+              "2"
             ],
             [
               "Suplente",
@@ -5326,7 +5314,7 @@
             ],
             [
               "Jugados",
-              "3"
+              "5"
             ]
           ]
         },
@@ -5365,14 +5353,13 @@
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:10.293674+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:24.099162+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=22326017&codacta=2718899&nueva_ventana=": {
       "name": "JURADO ORDOÑEZ, MARCOS",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=22326017&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=22326017&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -5380,7 +5367,7 @@
           "rows": [
             [
               "Convocados",
-              "4"
+              "6"
             ],
             [
               "Titular",
@@ -5388,11 +5375,11 @@
             ],
             [
               "Suplente",
-              "3"
+              "5"
             ],
             [
               "Jugados",
-              "4"
+              "6"
             ]
           ]
         },
@@ -5422,23 +5409,22 @@
           "rows": [
             [
               "Total",
-              "2"
+              "4"
             ],
             [
               "Goles por partido",
-              "0.5"
+              "0.7"
             ]
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:16.484098+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:30.090852+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32752967&codacta=2718899&nueva_ventana=": {
       "name": "PRIEGO MONTES, LUIS",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32752967&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32752967&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -5446,7 +5432,7 @@
           "rows": [
             [
               "Convocados",
-              "3"
+              "6"
             ],
             [
               "Titular",
@@ -5454,11 +5440,11 @@
             ],
             [
               "Suplente",
-              "2"
+              "5"
             ],
             [
               "Jugados",
-              "3"
+              "5"
             ]
           ]
         },
@@ -5467,11 +5453,11 @@
           "rows": [
             [
               "Total",
-              "0"
+              "1"
             ],
             [
               "Tarjeta amarilla",
-              "0"
+              "1"
             ],
             [
               "Doble tarjeta amarilla",
@@ -5488,19 +5474,18 @@
           "rows": [
             [
               "Total",
-              "1"
+              "5"
             ],
             [
               "Goles por partido",
-              "0.3"
+              "0.8"
             ]
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:20.296552+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:34.317452+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=8499406&codacta=2718899&nueva_ventana=": {
       "name": "VERA TORRES, RAFAEL",
@@ -5565,7 +5550,8 @@
       ],
       "updated_at": "2026-11-26T05:15:15.537764+00:00",
       "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7
+      "stats_round": 7,
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=8499440&codacta=2718899&nueva_ventana=": {
       "name": "JIMENEZ POYATO, JOSE ANTONIO",
@@ -5630,7 +5616,8 @@
       ],
       "updated_at": "2026-11-26T05:15:19.694011+00:00",
       "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7
+      "stats_round": 7,
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32752892&codacta=2718899&nueva_ventana=": {
       "name": "MONTES RECIO, SERGIO",
@@ -5696,7 +5683,7 @@
       "updated_at": "2026-11-26T05:15:13.548256+00:00",
       "stats_signature": "7248ffe47b5a0090",
       "stats_round": 7,
-      "failed_at": "2026-11-28T19:00:08.041325+00:00"
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=8499457&codacta=2718899&nueva_ventana=": {
       "name": "GOMEZ CUBERO, PABLO",
@@ -5761,7 +5748,8 @@
       ],
       "updated_at": "2026-11-26T05:15:18.561235+00:00",
       "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7
+      "stats_round": 7,
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=26220225&codacta=2718899&nueva_ventana=": {
       "name": "ABOUELALAM EL BARHMI, ADAM",
@@ -5826,7 +5814,8 @@
       ],
       "updated_at": "2026-11-26T05:15:23.735970+00:00",
       "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7
+      "stats_round": 7,
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=15753742&codacta=2718899&nueva_ventana=": {
       "name": "MONTES ZAMORANO, ANTONIO JOAQUIN",
@@ -5907,7 +5896,8 @@
       ],
       "updated_at": "2026-11-26T05:15:17.696635+00:00",
       "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7
+      "stats_round": 7,
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=41413481&codacta=2718900&nueva_ventana=": {
       "name": "GARCÍA PÉREZ, ADRIÁN",
@@ -5983,7 +5973,7 @@
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32792076&codacta=2718900&nueva_ventana=": {
       "name": "PEREZ REYES, MARIO",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32792076&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32792076&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -5991,19 +5981,19 @@
           "rows": [
             [
               "Convocados",
-              "4"
+              "6"
             ],
             [
               "Titular",
-              "3"
+              "4"
             ],
             [
               "Suplente",
-              "1"
+              "2"
             ],
             [
               "Jugados",
-              "4"
+              "6"
             ]
           ]
         },
@@ -6037,15 +6027,14 @@
             ],
             [
               "Goles por partido",
-              "0.3"
+              "0.2"
             ]
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:08.325092+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:22.292716+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=41522239&codacta=2718900&nueva_ventana=": {
       "name": "MAIRELES RAMÍREZ, MANUEL",
@@ -6110,143 +6099,12 @@
       ],
       "updated_at": "2026-11-26T05:15:14.735138+00:00",
       "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7
+      "stats_round": 7,
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=38114138&codacta=2718900&nueva_ventana=": {
       "name": "GONZALEZ DELGADO, MARCOS",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=38114138&codacta=2718907&nueva_ventana=0",
-      "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
-      "sections": [
-        {
-          "title": "Partidos",
-          "rows": [
-            [
-              "Convocados",
-              "4"
-            ],
-            [
-              "Titular",
-              "1"
-            ],
-            [
-              "Suplente",
-              "3"
-            ],
-            [
-              "Jugados",
-              "3"
-            ]
-          ]
-        },
-        {
-          "title": "Sanciones",
-          "rows": [
-            [
-              "Total",
-              "1"
-            ],
-            [
-              "Tarjeta amarilla",
-              "1"
-            ],
-            [
-              "Doble tarjeta amarilla",
-              "0"
-            ],
-            [
-              "Tarjeta roja",
-              "0"
-            ]
-          ]
-        },
-        {
-          "title": "Goles",
-          "rows": [
-            [
-              "Total",
-              "0"
-            ],
-            [
-              "Goles por partido",
-              "0.0"
-            ]
-          ]
-        }
-      ],
-      "updated_at": "2026-11-12T11:09:09.313606+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
-    },
-    "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=41621166&codacta=2718900&nueva_ventana=": {
-      "name": "LUQUE PÉREZ, JOSÉ",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=41621166&codacta=2718907&nueva_ventana=0",
-      "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
-      "sections": [
-        {
-          "title": "Partidos",
-          "rows": [
-            [
-              "Convocados",
-              "4"
-            ],
-            [
-              "Titular",
-              "1"
-            ],
-            [
-              "Suplente",
-              "3"
-            ],
-            [
-              "Jugados",
-              "3"
-            ]
-          ]
-        },
-        {
-          "title": "Sanciones",
-          "rows": [
-            [
-              "Total",
-              "0"
-            ],
-            [
-              "Tarjeta amarilla",
-              "0"
-            ],
-            [
-              "Doble tarjeta amarilla",
-              "0"
-            ],
-            [
-              "Tarjeta roja",
-              "0"
-            ]
-          ]
-        },
-        {
-          "title": "Goles",
-          "rows": [
-            [
-              "Total",
-              "0"
-            ],
-            [
-              "Goles por partido",
-              "0.0"
-            ]
-          ]
-        }
-      ],
-      "updated_at": "2026-11-12T11:09:19.299113+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
-    },
-    "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=46198671&codacta=2718900&nueva_ventana=": {
-      "name": "RUIZ FERNÁNDEZ, MARIO",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=46198671&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=38114138&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -6275,6 +6133,71 @@
           "rows": [
             [
               "Total",
+              "1"
+            ],
+            [
+              "Tarjeta amarilla",
+              "1"
+            ],
+            [
+              "Doble tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Tarjeta roja",
+              "0"
+            ]
+          ]
+        },
+        {
+          "title": "Goles",
+          "rows": [
+            [
+              "Total",
+              "0"
+            ],
+            [
+              "Goles por partido",
+              "0.0"
+            ]
+          ]
+        }
+      ],
+      "updated_at": "2026-12-01T12:02:23.265172+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
+    },
+    "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=41621166&codacta=2718900&nueva_ventana=": {
+      "name": "LUQUE PÉREZ, JOSÉ",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=41621166&codacta=2718920&nueva_ventana=0",
+      "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
+      "sections": [
+        {
+          "title": "Partidos",
+          "rows": [
+            [
+              "Convocados",
+              "6"
+            ],
+            [
+              "Titular",
+              "1"
+            ],
+            [
+              "Suplente",
+              "5"
+            ],
+            [
+              "Jugados",
+              "4"
+            ]
+          ]
+        },
+        {
+          "title": "Sanciones",
+          "rows": [
+            [
+              "Total",
               "0"
             ],
             [
@@ -6305,14 +6228,13 @@
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:13.489067+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:33.105173+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
-    "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=38114064&codacta=2718900&nueva_ventana=": {
-      "name": "GONZALEZ DELGADO, LEO",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=38114064&codacta=2718907&nueva_ventana=0",
+    "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=46198671&codacta=2718900&nueva_ventana=": {
+      "name": "RUIZ FERNÁNDEZ, MARIO",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=46198671&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -6320,7 +6242,72 @@
           "rows": [
             [
               "Convocados",
-              "3"
+              "6"
+            ],
+            [
+              "Titular",
+              "2"
+            ],
+            [
+              "Suplente",
+              "4"
+            ],
+            [
+              "Jugados",
+              "4"
+            ]
+          ]
+        },
+        {
+          "title": "Sanciones",
+          "rows": [
+            [
+              "Total",
+              "0"
+            ],
+            [
+              "Tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Doble tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Tarjeta roja",
+              "0"
+            ]
+          ]
+        },
+        {
+          "title": "Goles",
+          "rows": [
+            [
+              "Total",
+              "0"
+            ],
+            [
+              "Goles por partido",
+              "0.0"
+            ]
+          ]
+        }
+      ],
+      "updated_at": "2026-12-01T12:02:27.102809+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
+    },
+    "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=38114064&codacta=2718900&nueva_ventana=": {
+      "name": "GONZALEZ DELGADO, LEO",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=38114064&codacta=2718920&nueva_ventana=0",
+      "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
+      "sections": [
+        {
+          "title": "Partidos",
+          "rows": [
+            [
+              "Convocados",
+              "4"
             ],
             [
               "Titular",
@@ -6328,7 +6315,7 @@
             ],
             [
               "Suplente",
-              "3"
+              "4"
             ],
             [
               "Jugados",
@@ -6371,10 +6358,9 @@
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:11.310675+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:25.240173+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=50093929&codacta=2718900&nueva_ventana=": {
       "name": "RAMÍREZ PÉREZ, DIEGO",
@@ -6439,7 +6425,8 @@
       ],
       "updated_at": "2026-11-26T05:15:20.691182+00:00",
       "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7
+      "stats_round": 7,
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=49874798&codacta=2718900&nueva_ventana=": {
       "name": "FERNANDEZ DELGADO, JAVIER",
@@ -6471,7 +6458,7 @@
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=41621166&codacta=2718891&nueva_ventana=": {
       "name": "LUQUE PÉREZ, JOSÉ",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=41621166&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=41621166&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -6479,7 +6466,7 @@
           "rows": [
             [
               "Convocados",
-              "4"
+              "6"
             ],
             [
               "Titular",
@@ -6487,77 +6474,11 @@
             ],
             [
               "Suplente",
-              "3"
-            ],
-            [
-              "Jugados",
-              "3"
-            ]
-          ]
-        },
-        {
-          "title": "Sanciones",
-          "rows": [
-            [
-              "Total",
-              "0"
-            ],
-            [
-              "Tarjeta amarilla",
-              "0"
-            ],
-            [
-              "Doble tarjeta amarilla",
-              "0"
-            ],
-            [
-              "Tarjeta roja",
-              "0"
-            ]
-          ]
-        },
-        {
-          "title": "Goles",
-          "rows": [
-            [
-              "Total",
-              "0"
-            ],
-            [
-              "Goles por partido",
-              "0.0"
-            ]
-          ]
-        }
-      ],
-      "updated_at": "2026-11-12T11:09:19.299113+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
-    },
-    "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=46198671&codacta=2718891&nueva_ventana=": {
-      "name": "RUIZ FERNÁNDEZ, MARIO",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=46198671&codacta=2718907&nueva_ventana=0",
-      "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
-      "sections": [
-        {
-          "title": "Partidos",
-          "rows": [
-            [
-              "Convocados",
               "5"
             ],
             [
-              "Titular",
-              "1"
-            ],
-            [
-              "Suplente",
-              "4"
-            ],
-            [
               "Jugados",
-              "3"
+              "4"
             ]
           ]
         },
@@ -6596,10 +6517,74 @@
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:13.489067+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:33.105173+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
+    },
+    "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=46198671&codacta=2718891&nueva_ventana=": {
+      "name": "RUIZ FERNÁNDEZ, MARIO",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=46198671&codacta=2718920&nueva_ventana=0",
+      "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
+      "sections": [
+        {
+          "title": "Partidos",
+          "rows": [
+            [
+              "Convocados",
+              "6"
+            ],
+            [
+              "Titular",
+              "2"
+            ],
+            [
+              "Suplente",
+              "4"
+            ],
+            [
+              "Jugados",
+              "4"
+            ]
+          ]
+        },
+        {
+          "title": "Sanciones",
+          "rows": [
+            [
+              "Total",
+              "0"
+            ],
+            [
+              "Tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Doble tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Tarjeta roja",
+              "0"
+            ]
+          ]
+        },
+        {
+          "title": "Goles",
+          "rows": [
+            [
+              "Total",
+              "0"
+            ],
+            [
+              "Goles por partido",
+              "0.0"
+            ]
+          ]
+        }
+      ],
+      "updated_at": "2026-12-01T12:02:27.102809+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=49791280&codacta=2718891&nueva_ventana=": {
       "name": "DELGADO ROMÁN, HUGO",
@@ -6664,11 +6649,12 @@
       ],
       "updated_at": "2026-11-26T05:15:16.732146+00:00",
       "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7
+      "stats_round": 7,
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=45834497&codacta=2718907&nueva_ventana=": {
       "name": "MONTILLA ALTEZ, ISMAEL",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=45834497&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=45834497&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -6676,7 +6662,72 @@
           "rows": [
             [
               "Convocados",
-              "3"
+              "5"
+            ],
+            [
+              "Titular",
+              "4"
+            ],
+            [
+              "Suplente",
+              "1"
+            ],
+            [
+              "Jugados",
+              "5"
+            ]
+          ]
+        },
+        {
+          "title": "Sanciones",
+          "rows": [
+            [
+              "Total",
+              "0"
+            ],
+            [
+              "Tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Doble tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Tarjeta roja",
+              "0"
+            ]
+          ]
+        },
+        {
+          "title": "Goles",
+          "rows": [
+            [
+              "Total",
+              "0"
+            ],
+            [
+              "Goles por partido",
+              "0.0"
+            ]
+          ]
+        }
+      ],
+      "updated_at": "2026-12-01T12:02:20.298469+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
+    },
+    "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=18930956&codacta=2718907&nueva_ventana=": {
+      "name": "CORTES BLANCA, SOFIA",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=18930956&codacta=2718920&nueva_ventana=0",
+      "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
+      "sections": [
+        {
+          "title": "Partidos",
+          "rows": [
+            [
+              "Convocados",
+              "5"
             ],
             [
               "Titular",
@@ -6684,11 +6735,11 @@
             ],
             [
               "Suplente",
-              "1"
+              "3"
             ],
             [
               "Jugados",
-              "3"
+              "5"
             ]
           ]
         },
@@ -6727,80 +6778,13 @@
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:06.741202+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
-    },
-    "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=18930956&codacta=2718907&nueva_ventana=": {
-      "name": "CORTES BLANCA, SOFIA",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=18930956&codacta=2718907&nueva_ventana=0",
-      "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
-      "sections": [
-        {
-          "title": "Partidos",
-          "rows": [
-            [
-              "Convocados",
-              "3"
-            ],
-            [
-              "Titular",
-              "0"
-            ],
-            [
-              "Suplente",
-              "3"
-            ],
-            [
-              "Jugados",
-              "3"
-            ]
-          ]
-        },
-        {
-          "title": "Sanciones",
-          "rows": [
-            [
-              "Total",
-              "0"
-            ],
-            [
-              "Tarjeta amarilla",
-              "0"
-            ],
-            [
-              "Doble tarjeta amarilla",
-              "0"
-            ],
-            [
-              "Tarjeta roja",
-              "0"
-            ]
-          ]
-        },
-        {
-          "title": "Goles",
-          "rows": [
-            [
-              "Total",
-              "0"
-            ],
-            [
-              "Goles por partido",
-              "0.0"
-            ]
-          ]
-        }
-      ],
-      "updated_at": "2026-11-12T11:09:10.293674+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:24.099162+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32752743&codacta=2718907&nueva_ventana=": {
       "name": "MARIN URBANO, ADRIAN",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32752743&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32752743&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -6808,19 +6792,19 @@
           "rows": [
             [
               "Convocados",
-              "4"
+              "6"
             ],
             [
               "Titular",
-              "3"
+              "4"
             ],
             [
               "Suplente",
-              "1"
+              "2"
             ],
             [
               "Jugados",
-              "4"
+              "5"
             ]
           ]
         },
@@ -6850,7 +6834,7 @@
           "rows": [
             [
               "Total",
-              "4"
+              "6"
             ],
             [
               "Goles por partido",
@@ -6859,14 +6843,13 @@
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:12.470487+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:26.100382+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=22326017&codacta=2718907&nueva_ventana=": {
       "name": "JURADO ORDOÑEZ, MARCOS",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=22326017&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=22326017&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -6874,7 +6857,7 @@
           "rows": [
             [
               "Convocados",
-              "4"
+              "6"
             ],
             [
               "Titular",
@@ -6882,11 +6865,11 @@
             ],
             [
               "Suplente",
-              "3"
+              "5"
             ],
             [
               "Jugados",
-              "4"
+              "6"
             ]
           ]
         },
@@ -6916,23 +6899,22 @@
           "rows": [
             [
               "Total",
-              "2"
+              "4"
             ],
             [
               "Goles por partido",
-              "0.5"
+              "0.7"
             ]
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:16.484098+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:30.090852+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=25147085&codacta=2718907&nueva_ventana=": {
       "name": "DE LA TORRE RAMIREZ, RODRIGO",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=25147085&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=25147085&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -6940,19 +6922,19 @@
           "rows": [
             [
               "Convocados",
-              "4"
+              "7"
             ],
             [
               "Titular",
-              "2"
+              "3"
             ],
             [
               "Suplente",
-              "2"
+              "4"
             ],
             [
               "Jugados",
-              "4"
+              "6"
             ]
           ]
         },
@@ -6982,23 +6964,22 @@
           "rows": [
             [
               "Total",
-              "2"
+              "4"
             ],
             [
               "Goles por partido",
-              "0.5"
+              "0.6"
             ]
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:17.300875+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:31.275679+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32752967&codacta=2718907&nueva_ventana=": {
       "name": "PRIEGO MONTES, LUIS",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32752967&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32752967&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -7006,7 +6987,7 @@
           "rows": [
             [
               "Convocados",
-              "3"
+              "6"
             ],
             [
               "Titular",
@@ -7014,11 +6995,11 @@
             ],
             [
               "Suplente",
-              "2"
+              "5"
             ],
             [
               "Jugados",
-              "3"
+              "5"
             ]
           ]
         },
@@ -7027,11 +7008,11 @@
           "rows": [
             [
               "Total",
-              "0"
+              "1"
             ],
             [
               "Tarjeta amarilla",
-              "0"
+              "1"
             ],
             [
               "Doble tarjeta amarilla",
@@ -7048,19 +7029,18 @@
           "rows": [
             [
               "Total",
-              "1"
+              "5"
             ],
             [
               "Goles por partido",
-              "0.3"
+              "0.8"
             ]
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:20.296552+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:34.317452+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32752892&codacta=2718907&nueva_ventana=": {
       "name": "MONTES RECIO, SERGIO",
@@ -7126,7 +7106,7 @@
       "updated_at": "2026-11-26T05:15:13.548256+00:00",
       "stats_signature": "7248ffe47b5a0090",
       "stats_round": 7,
-      "failed_at": "2026-11-28T19:00:08.041325+00:00"
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=8499406&codacta=2718907&nueva_ventana=": {
       "name": "VERA TORRES, RAFAEL",
@@ -7191,7 +7171,8 @@
       ],
       "updated_at": "2026-11-26T05:15:15.537764+00:00",
       "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7
+      "stats_round": 7,
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=8499457&codacta=2718907&nueva_ventana=": {
       "name": "GOMEZ CUBERO, PABLO",
@@ -7256,7 +7237,8 @@
       ],
       "updated_at": "2026-11-26T05:15:18.561235+00:00",
       "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7
+      "stats_round": 7,
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=8499440&codacta=2718907&nueva_ventana=": {
       "name": "JIMENEZ POYATO, JOSE ANTONIO",
@@ -7321,7 +7303,8 @@
       ],
       "updated_at": "2026-11-26T05:15:19.694011+00:00",
       "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7
+      "stats_round": 7,
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=15704994&codacta=2718907&nueva_ventana=": {
       "name": "MONTES MESA, ALVARO",
@@ -7386,7 +7369,8 @@
       ],
       "updated_at": "2026-11-26T05:15:21.519349+00:00",
       "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7
+      "stats_round": 7,
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=26220225&codacta=2718907&nueva_ventana=": {
       "name": "ABOUELALAM EL BARHMI, ADAM",
@@ -7451,11 +7435,12 @@
       ],
       "updated_at": "2026-11-26T05:15:23.735970+00:00",
       "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7
+      "stats_round": 7,
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=45834497&codacta=2718912&nueva_ventana=": {
       "name": "MONTILLA ALTEZ, ISMAEL",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=45834497&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=45834497&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -7463,7 +7448,72 @@
           "rows": [
             [
               "Convocados",
-              "3"
+              "5"
+            ],
+            [
+              "Titular",
+              "4"
+            ],
+            [
+              "Suplente",
+              "1"
+            ],
+            [
+              "Jugados",
+              "5"
+            ]
+          ]
+        },
+        {
+          "title": "Sanciones",
+          "rows": [
+            [
+              "Total",
+              "0"
+            ],
+            [
+              "Tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Doble tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Tarjeta roja",
+              "0"
+            ]
+          ]
+        },
+        {
+          "title": "Goles",
+          "rows": [
+            [
+              "Total",
+              "0"
+            ],
+            [
+              "Goles por partido",
+              "0.0"
+            ]
+          ]
+        }
+      ],
+      "updated_at": "2026-12-01T12:02:20.298469+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
+    },
+    "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=18930956&codacta=2718912&nueva_ventana=": {
+      "name": "CORTES BLANCA, SOFIA",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=18930956&codacta=2718920&nueva_ventana=0",
+      "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
+      "sections": [
+        {
+          "title": "Partidos",
+          "rows": [
+            [
+              "Convocados",
+              "5"
             ],
             [
               "Titular",
@@ -7471,11 +7521,11 @@
             ],
             [
               "Suplente",
-              "1"
+              "3"
             ],
             [
               "Jugados",
-              "3"
+              "5"
             ]
           ]
         },
@@ -7514,80 +7564,13 @@
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:06.741202+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
-    },
-    "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=18930956&codacta=2718912&nueva_ventana=": {
-      "name": "CORTES BLANCA, SOFIA",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=18930956&codacta=2718907&nueva_ventana=0",
-      "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
-      "sections": [
-        {
-          "title": "Partidos",
-          "rows": [
-            [
-              "Convocados",
-              "3"
-            ],
-            [
-              "Titular",
-              "0"
-            ],
-            [
-              "Suplente",
-              "3"
-            ],
-            [
-              "Jugados",
-              "3"
-            ]
-          ]
-        },
-        {
-          "title": "Sanciones",
-          "rows": [
-            [
-              "Total",
-              "0"
-            ],
-            [
-              "Tarjeta amarilla",
-              "0"
-            ],
-            [
-              "Doble tarjeta amarilla",
-              "0"
-            ],
-            [
-              "Tarjeta roja",
-              "0"
-            ]
-          ]
-        },
-        {
-          "title": "Goles",
-          "rows": [
-            [
-              "Total",
-              "0"
-            ],
-            [
-              "Goles por partido",
-              "0.0"
-            ]
-          ]
-        }
-      ],
-      "updated_at": "2026-11-12T11:09:10.293674+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:24.099162+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32752743&codacta=2718912&nueva_ventana=": {
       "name": "MARIN URBANO, ADRIAN",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32752743&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32752743&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -7595,19 +7578,19 @@
           "rows": [
             [
               "Convocados",
-              "4"
+              "6"
             ],
             [
               "Titular",
-              "3"
+              "4"
             ],
             [
               "Suplente",
-              "1"
+              "2"
             ],
             [
               "Jugados",
-              "4"
+              "5"
             ]
           ]
         },
@@ -7637,7 +7620,7 @@
           "rows": [
             [
               "Total",
-              "4"
+              "6"
             ],
             [
               "Goles por partido",
@@ -7646,14 +7629,13 @@
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:12.470487+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:26.100382+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=25147085&codacta=2718912&nueva_ventana=": {
       "name": "DE LA TORRE RAMIREZ, RODRIGO",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=25147085&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=25147085&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -7661,19 +7643,19 @@
           "rows": [
             [
               "Convocados",
-              "4"
+              "7"
             ],
             [
               "Titular",
-              "2"
+              "3"
             ],
             [
               "Suplente",
-              "2"
+              "4"
             ],
             [
               "Jugados",
-              "4"
+              "6"
             ]
           ]
         },
@@ -7703,23 +7685,22 @@
           "rows": [
             [
               "Total",
-              "2"
+              "4"
             ],
             [
               "Goles por partido",
-              "0.5"
+              "0.6"
             ]
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:17.300875+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:31.275679+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32752967&codacta=2718912&nueva_ventana=": {
       "name": "PRIEGO MONTES, LUIS",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32752967&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32752967&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -7727,7 +7708,7 @@
           "rows": [
             [
               "Convocados",
-              "3"
+              "6"
             ],
             [
               "Titular",
@@ -7735,11 +7716,11 @@
             ],
             [
               "Suplente",
-              "2"
+              "5"
             ],
             [
               "Jugados",
-              "3"
+              "5"
             ]
           ]
         },
@@ -7748,11 +7729,11 @@
           "rows": [
             [
               "Total",
-              "0"
+              "1"
             ],
             [
               "Tarjeta amarilla",
-              "0"
+              "1"
             ],
             [
               "Doble tarjeta amarilla",
@@ -7769,19 +7750,18 @@
           "rows": [
             [
               "Total",
-              "1"
+              "5"
             ],
             [
               "Goles por partido",
-              "0.3"
+              "0.8"
             ]
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:20.296552+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:34.317452+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32752892&codacta=2718912&nueva_ventana=": {
       "name": "MONTES RECIO, SERGIO",
@@ -7847,7 +7827,7 @@
       "updated_at": "2026-11-26T05:15:13.548256+00:00",
       "stats_signature": "7248ffe47b5a0090",
       "stats_round": 7,
-      "failed_at": "2026-11-28T19:00:08.041325+00:00"
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=8499406&codacta=2718912&nueva_ventana=": {
       "name": "VERA TORRES, RAFAEL",
@@ -7912,7 +7892,8 @@
       ],
       "updated_at": "2026-11-26T05:15:15.537764+00:00",
       "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7
+      "stats_round": 7,
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=37086927&codacta=2718912&nueva_ventana=": {
       "name": "MORENO JIMENEZ, DANIEL",
@@ -7977,7 +7958,8 @@
       ],
       "updated_at": "2026-11-26T05:15:17.696635+00:00",
       "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7
+      "stats_round": 7,
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=8499440&codacta=2718912&nueva_ventana=": {
       "name": "JIMENEZ POYATO, JOSE ANTONIO",
@@ -8042,7 +8024,8 @@
       ],
       "updated_at": "2026-11-26T05:15:19.694011+00:00",
       "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7
+      "stats_round": 7,
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=15704994&codacta=2718912&nueva_ventana=": {
       "name": "MONTES MESA, ALVARO",
@@ -8107,7 +8090,8 @@
       ],
       "updated_at": "2026-11-26T05:15:21.519349+00:00",
       "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7
+      "stats_round": 7,
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=26220225&codacta=2718912&nueva_ventana=": {
       "name": "ABOUELALAM EL BARHMI, ADAM",
@@ -8172,11 +8156,12 @@
       ],
       "updated_at": "2026-11-26T05:15:23.735970+00:00",
       "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7
+      "stats_round": 7,
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=27016442&codacta=2718912&nueva_ventana=": {
       "name": "TORO BRIONES, DANIEL",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=27016442&codacta=2718916&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=27016442&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -8184,11 +8169,11 @@
           "rows": [
             [
               "Convocados",
-              "2"
+              "3"
             ],
             [
               "Titular",
-              "1"
+              "2"
             ],
             [
               "Suplente",
@@ -8196,7 +8181,7 @@
             ],
             [
               "Jugados",
-              "1"
+              "2"
             ]
           ]
         },
@@ -8235,14 +8220,13 @@
           ]
         }
       ],
-      "updated_at": "2026-11-26T05:15:24.715812+00:00",
-      "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:21.095970+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=45834497&codacta=2718916&nueva_ventana=": {
       "name": "MONTILLA ALTEZ, ISMAEL",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=45834497&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=45834497&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -8250,11 +8234,11 @@
           "rows": [
             [
               "Convocados",
-              "3"
+              "5"
             ],
             [
               "Titular",
-              "2"
+              "4"
             ],
             [
               "Suplente",
@@ -8262,7 +8246,7 @@
             ],
             [
               "Jugados",
-              "3"
+              "5"
             ]
           ]
         },
@@ -8301,14 +8285,13 @@
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:06.741202+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:20.298469+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32752743&codacta=2718916&nueva_ventana=": {
       "name": "MARIN URBANO, ADRIAN",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32752743&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32752743&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -8316,19 +8299,19 @@
           "rows": [
             [
               "Convocados",
-              "4"
+              "6"
             ],
             [
               "Titular",
-              "3"
+              "4"
             ],
             [
               "Suplente",
-              "1"
+              "2"
             ],
             [
               "Jugados",
-              "4"
+              "5"
             ]
           ]
         },
@@ -8358,7 +8341,7 @@
           "rows": [
             [
               "Total",
-              "4"
+              "6"
             ],
             [
               "Goles por partido",
@@ -8367,14 +8350,13 @@
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:12.470487+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:26.100382+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32753076&codacta=2718916&nueva_ventana=": {
       "name": "GORDILLO MOLINA, JUAN JOSE",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32753076&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32753076&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -8382,7 +8364,7 @@
           "rows": [
             [
               "Convocados",
-              "2"
+              "4"
             ],
             [
               "Titular",
@@ -8390,11 +8372,11 @@
             ],
             [
               "Suplente",
-              "1"
+              "3"
             ],
             [
               "Jugados",
-              "2"
+              "4"
             ]
           ]
         },
@@ -8424,7 +8406,7 @@
           "rows": [
             [
               "Total",
-              "1"
+              "2"
             ],
             [
               "Goles por partido",
@@ -8433,14 +8415,13 @@
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:14.314936+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:28.090846+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=22326017&codacta=2718916&nueva_ventana=": {
       "name": "JURADO ORDOÑEZ, MARCOS",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=22326017&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=22326017&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -8448,7 +8429,7 @@
           "rows": [
             [
               "Convocados",
-              "4"
+              "6"
             ],
             [
               "Titular",
@@ -8456,11 +8437,11 @@
             ],
             [
               "Suplente",
-              "3"
+              "5"
             ],
             [
               "Jugados",
-              "4"
+              "6"
             ]
           ]
         },
@@ -8490,23 +8471,22 @@
           "rows": [
             [
               "Total",
-              "2"
+              "4"
             ],
             [
               "Goles por partido",
-              "0.5"
+              "0.7"
             ]
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:16.484098+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:30.090852+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=25147085&codacta=2718916&nueva_ventana=": {
       "name": "DE LA TORRE RAMIREZ, RODRIGO",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=25147085&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=25147085&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -8514,19 +8494,19 @@
           "rows": [
             [
               "Convocados",
-              "4"
+              "7"
             ],
             [
               "Titular",
-              "2"
+              "3"
             ],
             [
               "Suplente",
-              "2"
+              "4"
             ],
             [
               "Jugados",
-              "4"
+              "6"
             ]
           ]
         },
@@ -8556,23 +8536,22 @@
           "rows": [
             [
               "Total",
-              "2"
+              "4"
             ],
             [
               "Goles por partido",
-              "0.5"
+              "0.6"
             ]
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:17.300875+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:31.275679+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32752967&codacta=2718916&nueva_ventana=": {
       "name": "PRIEGO MONTES, LUIS",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32752967&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32752967&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -8580,7 +8559,7 @@
           "rows": [
             [
               "Convocados",
-              "3"
+              "6"
             ],
             [
               "Titular",
@@ -8588,11 +8567,11 @@
             ],
             [
               "Suplente",
-              "2"
+              "5"
             ],
             [
               "Jugados",
-              "3"
+              "5"
             ]
           ]
         },
@@ -8601,11 +8580,11 @@
           "rows": [
             [
               "Total",
-              "0"
+              "1"
             ],
             [
               "Tarjeta amarilla",
-              "0"
+              "1"
             ],
             [
               "Doble tarjeta amarilla",
@@ -8622,19 +8601,18 @@
           "rows": [
             [
               "Total",
-              "1"
+              "5"
             ],
             [
               "Goles por partido",
-              "0.3"
+              "0.8"
             ]
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:20.296552+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:34.317452+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32752892&codacta=2718916&nueva_ventana=": {
       "name": "MONTES RECIO, SERGIO",
@@ -8700,7 +8678,7 @@
       "updated_at": "2026-11-26T05:15:13.548256+00:00",
       "stats_signature": "7248ffe47b5a0090",
       "stats_round": 7,
-      "failed_at": "2026-11-28T19:00:08.041325+00:00"
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=8499406&codacta=2718916&nueva_ventana=": {
       "name": "VERA TORRES, RAFAEL",
@@ -8765,7 +8743,8 @@
       ],
       "updated_at": "2026-11-26T05:15:15.537764+00:00",
       "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7
+      "stats_round": 7,
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=8499457&codacta=2718916&nueva_ventana=": {
       "name": "GOMEZ CUBERO, PABLO",
@@ -8830,7 +8809,8 @@
       ],
       "updated_at": "2026-11-26T05:15:18.561235+00:00",
       "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7
+      "stats_round": 7,
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=8499440&codacta=2718916&nueva_ventana=": {
       "name": "JIMENEZ POYATO, JOSE ANTONIO",
@@ -8895,7 +8875,8 @@
       ],
       "updated_at": "2026-11-26T05:15:19.694011+00:00",
       "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7
+      "stats_round": 7,
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=15704994&codacta=2718916&nueva_ventana=": {
       "name": "MONTES MESA, ALVARO",
@@ -8960,7 +8941,8 @@
       ],
       "updated_at": "2026-11-26T05:15:21.519349+00:00",
       "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7
+      "stats_round": 7,
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=26220225&codacta=2718916&nueva_ventana=": {
       "name": "ABOUELALAM EL BARHMI, ADAM",
@@ -9025,7 +9007,8 @@
       ],
       "updated_at": "2026-11-26T05:15:23.735970+00:00",
       "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7
+      "stats_round": 7,
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=41413481&codacta=2718914&nueva_ventana=": {
       "name": "GARCÍA PÉREZ, ADRIÁN",
@@ -9094,7 +9077,7 @@
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32792076&codacta=2718914&nueva_ventana=": {
       "name": "PEREZ REYES, MARIO",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32792076&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32792076&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -9102,19 +9085,19 @@
           "rows": [
             [
               "Convocados",
-              "4"
+              "6"
             ],
             [
               "Titular",
-              "3"
+              "4"
             ],
             [
               "Suplente",
-              "1"
+              "2"
             ],
             [
               "Jugados",
-              "4"
+              "6"
             ]
           ]
         },
@@ -9148,19 +9131,18 @@
             ],
             [
               "Goles por partido",
-              "0.3"
+              "0.2"
             ]
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:08.325092+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:22.292716+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=45756575&codacta=2718914&nueva_ventana=": {
       "name": "TRUJILLO MARTÍNEZ, GUILLERMO",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=45756575&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=45756575&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -9168,11 +9150,11 @@
           "rows": [
             [
               "Convocados",
-              "4"
+              "6"
             ],
             [
               "Titular",
-              "3"
+              "5"
             ],
             [
               "Suplente",
@@ -9180,7 +9162,7 @@
             ],
             [
               "Jugados",
-              "3"
+              "5"
             ]
           ]
         },
@@ -9214,15 +9196,14 @@
             ],
             [
               "Goles por partido",
-              "0.5"
+              "0.3"
             ]
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:18.501351+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:32.288040+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=41522239&codacta=2718909&nueva_ventana=": {
       "name": "MAIRELES RAMÍREZ, MANUEL",
@@ -9287,143 +9268,12 @@
       ],
       "updated_at": "2026-11-26T05:15:14.735138+00:00",
       "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7
+      "stats_round": 7,
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=38114138&codacta=2718914&nueva_ventana=": {
       "name": "GONZALEZ DELGADO, MARCOS",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=38114138&codacta=2718907&nueva_ventana=0",
-      "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
-      "sections": [
-        {
-          "title": "Partidos",
-          "rows": [
-            [
-              "Convocados",
-              "4"
-            ],
-            [
-              "Titular",
-              "1"
-            ],
-            [
-              "Suplente",
-              "3"
-            ],
-            [
-              "Jugados",
-              "3"
-            ]
-          ]
-        },
-        {
-          "title": "Sanciones",
-          "rows": [
-            [
-              "Total",
-              "1"
-            ],
-            [
-              "Tarjeta amarilla",
-              "1"
-            ],
-            [
-              "Doble tarjeta amarilla",
-              "0"
-            ],
-            [
-              "Tarjeta roja",
-              "0"
-            ]
-          ]
-        },
-        {
-          "title": "Goles",
-          "rows": [
-            [
-              "Total",
-              "0"
-            ],
-            [
-              "Goles por partido",
-              "0.0"
-            ]
-          ]
-        }
-      ],
-      "updated_at": "2026-11-12T11:09:09.313606+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
-    },
-    "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=41621166&codacta=2718914&nueva_ventana=": {
-      "name": "LUQUE PÉREZ, JOSÉ",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=41621166&codacta=2718907&nueva_ventana=0",
-      "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
-      "sections": [
-        {
-          "title": "Partidos",
-          "rows": [
-            [
-              "Convocados",
-              "4"
-            ],
-            [
-              "Titular",
-              "1"
-            ],
-            [
-              "Suplente",
-              "3"
-            ],
-            [
-              "Jugados",
-              "3"
-            ]
-          ]
-        },
-        {
-          "title": "Sanciones",
-          "rows": [
-            [
-              "Total",
-              "0"
-            ],
-            [
-              "Tarjeta amarilla",
-              "0"
-            ],
-            [
-              "Doble tarjeta amarilla",
-              "0"
-            ],
-            [
-              "Tarjeta roja",
-              "0"
-            ]
-          ]
-        },
-        {
-          "title": "Goles",
-          "rows": [
-            [
-              "Total",
-              "0"
-            ],
-            [
-              "Goles por partido",
-              "0.0"
-            ]
-          ]
-        }
-      ],
-      "updated_at": "2026-11-12T11:09:19.299113+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
-    },
-    "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=46198671&codacta=2718909&nueva_ventana=": {
-      "name": "RUIZ FERNÁNDEZ, MARIO",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=46198671&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=38114138&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -9452,6 +9302,71 @@
           "rows": [
             [
               "Total",
+              "1"
+            ],
+            [
+              "Tarjeta amarilla",
+              "1"
+            ],
+            [
+              "Doble tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Tarjeta roja",
+              "0"
+            ]
+          ]
+        },
+        {
+          "title": "Goles",
+          "rows": [
+            [
+              "Total",
+              "0"
+            ],
+            [
+              "Goles por partido",
+              "0.0"
+            ]
+          ]
+        }
+      ],
+      "updated_at": "2026-12-01T12:02:23.265172+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
+    },
+    "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=41621166&codacta=2718914&nueva_ventana=": {
+      "name": "LUQUE PÉREZ, JOSÉ",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=41621166&codacta=2718920&nueva_ventana=0",
+      "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
+      "sections": [
+        {
+          "title": "Partidos",
+          "rows": [
+            [
+              "Convocados",
+              "6"
+            ],
+            [
+              "Titular",
+              "1"
+            ],
+            [
+              "Suplente",
+              "5"
+            ],
+            [
+              "Jugados",
+              "4"
+            ]
+          ]
+        },
+        {
+          "title": "Sanciones",
+          "rows": [
+            [
+              "Total",
               "0"
             ],
             [
@@ -9482,10 +9397,74 @@
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:13.489067+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:33.105173+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
+    },
+    "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=46198671&codacta=2718909&nueva_ventana=": {
+      "name": "RUIZ FERNÁNDEZ, MARIO",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=46198671&codacta=2718920&nueva_ventana=0",
+      "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
+      "sections": [
+        {
+          "title": "Partidos",
+          "rows": [
+            [
+              "Convocados",
+              "6"
+            ],
+            [
+              "Titular",
+              "2"
+            ],
+            [
+              "Suplente",
+              "4"
+            ],
+            [
+              "Jugados",
+              "4"
+            ]
+          ]
+        },
+        {
+          "title": "Sanciones",
+          "rows": [
+            [
+              "Total",
+              "0"
+            ],
+            [
+              "Tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Doble tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Tarjeta roja",
+              "0"
+            ]
+          ]
+        },
+        {
+          "title": "Goles",
+          "rows": [
+            [
+              "Total",
+              "0"
+            ],
+            [
+              "Goles por partido",
+              "0.0"
+            ]
+          ]
+        }
+      ],
+      "updated_at": "2026-12-01T12:02:27.102809+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=49791280&codacta=2718914&nueva_ventana=": {
       "name": "DELGADO ROMÁN, HUGO",
@@ -9550,11 +9529,12 @@
       ],
       "updated_at": "2026-11-26T05:15:16.732146+00:00",
       "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7
+      "stats_round": 7,
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=38114064&codacta=2718914&nueva_ventana=": {
       "name": "GONZALEZ DELGADO, LEO",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=38114064&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=38114064&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -9562,7 +9542,7 @@
           "rows": [
             [
               "Convocados",
-              "3"
+              "4"
             ],
             [
               "Titular",
@@ -9570,7 +9550,7 @@
             ],
             [
               "Suplente",
-              "3"
+              "4"
             ],
             [
               "Jugados",
@@ -9613,10 +9593,9 @@
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:11.310675+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:25.240173+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=50093929&codacta=2718914&nueva_ventana=": {
       "name": "RAMÍREZ PÉREZ, DIEGO",
@@ -9681,7 +9660,8 @@
       ],
       "updated_at": "2026-11-26T05:15:20.691182+00:00",
       "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7
+      "stats_round": 7,
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=38164217&codacta=2718914&nueva_ventana=": {
       "name": "REYES DELGADO, MANUEL",
@@ -10242,7 +10222,7 @@
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32792076&codacta=2718905&nueva_ventana=": {
       "name": "PEREZ REYES, MARIO",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32792076&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32792076&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -10250,19 +10230,19 @@
           "rows": [
             [
               "Convocados",
-              "4"
+              "6"
             ],
             [
               "Titular",
-              "3"
+              "4"
             ],
             [
               "Suplente",
-              "1"
+              "2"
             ],
             [
               "Jugados",
-              "4"
+              "6"
             ]
           ]
         },
@@ -10296,15 +10276,14 @@
             ],
             [
               "Goles por partido",
-              "0.3"
+              "0.2"
             ]
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:08.325092+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:22.292716+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=50093929&codacta=2718905&nueva_ventana=": {
       "name": "RAMÍREZ PÉREZ, DIEGO",
@@ -10369,11 +10348,12 @@
       ],
       "updated_at": "2026-11-26T05:15:20.691182+00:00",
       "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7
+      "stats_round": 7,
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=38114064&codacta=2718905&nueva_ventana=": {
       "name": "GONZALEZ DELGADO, LEO",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=38114064&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=38114064&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -10381,7 +10361,7 @@
           "rows": [
             [
               "Convocados",
-              "3"
+              "4"
             ],
             [
               "Titular",
@@ -10389,7 +10369,7 @@
             ],
             [
               "Suplente",
-              "3"
+              "4"
             ],
             [
               "Jugados",
@@ -10432,14 +10412,78 @@
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:11.310675+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:25.240173+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=46198671&codacta=2718905&nueva_ventana=": {
       "name": "RUIZ FERNÁNDEZ, MARIO",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=46198671&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=46198671&codacta=2718920&nueva_ventana=0",
+      "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
+      "sections": [
+        {
+          "title": "Partidos",
+          "rows": [
+            [
+              "Convocados",
+              "6"
+            ],
+            [
+              "Titular",
+              "2"
+            ],
+            [
+              "Suplente",
+              "4"
+            ],
+            [
+              "Jugados",
+              "4"
+            ]
+          ]
+        },
+        {
+          "title": "Sanciones",
+          "rows": [
+            [
+              "Total",
+              "0"
+            ],
+            [
+              "Tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Doble tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Tarjeta roja",
+              "0"
+            ]
+          ]
+        },
+        {
+          "title": "Goles",
+          "rows": [
+            [
+              "Total",
+              "0"
+            ],
+            [
+              "Goles por partido",
+              "0.0"
+            ]
+          ]
+        }
+      ],
+      "updated_at": "2026-12-01T12:02:27.102809+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
+    },
+    "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=38114138&codacta=2718905&nueva_ventana=": {
+      "name": "GONZALEZ DELGADO, MARCOS",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=38114138&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -10468,72 +10512,6 @@
           "rows": [
             [
               "Total",
-              "0"
-            ],
-            [
-              "Tarjeta amarilla",
-              "0"
-            ],
-            [
-              "Doble tarjeta amarilla",
-              "0"
-            ],
-            [
-              "Tarjeta roja",
-              "0"
-            ]
-          ]
-        },
-        {
-          "title": "Goles",
-          "rows": [
-            [
-              "Total",
-              "0"
-            ],
-            [
-              "Goles por partido",
-              "0.0"
-            ]
-          ]
-        }
-      ],
-      "updated_at": "2026-11-12T11:09:13.489067+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
-    },
-    "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=38114138&codacta=2718905&nueva_ventana=": {
-      "name": "GONZALEZ DELGADO, MARCOS",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=38114138&codacta=2718907&nueva_ventana=0",
-      "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
-      "sections": [
-        {
-          "title": "Partidos",
-          "rows": [
-            [
-              "Convocados",
-              "4"
-            ],
-            [
-              "Titular",
-              "1"
-            ],
-            [
-              "Suplente",
-              "3"
-            ],
-            [
-              "Jugados",
-              "3"
-            ]
-          ]
-        },
-        {
-          "title": "Sanciones",
-          "rows": [
-            [
-              "Total",
               "1"
             ],
             [
@@ -10564,14 +10542,13 @@
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:09.313606+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:23.265172+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=45756575&codacta=2718905&nueva_ventana=": {
       "name": "TRUJILLO MARTÍNEZ, GUILLERMO",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=45756575&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=45756575&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -10579,11 +10556,11 @@
           "rows": [
             [
               "Convocados",
-              "4"
+              "6"
             ],
             [
               "Titular",
-              "3"
+              "5"
             ],
             [
               "Suplente",
@@ -10591,7 +10568,7 @@
             ],
             [
               "Jugados",
-              "3"
+              "5"
             ]
           ]
         },
@@ -10625,15 +10602,14 @@
             ],
             [
               "Goles por partido",
-              "0.5"
+              "0.3"
             ]
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:18.501351+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:32.288040+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=41522239&codacta=2718905&nueva_ventana=": {
       "name": "MAIRELES RAMÍREZ, MANUEL",
@@ -10698,11 +10674,12 @@
       ],
       "updated_at": "2026-11-26T05:15:14.735138+00:00",
       "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7
+      "stats_round": 7,
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=45756575&codacta=2718909&nueva_ventana=": {
       "name": "TRUJILLO MARTÍNEZ, GUILLERMO",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=45756575&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=45756575&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -10710,11 +10687,11 @@
           "rows": [
             [
               "Convocados",
-              "4"
+              "6"
             ],
             [
               "Titular",
-              "3"
+              "5"
             ],
             [
               "Suplente",
@@ -10722,7 +10699,7 @@
             ],
             [
               "Jugados",
-              "3"
+              "5"
             ]
           ]
         },
@@ -10756,15 +10733,14 @@
             ],
             [
               "Goles por partido",
-              "0.5"
+              "0.3"
             ]
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:18.501351+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:32.288040+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=41413481&codacta=2718909&nueva_ventana=": {
       "name": "GARCÍA PÉREZ, ADRIÁN",
@@ -10833,7 +10809,7 @@
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=41621166&codacta=2718909&nueva_ventana=": {
       "name": "LUQUE PÉREZ, JOSÉ",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=41621166&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=41621166&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -10841,7 +10817,7 @@
           "rows": [
             [
               "Convocados",
-              "4"
+              "6"
             ],
             [
               "Titular",
@@ -10849,11 +10825,11 @@
             ],
             [
               "Suplente",
-              "3"
+              "5"
             ],
             [
               "Jugados",
-              "3"
+              "4"
             ]
           ]
         },
@@ -10892,10 +10868,9 @@
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:19.299113+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:33.105173+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=49791280&codacta=2718909&nueva_ventana=": {
       "name": "DELGADO ROMÁN, HUGO",
@@ -10960,7 +10935,8 @@
       ],
       "updated_at": "2026-11-26T05:15:16.732146+00:00",
       "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7
+      "stats_round": 7,
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=50093929&codacta=2718909&nueva_ventana=": {
       "name": "RAMÍREZ PÉREZ, DIEGO",
@@ -11025,7 +11001,8 @@
       ],
       "updated_at": "2026-11-26T05:15:20.691182+00:00",
       "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7
+      "stats_round": 7,
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=27113053&codacta=2718909&nueva_ventana=": {
       "name": "ARCOS MORENO, CARLOS",
@@ -11413,7 +11390,7 @@
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=27016442&codacta=2718920&nueva_ventana=": {
       "name": "TORO BRIONES, DANIEL",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=27016442&codacta=2718916&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=27016442&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -11421,11 +11398,11 @@
           "rows": [
             [
               "Convocados",
-              "2"
+              "3"
             ],
             [
               "Titular",
-              "1"
+              "2"
             ],
             [
               "Suplente",
@@ -11433,7 +11410,7 @@
             ],
             [
               "Jugados",
-              "1"
+              "2"
             ]
           ]
         },
@@ -11472,14 +11449,13 @@
           ]
         }
       ],
-      "updated_at": "2026-11-26T05:15:24.715812+00:00",
-      "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:21.095970+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=18930956&codacta=2718920&nueva_ventana=": {
       "name": "CORTES BLANCA, SOFIA",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=18930956&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=18930956&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -11487,11 +11463,11 @@
           "rows": [
             [
               "Convocados",
-              "3"
+              "5"
             ],
             [
               "Titular",
-              "0"
+              "2"
             ],
             [
               "Suplente",
@@ -11499,7 +11475,7 @@
             ],
             [
               "Jugados",
-              "3"
+              "5"
             ]
           ]
         },
@@ -11538,14 +11514,13 @@
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:10.293674+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:24.099162+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32753076&codacta=2718920&nueva_ventana=": {
       "name": "GORDILLO MOLINA, JUAN JOSE",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32753076&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32753076&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -11553,7 +11528,7 @@
           "rows": [
             [
               "Convocados",
-              "2"
+              "4"
             ],
             [
               "Titular",
@@ -11561,11 +11536,11 @@
             ],
             [
               "Suplente",
-              "1"
+              "3"
             ],
             [
               "Jugados",
-              "2"
+              "4"
             ]
           ]
         },
@@ -11595,7 +11570,7 @@
           "rows": [
             [
               "Total",
-              "1"
+              "2"
             ],
             [
               "Goles por partido",
@@ -11604,14 +11579,13 @@
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:14.314936+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:28.090846+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=22326017&codacta=2718920&nueva_ventana=": {
       "name": "JURADO ORDOÑEZ, MARCOS",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=22326017&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=22326017&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -11619,7 +11593,7 @@
           "rows": [
             [
               "Convocados",
-              "4"
+              "6"
             ],
             [
               "Titular",
@@ -11627,11 +11601,11 @@
             ],
             [
               "Suplente",
-              "3"
+              "5"
             ],
             [
               "Jugados",
-              "4"
+              "6"
             ]
           ]
         },
@@ -11661,23 +11635,22 @@
           "rows": [
             [
               "Total",
-              "2"
+              "4"
             ],
             [
               "Goles por partido",
-              "0.5"
+              "0.7"
             ]
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:16.484098+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:30.090852+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=25147085&codacta=2718920&nueva_ventana=": {
       "name": "DE LA TORRE RAMIREZ, RODRIGO",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=25147085&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=25147085&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -11685,19 +11658,19 @@
           "rows": [
             [
               "Convocados",
-              "4"
+              "7"
             ],
             [
               "Titular",
-              "2"
+              "3"
             ],
             [
               "Suplente",
-              "2"
+              "4"
             ],
             [
               "Jugados",
-              "4"
+              "6"
             ]
           ]
         },
@@ -11727,23 +11700,22 @@
           "rows": [
             [
               "Total",
-              "2"
+              "4"
             ],
             [
               "Goles por partido",
-              "0.5"
+              "0.6"
             ]
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:17.300875+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:31.275679+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32752967&codacta=2718920&nueva_ventana=": {
       "name": "PRIEGO MONTES, LUIS",
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32752967&codacta=2718907&nueva_ventana=0",
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=32752967&codacta=2718920&nueva_ventana=0",
       "photo_source": "https://filesrfaf.filesnovanet.es/pnfg/img/web_responsive_2/ESP/divinaseguros.png",
       "sections": [
         {
@@ -11751,7 +11723,7 @@
           "rows": [
             [
               "Convocados",
-              "3"
+              "6"
             ],
             [
               "Titular",
@@ -11759,11 +11731,11 @@
             ],
             [
               "Suplente",
-              "2"
+              "5"
             ],
             [
               "Jugados",
-              "3"
+              "5"
             ]
           ]
         },
@@ -11772,11 +11744,11 @@
           "rows": [
             [
               "Total",
-              "0"
+              "1"
             ],
             [
               "Tarjeta amarilla",
-              "0"
+              "1"
             ],
             [
               "Doble tarjeta amarilla",
@@ -11793,19 +11765,18 @@
           "rows": [
             [
               "Total",
-              "1"
+              "5"
             ],
             [
               "Goles por partido",
-              "0.3"
+              "0.8"
             ]
           ]
         }
       ],
-      "updated_at": "2026-11-12T11:09:20.296552+00:00",
-      "stats_signature": "10b01ec8302af0a6",
-      "stats_round": 5,
-      "failed_at": "2026-12-01T11:51:56.749837+00:00"
+      "updated_at": "2026-12-01T12:02:34.317452+00:00",
+      "stats_signature": "5787775a6cb97129",
+      "stats_round": 8
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=8499406&codacta=2718920&nueva_ventana=": {
       "name": "VERA TORRES, RAFAEL",
@@ -11870,7 +11841,8 @@
       ],
       "updated_at": "2026-11-26T05:15:15.537764+00:00",
       "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7
+      "stats_round": 7,
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=37086927&codacta=2718920&nueva_ventana=": {
       "name": "MORENO JIMENEZ, DANIEL",
@@ -11935,7 +11907,8 @@
       ],
       "updated_at": "2026-11-26T05:15:17.696635+00:00",
       "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7
+      "stats_round": 7,
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=8499457&codacta=2718920&nueva_ventana=": {
       "name": "GOMEZ CUBERO, PABLO",
@@ -12000,7 +11973,8 @@
       ],
       "updated_at": "2026-11-26T05:15:18.561235+00:00",
       "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7
+      "stats_round": 7,
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=8499440&codacta=2718920&nueva_ventana=": {
       "name": "JIMENEZ POYATO, JOSE ANTONIO",
@@ -12065,7 +12039,8 @@
       ],
       "updated_at": "2026-11-26T05:15:19.694011+00:00",
       "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7
+      "stats_round": 7,
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=15704994&codacta=2718920&nueva_ventana=": {
       "name": "MONTES MESA, ALVARO",
@@ -12130,7 +12105,8 @@
       ],
       "updated_at": "2026-11-26T05:15:21.519349+00:00",
       "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7
+      "stats_round": 7,
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     },
     "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=26220225&codacta=2718920&nueva_ventana=": {
       "name": "ABOUELALAM EL BARHMI, ADAM",
@@ -12195,7 +12171,8 @@
       ],
       "updated_at": "2026-11-26T05:15:23.735970+00:00",
       "stats_signature": "7248ffe47b5a0090",
-      "stats_round": 7
+      "stats_round": 7,
+      "failed_at": "2026-12-01T12:02:19.421129+00:00"
     }
   }
 }

@@ -414,7 +414,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-11-30T22:35:19.400072+00:00",
+      "profile_updated_at": "2026-12-01T11:50:35.632550+00:00",
       "stats_round": 7,
       "competition_summary": {
         "goals": 1,
@@ -487,7 +487,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-11-30T22:35:21.378490+00:00",
+      "profile_updated_at": "2026-12-01T11:50:37.579273+00:00",
       "stats_round": 7,
       "competition_summary": {
         "goals": 1,
@@ -509,11 +509,11 @@
           "rows": [
             [
               "Convocados",
-              "5"
+              "7"
             ],
             [
               "Titular",
-              "3"
+              "5"
             ],
             [
               "Suplente",
@@ -521,7 +521,7 @@
             ],
             [
               "Jugados",
-              "5"
+              "7"
             ]
           ]
         },
@@ -530,7 +530,7 @@
           "rows": [
             [
               "Total",
-              "0"
+              "1"
             ],
             [
               "Tarjeta amarilla",
@@ -551,16 +551,16 @@
           "rows": [
             [
               "Total",
-              "1"
+              "2"
             ],
             [
               "Goles por partido",
-              "0.2"
+              "0.3"
             ]
           ]
         }
       ],
-      "profile_updated_at": "2026-11-16T02:08:12.348143+00:00",
+      "profile_updated_at": "2026-12-01T12:02:09.095162+00:00",
       "competition_summary": {
         "goals": 2,
         "starts": 5,
@@ -568,7 +568,8 @@
         "played": 7,
         "team": "C.D. APAGA Y VAMONOS",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats_round": 7
     },
     {
       "id": "ae74fc074d2c77da",
@@ -581,19 +582,19 @@
           "rows": [
             [
               "Convocados",
-              "4"
+              "6"
             ],
             [
               "Titular",
-              "0"
+              "1"
             ],
             [
               "Suplente",
-              "4"
+              "5"
             ],
             [
               "Jugados",
-              "4"
+              "6"
             ]
           ]
         },
@@ -632,7 +633,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-11-15T21:55:52.428624+00:00",
+      "profile_updated_at": "2026-12-01T12:02:16.255585+00:00",
       "competition_summary": {
         "goals": 0,
         "starts": 1,
@@ -640,7 +641,8 @@
         "played": null,
         "team": "C.D. APAGA Y VAMONOS",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats_round": 7
     },
     {
       "id": "8fb645cec397158e",
@@ -653,11 +655,11 @@
           "rows": [
             [
               "Convocados",
-              "2"
+              "4"
             ],
             [
               "Titular",
-              "1"
+              "3"
             ],
             [
               "Suplente",
@@ -665,7 +667,7 @@
             ],
             [
               "Jugados",
-              "2"
+              "4"
             ]
           ]
         },
@@ -699,12 +701,12 @@
             ],
             [
               "Goles por partido",
-              "0.5"
+              "0.3"
             ]
           ]
         }
       ],
-      "profile_updated_at": "2026-11-15T21:55:53.597058+00:00",
+      "profile_updated_at": "2026-12-01T12:02:17.090201+00:00",
       "competition_summary": {
         "goals": 1,
         "starts": 3,
@@ -712,7 +714,8 @@
         "played": 4,
         "team": "C.D. APAGA Y VAMONOS",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats_round": 7
     },
     {
       "id": "e1093bf9055557cb",
@@ -776,7 +779,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-11-30T22:35:20.399884+00:00",
+      "profile_updated_at": "2026-12-01T11:50:36.601403+00:00",
       "stats_round": 7,
       "competition_summary": {
         "goals": 1,
@@ -849,8 +852,8 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-11-21T22:22:32.505281+00:00",
-      "stats_round": 6,
+      "profile_updated_at": "2026-12-01T12:02:08.274687+00:00",
+      "stats_round": 7,
       "competition_summary": {
         "goals": 2,
         "starts": 0,
@@ -871,7 +874,7 @@
           "rows": [
             [
               "Convocados",
-              "4"
+              "5"
             ],
             [
               "Titular",
@@ -879,11 +882,11 @@
             ],
             [
               "Suplente",
-              "4"
+              "5"
             ],
             [
               "Jugados",
-              "4"
+              "5"
             ]
           ]
         },
@@ -922,7 +925,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-11-15T21:55:46.587679+00:00",
+      "profile_updated_at": "2026-12-01T12:02:10.296208+00:00",
       "competition_summary": {
         "goals": 0,
         "starts": 0,
@@ -930,7 +933,8 @@
         "played": null,
         "team": "C.D. APAGA Y VAMONOS",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats_round": 7
     },
     {
       "id": "4c6f34a662d27da5",
@@ -943,19 +947,19 @@
           "rows": [
             [
               "Convocados",
-              "3"
+              "5"
             ],
             [
               "Titular",
-              "1"
-            ],
-            [
-              "Suplente",
               "2"
             ],
             [
-              "Jugados",
+              "Suplente",
               "3"
+            ],
+            [
+              "Jugados",
+              "5"
             ]
           ]
         },
@@ -985,16 +989,16 @@
           "rows": [
             [
               "Total",
-              "0"
+              "1"
             ],
             [
               "Goles por partido",
-              "0.0"
+              "0.2"
             ]
           ]
         }
       ],
-      "profile_updated_at": "2026-11-15T21:55:48.651561+00:00",
+      "profile_updated_at": "2026-12-01T12:02:12.101710+00:00",
       "competition_summary": {
         "goals": 1,
         "starts": 2,
@@ -1002,7 +1006,8 @@
         "played": 5,
         "team": "C.D. APAGA Y VAMONOS",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats_round": 7
     },
     {
       "id": "249efa5dd4cac3b7",
@@ -1015,7 +1020,7 @@
           "rows": [
             [
               "Convocados",
-              "4"
+              "5"
             ],
             [
               "Titular",
@@ -1023,11 +1028,11 @@
             ],
             [
               "Suplente",
-              "4"
+              "5"
             ],
             [
               "Jugados",
-              "4"
+              "5"
             ]
           ]
         },
@@ -1066,7 +1071,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-11-15T21:55:49.591139+00:00",
+      "profile_updated_at": "2026-12-01T12:02:13.239862+00:00",
       "competition_summary": {
         "goals": 0,
         "starts": 0,
@@ -1074,7 +1079,8 @@
         "played": null,
         "team": "C.D. APAGA Y VAMONOS",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats_round": 7
     },
     {
       "id": "ef2946aca0cf4071",
@@ -1087,7 +1093,7 @@
           "rows": [
             [
               "Convocados",
-              "4"
+              "6"
             ],
             [
               "Titular",
@@ -1095,11 +1101,11 @@
             ],
             [
               "Suplente",
-              "2"
+              "4"
             ],
             [
               "Jugados",
-              "4"
+              "6"
             ]
           ]
         },
@@ -1113,6 +1119,79 @@
             [
               "Tarjeta amarilla",
               "2"
+            ],
+            [
+              "Doble tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Tarjeta roja",
+              "0"
+            ]
+          ]
+        },
+        {
+          "title": "Goles",
+          "rows": [
+            [
+              "Total",
+              "2"
+            ],
+            [
+              "Goles por partido",
+              "0.3"
+            ]
+          ]
+        }
+      ],
+      "profile_updated_at": "2026-12-01T12:02:14.113139+00:00",
+      "competition_summary": {
+        "goals": 2,
+        "starts": 2,
+        "called": 6,
+        "played": 6,
+        "team": "C.D. APAGA Y VAMONOS",
+        "source": "actas oficiales RFAF"
+      },
+      "stats_round": 7
+    },
+    {
+      "id": "3434144849e460b7",
+      "name": "GOMEZ CUBERO, DANIEL",
+      "profile_url": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=81807&codacta=2718135&nueva_ventana=",
+      "photo": "data:image/jpeg;base64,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",
+      "stats": [
+        {
+          "title": "Partidos",
+          "rows": [
+            [
+              "Convocados",
+              "4"
+            ],
+            [
+              "Titular",
+              "0"
+            ],
+            [
+              "Suplente",
+              "4"
+            ],
+            [
+              "Jugados",
+              "4"
+            ]
+          ]
+        },
+        {
+          "title": "Sanciones",
+          "rows": [
+            [
+              "Total",
+              "0"
+            ],
+            [
+              "Tarjeta amarilla",
+              "0"
             ],
             [
               "Doble tarjeta amarilla",
@@ -1138,79 +1217,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-11-15T21:55:50.603401+00:00",
-      "competition_summary": {
-        "goals": 2,
-        "starts": 2,
-        "called": 6,
-        "played": 6,
-        "team": "C.D. APAGA Y VAMONOS",
-        "source": "actas oficiales RFAF"
-      }
-    },
-    {
-      "id": "3434144849e460b7",
-      "name": "GOMEZ CUBERO, DANIEL",
-      "profile_url": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=81807&codacta=2718135&nueva_ventana=",
-      "photo": "data:image/jpeg;base64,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",
-      "stats": [
-        {
-          "title": "Partidos",
-          "rows": [
-            [
-              "Convocados",
-              "2"
-            ],
-            [
-              "Titular",
-              "0"
-            ],
-            [
-              "Suplente",
-              "2"
-            ],
-            [
-              "Jugados",
-              "2"
-            ]
-          ]
-        },
-        {
-          "title": "Sanciones",
-          "rows": [
-            [
-              "Total",
-              "0"
-            ],
-            [
-              "Tarjeta amarilla",
-              "0"
-            ],
-            [
-              "Doble tarjeta amarilla",
-              "0"
-            ],
-            [
-              "Tarjeta roja",
-              "0"
-            ]
-          ]
-        },
-        {
-          "title": "Goles",
-          "rows": [
-            [
-              "Total",
-              "0"
-            ],
-            [
-              "Goles por partido",
-              "0.0"
-            ]
-          ]
-        }
-      ],
-      "profile_updated_at": "2026-11-15T21:55:51.430638+00:00",
+      "profile_updated_at": "2026-12-01T12:02:15.109859+00:00",
       "competition_summary": {
         "goals": 1,
         "starts": 0,
@@ -1218,7 +1225,8 @@
         "played": 4,
         "team": "C.D. APAGA Y VAMONOS",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats_round": 7
     },
     {
       "id": "943626d55fd44ca2",
