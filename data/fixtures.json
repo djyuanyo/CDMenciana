@@ -1967,6 +1967,26 @@
     {
       "id": "48466109-13-3",
       "round": 13,
+      "home": "C.D. BENALUP",
+      "away": "C.D. UNION DEPORTIVA LOS AMIGOS",
+      "home_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001011207_LOGO_CD_BENALUP.jpg",
+      "away_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0002218155_escudo.jpg",
+      "date": "2026-12-05",
+      "time": "12:00",
+      "venue": "Benalup-Casas Viejas - 28 DE FEBRERO PABELLON MPAL",
+      "state": "Programado",
+      "played": false,
+      "home_score": null,
+      "away_score": null,
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=48466108&CodGrupo=48466109&CodTemporada=22&CodJornada=13",
+      "date_provisional": false,
+      "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=4131731",
+      "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=24433997",
+      "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPrevio?cod_primaria=1000120&CodActa=2645860"
+    },
+    {
+      "id": "48466109-13-4",
+      "round": 13,
       "home": "CIRCULO MERCANTIL E INDUSTRIAL",
       "away": "U.D. ALCHOYANO",
       "home_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001744093_Logo.jpg",
@@ -1985,7 +2005,7 @@
       "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=328819"
     },
     {
-      "id": "48466109-13-4",
+      "id": "48466109-13-5",
       "round": 13,
       "home": "C.D. SANTAELLA 2010",
       "away": "C.D. ISLEÑO SAN FERNANDO F.S.",
@@ -2000,29 +2020,9 @@
       "away_score": null,
       "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=48466108&CodGrupo=48466109&CodTemporada=22&CodJornada=13",
       "date_provisional": false,
+      "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPrevio?cod_primaria=1000120&CodActa=2645863",
       "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=436620",
-      "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=2065721",
-      "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPrevio?cod_primaria=1000120&CodActa=2645863"
-    },
-    {
-      "id": "48466109-13-5",
-      "round": 13,
-      "home": "C.D. BENALUP",
-      "away": "C.D. UNION DEPORTIVA LOS AMIGOS",
-      "home_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001011207_LOGO_CD_BENALUP.jpg",
-      "away_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0002218155_escudo.jpg",
-      "date": "2026-12-06",
-      "time": "",
-      "venue": "Benalup-Casas Viejas - 28 DE FEBRERO PABELLON MPAL",
-      "state": "Programado",
-      "played": false,
-      "home_score": null,
-      "away_score": null,
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=48466108&CodGrupo=48466109&CodTemporada=22&CodJornada=13",
-      "date_provisional": false,
-      "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=4131731",
-      "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=24433997",
-      "acta_url": ""
+      "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=2065721"
     },
     {
       "id": "48466109-13-6",
@@ -2080,9 +2080,29 @@
       "away_score": null,
       "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=48466108&CodGrupo=48466109&CodTemporada=22&CodJornada=13",
       "date_provisional": false,
+      "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPrevio?cod_primaria=1000120&CodActa=2645866",
       "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=2137495",
-      "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=20710155",
-      "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPrevio?cod_primaria=1000120&CodActa=2645866"
+      "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=20710155"
+    },
+    {
+      "id": "48466109-14-1",
+      "round": 14,
+      "home": "C.D. ALCALA DE GUADAIRA F.S.",
+      "away": "HAMAR CLUB DEPORTIVO GSPORT CIUDAD INMOBILIARIA",
+      "home_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/01875.png",
+      "away_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000844206_20201013_014741.jpg",
+      "date": "2026-12-13",
+      "time": "",
+      "venue": "Alcalá De Guadaíra - DISTRITO SUR (Pabellón)",
+      "state": "Programado",
+      "played": false,
+      "home_score": null,
+      "away_score": null,
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=48466108&CodGrupo=48466109&CodTemporada=22&CodJornada=14",
+      "date_provisional": false,
+      "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=187515",
+      "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=1013915",
+      "acta_url": ""
     },
     {
       "id": "48466109-14",
@@ -2105,7 +2125,7 @@
       "acta_url": ""
     },
     {
-      "id": "48466109-14-2",
+      "id": "48466109-14-3",
       "round": 14,
       "home": "C.D. DEPORTE Y OCIO (ADYO)",
       "away": "C.D. UNION DEPORTIVA LOS AMIGOS",
@@ -2125,7 +2145,7 @@
       "acta_url": ""
     },
     {
-      "id": "48466109-14-3",
+      "id": "48466109-14-4",
       "round": 14,
       "home": "U.D. ALCHOYANO",
       "away": "C.D. BENALUP",
@@ -2145,7 +2165,7 @@
       "acta_url": ""
     },
     {
-      "id": "48466109-14-4",
+      "id": "48466109-14-5",
       "round": 14,
       "home": "CD CÁDIZ FUTSAL YOU ASESORÍA",
       "away": "CIRCULO MERCANTIL E INDUSTRIAL",
@@ -2165,7 +2185,7 @@
       "acta_url": ""
     },
     {
-      "id": "48466109-14-5",
+      "id": "48466109-14-6",
       "round": 14,
       "home": "C.D. ISLEÑO SAN FERNANDO F.S.",
       "away": "C.D. CÓRDOBA FUTSAL PATRIMONIO",
@@ -2185,7 +2205,7 @@
       "acta_url": ""
     },
     {
-      "id": "48466109-14-6",
+      "id": "48466109-14-7",
       "round": 14,
       "home": "C.D. VILLALBA F.S.",
       "away": "C.D. SANTAELLA 2010",
@@ -2202,26 +2222,6 @@
       "date_provisional": false,
       "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=625715",
       "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=436620",
-      "acta_url": ""
-    },
-    {
-      "id": "48466109-14-7",
-      "round": 14,
-      "home": "C.D. ALCALA DE GUADAIRA F.S.",
-      "away": "HAMAR CLUB DEPORTIVO GSPORT CIUDAD INMOBILIARIA",
-      "home_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/01875.png",
-      "away_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000844206_20201013_014741.jpg",
-      "date": "2026-12-13",
-      "time": "",
-      "venue": "Alcalá De Guadaíra - DISTRITO SUR (Pabellón)",
-      "state": "Programado",
-      "played": false,
-      "home_score": null,
-      "away_score": null,
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=48466108&CodGrupo=48466109&CodTemporada=22&CodJornada=14",
-      "date_provisional": false,
-      "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=187515",
-      "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=1013915",
       "acta_url": ""
     },
     {
@@ -7818,7 +7818,7 @@
   "season": "2026-2027",
   "team": "C.D. APAGA Y VAMONOS RAVI OBRAS & SERVICIOS",
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=48466108&CodGrupo=48466109&CodTemporada=22",
-  "updated_at": "2026-12-02T10:51:31.721152+00:00",
+  "updated_at": "2026-12-03T12:57:14.945443+00:00",
   "rounds": [
     1,
     2,
@@ -8109,9 +8109,9 @@
       "away_score": null,
       "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=48466108&CodGrupo=48466109&CodTemporada=22&CodJornada=13",
       "date_provisional": false,
+      "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPrevio?cod_primaria=1000120&CodActa=2645866",
       "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=2137495",
-      "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=20710155",
-      "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPrevio?cod_primaria=1000120&CodActa=2645866"
+      "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=20710155"
     },
     {
       "id": "48466109-14",
@@ -8762,7 +8762,7 @@
     }
   ],
   "staff_source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=2137495",
-  "staff_updated_at": "2026-12-02T10:51:32.687650+00:00",
+  "staff_updated_at": "2026-12-03T12:57:15.760574+00:00",
   "staff_status": "verified",
   "details_status": "verified"
 }
