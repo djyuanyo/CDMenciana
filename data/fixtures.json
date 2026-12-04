@@ -1934,13 +1934,13 @@
       "date": "2026-12-03",
       "time": "21:00",
       "venue": "LA PALMA DEL CONDADO PABELLÓN MUNICIPAL (Pabellón)",
-      "state": "Programado",
-      "played": false,
-      "home_score": null,
-      "away_score": null,
+      "state": "Finalizado",
+      "played": true,
+      "home_score": 2,
+      "away_score": 3,
       "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=48466108&CodGrupo=48466109&CodTemporada=22&CodJornada=13",
       "date_provisional": false,
-      "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPrevio?cod_primaria=1000120&CodActa=2645865",
+      "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2645865&cod_acta=2645865",
       "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=613617",
       "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=187515"
     },
@@ -1980,9 +1980,9 @@
       "away_score": null,
       "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=48466108&CodGrupo=48466109&CodTemporada=22&CodJornada=13",
       "date_provisional": false,
+      "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPrevio?cod_primaria=1000120&CodActa=2645860",
       "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=4131731",
-      "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=24433997",
-      "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPrevio?cod_primaria=1000120&CodActa=2645860"
+      "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=24433997"
     },
     {
       "id": "48466109-13-4",
@@ -4672,20 +4672,20 @@
       "average": 1.2222
     },
     {
-      "name": "RODRIGUEZ GUERRA, ALBERTO",
-      "team": "C.D. LA PALMA F.S. SMURFIT WESTROCK",
-      "played": 8,
-      "goals": 10,
-      "penalties": 0,
-      "average": 1.25
-    },
-    {
       "name": "ORTIZ DE GALISTEO TORTI, JUAN CARLOS",
       "team": "CD CÁDIZ FUTSAL YOU ASESORÍA",
       "played": 8,
       "goals": 10,
       "penalties": 0,
       "average": 1.25
+    },
+    {
+      "name": "RODRIGUEZ GUERRA, ALBERTO",
+      "team": "C.D. LA PALMA F.S. SMURFIT WESTROCK",
+      "played": 9,
+      "goals": 10,
+      "penalties": 0,
+      "average": 1.1111
     },
     {
       "name": "LEON GONZALEZ, SERGIO",
@@ -4702,6 +4702,14 @@
       "goals": 10,
       "penalties": 0,
       "average": 0.9091
+    },
+    {
+      "name": "WARSCHKE ACERO, GONZALO",
+      "team": "C.D. LA PALMA F.S. SMURFIT WESTROCK",
+      "played": 12,
+      "goals": 10,
+      "penalties": 0,
+      "average": 0.8333
     },
     {
       "name": "MOYANO PULIDO, ANTONIO JESUS",
@@ -4722,14 +4730,6 @@
     {
       "name": "MORALES RODRIGUEZ, IVAN",
       "team": "HAMAR CLUB DEPORTIVO GSPORT CIUDAD INMOBILIARIA",
-      "played": 11,
-      "goals": 9,
-      "penalties": 0,
-      "average": 0.8182
-    },
-    {
-      "name": "WARSCHKE ACERO, GONZALO",
-      "team": "C.D. LA PALMA F.S. SMURFIT WESTROCK",
       "played": 11,
       "goals": 9,
       "penalties": 0,
@@ -4778,10 +4778,10 @@
     {
       "name": "ALVAREZ BENITEZ, DAVID",
       "team": "C.D. ALCALA DE GUADAIRA F.S.",
-      "played": 12,
+      "played": 13,
       "goals": 8,
       "penalties": 0,
-      "average": 0.6667
+      "average": 0.6154
     },
     {
       "name": "GUIJARRO VALLES, RAFAEL",
@@ -4802,10 +4802,10 @@
     {
       "name": "LOPEZ HERNANDEZ, JOSE IVAN",
       "team": "C.D. LA PALMA F.S. SMURFIT WESTROCK",
-      "played": 8,
+      "played": 9,
       "goals": 7,
       "penalties": 0,
-      "average": 0.875
+      "average": 0.7778
     },
     {
       "name": "BORJAS LOZANO, RAFAEL",
@@ -4850,6 +4850,14 @@
     {
       "name": "PALANCAR BELLOSO, MANUEL",
       "team": "CIRCULO MERCANTIL E INDUSTRIAL",
+      "played": 9,
+      "goals": 6,
+      "penalties": 0,
+      "average": 0.6667
+    },
+    {
+      "name": "PRUDENCIO MINCHON, PABLO",
+      "team": "C.D. LA PALMA F.S. SMURFIT WESTROCK",
       "played": 9,
       "goals": 6,
       "penalties": 0,
@@ -4912,6 +4920,14 @@
       "average": 0.5455
     },
     {
+      "name": "LABRADOR GARCIA, JORGE",
+      "team": "C.D. ALCALA DE GUADAIRA F.S.",
+      "played": 12,
+      "goals": 6,
+      "penalties": 0,
+      "average": 0.5
+    },
+    {
       "name": "SOTO REYES, PABLO",
       "team": "HAMAR CLUB DEPORTIVO GSPORT CIUDAD INMOBILIARIA",
       "played": 6,
@@ -4962,14 +4978,6 @@
     {
       "name": "ROMERO MORENO, SERGIO",
       "team": "U.D. ALCHOYANO",
-      "played": 8,
-      "goals": 5,
-      "penalties": 0,
-      "average": 0.625
-    },
-    {
-      "name": "PRUDENCIO MINCHON, PABLO",
-      "team": "C.D. LA PALMA F.S. SMURFIT WESTROCK",
       "played": 8,
       "goals": 5,
       "penalties": 0,
@@ -5032,14 +5040,6 @@
       "average": 0.5
     },
     {
-      "name": "LAINEZ TAPIA, ANTONIO",
-      "team": "C.D. ALCALA DE GUADAIRA F.S.",
-      "played": 10,
-      "goals": 5,
-      "penalties": 0,
-      "average": 0.5
-    },
-    {
       "name": "LOPEZ BENITEZ, DAVID",
       "team": "C.D. OLIMPIC DE TRIANA",
       "played": 11,
@@ -5056,7 +5056,7 @@
       "average": 0.4545
     },
     {
-      "name": "LABRADOR GARCIA, JORGE",
+      "name": "LAINEZ TAPIA, ANTONIO",
       "team": "C.D. ALCALA DE GUADAIRA F.S.",
       "played": 11,
       "goals": 5,
@@ -5072,16 +5072,16 @@
       "average": 1.0
     },
     {
-      "name": "RIESGO BARRAU, ROBERTO",
-      "team": "C.D. ALCALA DE GUADAIRA F.S.",
-      "played": 4,
-      "goals": 4,
-      "penalties": 0,
-      "average": 1.0
-    },
-    {
       "name": "CASAL RAMOS, JESUS",
       "team": "C.D. ISLEÑO SAN FERNANDO F.S.",
+      "played": 5,
+      "goals": 4,
+      "penalties": 0,
+      "average": 0.8
+    },
+    {
+      "name": "RIESGO BARRAU, ROBERTO",
+      "team": "C.D. ALCALA DE GUADAIRA F.S.",
       "played": 5,
       "goals": 4,
       "penalties": 0,
@@ -5152,16 +5152,16 @@
       "average": 0.4444
     },
     {
-      "name": "BERRO BARNETO, DANIEL",
-      "team": "C.D. ALCALA DE GUADAIRA F.S.",
-      "played": 9,
-      "goals": 4,
-      "penalties": 0,
-      "average": 0.4444
-    },
-    {
       "name": "GALAN NAVARRO, PABLO ANTONIO",
       "team": "C.D. UNION DEPORTIVA LOS AMIGOS",
+      "played": 10,
+      "goals": 4,
+      "penalties": 0,
+      "average": 0.4
+    },
+    {
+      "name": "BERRO BARNETO, DANIEL",
+      "team": "C.D. ALCALA DE GUADAIRA F.S.",
       "played": 10,
       "goals": 4,
       "penalties": 0,
@@ -5174,6 +5174,14 @@
       "goals": 4,
       "penalties": 0,
       "average": 0.3636
+    },
+    {
+      "name": "CAMPOS ESCALERA, PABLO",
+      "team": "C.D. ALCALA DE GUADAIRA F.S.",
+      "played": 12,
+      "goals": 4,
+      "penalties": 0,
+      "average": 0.3333
     },
     {
       "name": "OLMEDO ZARZUELA, PEDRO",
@@ -5208,14 +5216,6 @@
       "average": 0.5
     },
     {
-      "name": "RGUIGUE MEKLAA, SOUFIANE",
-      "team": "C.D. LA PALMA F.S. SMURFIT WESTROCK",
-      "played": 7,
-      "goals": 3,
-      "penalties": 0,
-      "average": 0.4286
-    },
-    {
       "name": "SUCINO MORENO, PABLO",
       "team": "C.D. ISLEÑO SAN FERNANDO F.S.",
       "played": 7,
@@ -5240,6 +5240,14 @@
       "average": 0.4286
     },
     {
+      "name": "RGUIGUE MEKLAA, SOUFIANE",
+      "team": "C.D. LA PALMA F.S. SMURFIT WESTROCK",
+      "played": 8,
+      "goals": 3,
+      "penalties": 0,
+      "average": 0.375
+    },
+    {
       "name": "LARA LUQUE, SAMUEL",
       "team": "C.D. CÓRDOBA FUTSAL PATRIMONIO",
       "played": 8,
@@ -5258,14 +5266,6 @@
     {
       "name": "DOPICO UROZ, JESUS VICENTE",
       "team": "CD CÁDIZ FUTSAL YOU ASESORÍA",
-      "played": 8,
-      "goals": 3,
-      "penalties": 0,
-      "average": 0.375
-    },
-    {
-      "name": "CATALAN CASADO, JOSE ANTONIO",
-      "team": "C.D. ALCALA DE GUADAIRA F.S.",
       "played": 8,
       "goals": 3,
       "penalties": 0,
@@ -5344,6 +5344,14 @@
       "average": 0.3333
     },
     {
+      "name": "CATALAN CASADO, JOSE ANTONIO",
+      "team": "C.D. ALCALA DE GUADAIRA F.S.",
+      "played": 9,
+      "goals": 3,
+      "penalties": 0,
+      "average": 0.3333
+    },
+    {
       "name": "GARCIA CUESTA, EMILIO",
       "team": "C.D. DECORSENECA",
       "played": 9,
@@ -5362,14 +5370,6 @@
     {
       "name": "MARAÑON BAENA, JESUS",
       "team": "C.D. APAGA Y VAMONOS RAVI OBRAS & SERVICIOS",
-      "played": 10,
-      "goals": 3,
-      "penalties": 0,
-      "average": 0.3
-    },
-    {
-      "name": "DEL VALLE MALDONADO, JUAN MANUEL",
-      "team": "C.D. LA PALMA F.S. SMURFIT WESTROCK",
       "played": 10,
       "goals": 3,
       "penalties": 0,
@@ -5408,8 +5408,8 @@
       "average": 0.2727
     },
     {
-      "name": "CAMPOS ESCALERA, PABLO",
-      "team": "C.D. ALCALA DE GUADAIRA F.S.",
+      "name": "DEL VALLE MALDONADO, JUAN MANUEL",
+      "team": "C.D. LA PALMA F.S. SMURFIT WESTROCK",
       "played": 11,
       "goals": 3,
       "penalties": 0,
@@ -5474,6 +5474,14 @@
     {
       "name": "AL LAL GRIMALDI, JOSE LUIS",
       "team": "CD CÁDIZ FUTSAL YOU ASESORÍA",
+      "played": 4,
+      "goals": 2,
+      "penalties": 0,
+      "average": 0.5
+    },
+    {
+      "name": "TORRES NAVAS, ADRIÁN",
+      "team": "C.D. ALCALA DE GUADAIRA F.S.",
       "played": 4,
       "goals": 2,
       "penalties": 0,
@@ -5616,14 +5624,6 @@
       "average": 0.2
     },
     {
-      "name": "LEPE GARCIA, SERGIO",
-      "team": "C.D. LA PALMA F.S. SMURFIT WESTROCK",
-      "played": 10,
-      "goals": 2,
-      "penalties": 0,
-      "average": 0.2
-    },
-    {
       "name": "FLORES RUBIANO, DANIEL",
       "team": "C.D. DECORSENECA",
       "played": 10,
@@ -5638,14 +5638,6 @@
       "goals": 2,
       "penalties": 0,
       "average": 0.2
-    },
-    {
-      "name": "TORRES TORRELO, JULIO",
-      "team": "C.D. ALCALA DE GUADAIRA F.S.",
-      "played": 11,
-      "goals": 2,
-      "penalties": 0,
-      "average": 0.1818
     },
     {
       "name": "RODRIGUEZ BLANCO, JESUS",
@@ -5664,20 +5656,36 @@
       "average": 0.1818
     },
     {
-      "name": "CUMPLIDO SANCHEZ, JAIME",
-      "team": "C.D. ALCALA DE GUADAIRA F.S.",
+      "name": "LEPE GARCIA, SERGIO",
+      "team": "C.D. LA PALMA F.S. SMURFIT WESTROCK",
       "played": 11,
       "goals": 2,
       "penalties": 0,
       "average": 0.1818
     },
     {
-      "name": "TEROL CAMACHO, ROBERTO",
+      "name": "TORRES TORRELO, JULIO",
       "team": "C.D. ALCALA DE GUADAIRA F.S.",
       "played": 12,
       "goals": 2,
       "penalties": 0,
       "average": 0.1667
+    },
+    {
+      "name": "CUMPLIDO SANCHEZ, JAIME",
+      "team": "C.D. ALCALA DE GUADAIRA F.S.",
+      "played": 12,
+      "goals": 2,
+      "penalties": 0,
+      "average": 0.1667
+    },
+    {
+      "name": "TEROL CAMACHO, ROBERTO",
+      "team": "C.D. ALCALA DE GUADAIRA F.S.",
+      "played": 13,
+      "goals": 2,
+      "penalties": 0,
+      "average": 0.1538
     },
     {
       "name": "GRANADOS GONZALEZ, FRANCISCO",
@@ -5728,14 +5736,6 @@
       "average": 0.3333
     },
     {
-      "name": "TORRES NAVAS, ADRIÁN",
-      "team": "C.D. ALCALA DE GUADAIRA F.S.",
-      "played": 3,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.3333
-    },
-    {
       "name": "PEREZ GARRIDO, CARLOS",
       "team": "C.D. VILLALBA F.S.",
       "played": 3,
@@ -5768,14 +5768,6 @@
       "average": 0.25
     },
     {
-      "name": "CUERDA RODRIGUEZ, ANTONIO JESUS",
-      "team": "C.D. LA PALMA F.S. SMURFIT WESTROCK",
-      "played": 4,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.25
-    },
-    {
       "name": "JARABA MARTIN, SERGIO",
       "team": "C.D. CÓRDOBA FUTSAL PATRIMONIO",
       "played": 4,
@@ -5802,6 +5794,14 @@
     {
       "name": "GONZALEZ SANABRIA, CARLOS",
       "team": "CIRCULO MERCANTIL E INDUSTRIAL",
+      "played": 5,
+      "goals": 1,
+      "penalties": 0,
+      "average": 0.2
+    },
+    {
+      "name": "CUERDA RODRIGUEZ, ANTONIO JESUS",
+      "team": "C.D. LA PALMA F.S. SMURFIT WESTROCK",
       "played": 5,
       "goals": 1,
       "penalties": 0,
@@ -5856,14 +5856,6 @@
       "average": 0.1667
     },
     {
-      "name": "PICHARDO SORIANO, ANTONIO JOSE",
-      "team": "C.D. LA PALMA F.S. SMURFIT WESTROCK",
-      "played": 6,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.1667
-    },
-    {
       "name": "ESTUDILLO CASTELLANO, MANUEL ALEJANDRO",
       "team": "C.D. BENALUP",
       "played": 7,
@@ -5882,6 +5874,14 @@
     {
       "name": "GONZALEZ ESPINOSA, ANTONIO",
       "team": "C.D. DECORSENECA",
+      "played": 7,
+      "goals": 1,
+      "penalties": 0,
+      "average": 0.1429
+    },
+    {
+      "name": "PICHARDO SORIANO, ANTONIO JOSE",
+      "team": "C.D. LA PALMA F.S. SMURFIT WESTROCK",
       "played": 7,
       "goals": 1,
       "penalties": 0,
@@ -7818,7 +7818,7 @@
   "season": "2026-2027",
   "team": "C.D. APAGA Y VAMONOS RAVI OBRAS & SERVICIOS",
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=48466108&CodGrupo=48466109&CodTemporada=22",
-  "updated_at": "2026-12-03T12:57:14.945443+00:00",
+  "updated_at": "2026-12-04T08:16:34.394019+00:00",
   "rounds": [
     1,
     2,
@@ -8762,7 +8762,7 @@
     }
   ],
   "staff_source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=2137495",
-  "staff_updated_at": "2026-12-03T12:57:15.760574+00:00",
+  "staff_updated_at": "2026-12-04T08:16:35.411186+00:00",
   "staff_status": "verified",
   "details_status": "verified"
 }
