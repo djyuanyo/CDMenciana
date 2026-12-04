@@ -1724,7 +1724,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-04T08:18:10.380997+00:00",
+      "profile_updated_at": "2026-12-04T17:10:46.458538+00:00",
       "competition_summary": {
         "goals": 1,
         "starts": 1,
@@ -1732,7 +1732,8 @@
         "played": 7,
         "team": "C.D. APAGA Y VAMONOS",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats_round": 7
     },
     {
       "name": "CARRILLO LUNA, FERNANDO",
@@ -1800,7 +1801,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-04T08:18:11.354186+00:00",
+      "profile_updated_at": "2026-12-04T17:10:47.271511+00:00",
       "competition_summary": {
         "goals": 1,
         "starts": 0,
@@ -1808,7 +1809,8 @@
         "played": 2,
         "team": "C.D. APAGA Y VAMONOS",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats_round": 7
     },
     {
       "name": "CABEZAS CORDOBA, RAUL",
@@ -1876,7 +1878,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-04T08:18:12.513818+00:00",
+      "profile_updated_at": "2026-12-04T17:10:48.479681+00:00",
       "competition_summary": {
         "goals": 1,
         "starts": 3,
@@ -1884,7 +1886,8 @@
         "played": 7,
         "team": "C.D. APAGA Y VAMONOS",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats_round": 7
     },
     {
       "name": "JIMENEZ POYATO, VICTOR",
@@ -1960,7 +1963,8 @@
         "played": null,
         "team": "C.D. APAGA Y VAMONOS",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats_round": 7
     },
     {
       "name": "MARMOL TIENDA, JOSE",
@@ -2036,7 +2040,8 @@
         "played": 3,
         "team": "C.D. APAGA Y VAMONOS",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats_round": 7
     },
     {
       "name": "BARBA VALVERDE, DIEGO",
@@ -2112,7 +2117,8 @@
         "played": 7,
         "team": "C.D. APAGA Y VAMONOS",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats_round": 7
     },
     {
       "name": "LAMA CAMACHO, MANUEL",
@@ -2188,7 +2194,8 @@
         "played": null,
         "team": "C.D. APAGA Y VAMONOS",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats_round": 7
     },
     {
       "name": "CONTRERAS GOMEZ, DAVID",
@@ -2264,7 +2271,8 @@
         "played": 5,
         "team": "C.D. APAGA Y VAMONOS",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats_round": 7
     },
     {
       "name": "BONILLA BONILLA, RAFAEL",
@@ -2340,7 +2348,8 @@
         "played": 5,
         "team": "C.D. APAGA Y VAMONOS",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats_round": 7
     },
     {
       "name": "PRIEGO BAENA, FELICIANO",
@@ -2416,7 +2425,8 @@
         "played": null,
         "team": "C.D. APAGA Y VAMONOS",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats_round": 7
     },
     {
       "name": "RUZ BUJALANCE, FRANCISCO JOSE",
@@ -2492,7 +2502,8 @@
         "played": 6,
         "team": "C.D. APAGA Y VAMONOS",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats_round": 7
     },
     {
       "name": "GOMEZ CUBERO, DANIEL",
@@ -2568,7 +2579,8 @@
         "played": 4,
         "team": "C.D. APAGA Y VAMONOS",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats_round": 7
     },
     {
       "name": "AGUIRREZABAL HERNANDEZ, PEDRO IGNACIO",
@@ -2644,7 +2656,8 @@
         "played": null,
         "team": "C.D. APAGA Y VAMONOS",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats_round": 7
     },
     {
       "name": "PRIEGO LUNA, IVAN",
@@ -2720,7 +2733,8 @@
         "played": 4,
         "team": "C.D. APAGA Y VAMONOS",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats_round": 7
     },
     {
       "name": "RUEDA MORALES, FRANCISCO JAVIER",
@@ -2796,7 +2810,8 @@
         "played": 2,
         "team": "C.D. APAGA Y VAMONOS",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats_round": 7
     },
     {
       "name": "ROSALES MORAL, ESTEBAN",
@@ -2872,7 +2887,8 @@
         "played": null,
         "team": "C.D. APAGA Y VAMONOS",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats_round": 7
     }
   ],
   "roster_source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=48536795",
@@ -3342,8 +3358,8 @@
     "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0002252458_IMG_1343__1_.jpg": "crests/b35298dc2599e534.jpg"
   },
   "roster_status": "verified",
-  "roster_updated_at": "2026-12-04T08:47:49.756472+00:00",
-  "stats_updated_at": "2026-12-01T12:02:06.654447+00:00",
+  "roster_updated_at": "2026-12-04T17:10:45.854568+00:00",
+  "stats_updated_at": "2026-12-04T17:10:45.854568+00:00",
   "staff": [
     {
       "name": "LOZANO GARCIA, JULIO",
