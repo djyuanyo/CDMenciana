@@ -496,8 +496,8 @@
       "profile_updated_at": "2026-11-09T01:02:31.058820+00:00",
       "competition_summary": {
         "goals": 0,
-        "starts": 10,
-        "called": 11,
+        "starts": 11,
+        "called": 12,
         "played": null,
         "team": "C.D. OLIMPIC DE TRIANA",
         "source": "actas oficiales RFAF"
@@ -569,8 +569,8 @@
       "competition_summary": {
         "goals": 2,
         "starts": 9,
-        "called": 10,
-        "played": 11,
+        "called": 11,
+        "played": 12,
         "team": "C.D. OLIMPIC DE TRIANA",
         "source": "actas oficiales RFAF"
       }
@@ -638,10 +638,10 @@
         }
       ],
       "competition_summary": {
-        "goals": 13,
-        "starts": 7,
-        "called": 11,
-        "played": 10,
+        "goals": 15,
+        "starts": 8,
+        "called": 12,
+        "played": 11,
         "team": "C.D. OLIMPIC DE TRIANA",
         "source": "actas oficiales RFAF"
       },
@@ -712,7 +712,7 @@
       "competition_summary": {
         "goals": 0,
         "starts": 3,
-        "called": 9,
+        "called": 10,
         "played": null,
         "team": "C.D. OLIMPIC DE TRIANA",
         "source": "actas oficiales RFAF"
@@ -784,8 +784,8 @@
       "competition_summary": {
         "goals": 1,
         "starts": 2,
-        "called": 10,
-        "played": 8,
+        "called": 11,
+        "played": 9,
         "team": "C.D. OLIMPIC DE TRIANA",
         "source": "actas oficiales RFAF"
       },
@@ -856,8 +856,8 @@
       "competition_summary": {
         "goals": 1,
         "starts": 1,
-        "called": 11,
-        "played": 9,
+        "called": 12,
+        "played": 10,
         "team": "C.D. OLIMPIC DE TRIANA",
         "source": "actas oficiales RFAF"
       },
@@ -927,9 +927,9 @@
       ],
       "competition_summary": {
         "goals": 5,
-        "starts": 5,
-        "called": 10,
-        "played": 11,
+        "starts": 6,
+        "called": 11,
+        "played": 12,
         "team": "C.D. OLIMPIC DE TRIANA",
         "source": "actas oficiales RFAF"
       },
@@ -1000,8 +1000,8 @@
       "competition_summary": {
         "goals": 2,
         "starts": 6,
-        "called": 11,
-        "played": 10,
+        "called": 12,
+        "played": 11,
         "team": "C.D. OLIMPIC DE TRIANA",
         "source": "actas oficiales RFAF"
       },
@@ -1070,10 +1070,10 @@
         }
       ],
       "competition_summary": {
-        "goals": 14,
-        "starts": 3,
-        "called": 11,
-        "played": 11,
+        "goals": 15,
+        "starts": 4,
+        "called": 12,
+        "played": 12,
         "team": "C.D. OLIMPIC DE TRIANA",
         "source": "actas oficiales RFAF"
       },
@@ -1143,9 +1143,9 @@
       ],
       "competition_summary": {
         "goals": 4,
-        "starts": 2,
-        "called": 10,
-        "played": 7,
+        "starts": 3,
+        "called": 11,
+        "played": 8,
         "team": "C.D. OLIMPIC DE TRIANA",
         "source": "actas oficiales RFAF"
       },
@@ -1216,8 +1216,8 @@
       "competition_summary": {
         "goals": 1,
         "starts": 1,
-        "called": 10,
-        "played": 8,
+        "called": 11,
+        "played": 9,
         "team": "C.D. OLIMPIC DE TRIANA",
         "source": "actas oficiales RFAF"
       },
@@ -1493,7 +1493,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-04T18:04:17.753501+00:00"
+      "profile_updated_at": "2026-12-05T09:09:22.057969+00:00"
     },
     {
       "id": "a563239d0f13ff49",
@@ -1557,7 +1557,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-04T18:04:18.849175+00:00"
+      "profile_updated_at": "2026-12-05T09:09:19.081794+00:00"
     },
     {
       "id": "a9b658d03cc8bc90",
@@ -1570,19 +1570,19 @@
           "rows": [
             [
               "Convocados",
-              "9"
+              "12"
             ],
             [
               "Titular",
-              "8"
+              "10"
             ],
             [
               "Suplente",
-              "1"
+              "2"
             ],
             [
               "Jugados",
-              "9"
+              "12"
             ]
           ]
         },
@@ -1591,15 +1591,15 @@
           "rows": [
             [
               "Total",
-              "3"
+              "6"
             ],
             [
               "Tarjeta amarilla",
-              "3"
+              "5"
             ],
             [
               "Doble tarjeta amarilla",
-              "0"
+              "1"
             ],
             [
               "Tarjeta roja",
@@ -1612,16 +1612,16 @@
           "rows": [
             [
               "Total",
-              "14"
+              "17"
             ],
             [
               "Goles por partido",
-              "1.6"
+              "1.4"
             ]
           ]
         }
       ],
-      "profile_updated_at": "2026-11-10T09:59:32.745107+00:00"
+      "profile_updated_at": "2026-12-05T09:09:14.631958+00:00"
     },
     {
       "id": "92ad5100de56d9b6",
@@ -1634,19 +1634,19 @@
           "rows": [
             [
               "Convocados",
-              "9"
+              "11"
             ],
             [
               "Titular",
-              "4"
-            ],
-            [
-              "Suplente",
               "5"
             ],
             [
+              "Suplente",
+              "6"
+            ],
+            [
               "Jugados",
-              "8"
+              "10"
             ]
           ]
         },
@@ -1655,11 +1655,11 @@
           "rows": [
             [
               "Total",
-              "2"
+              "3"
             ],
             [
               "Tarjeta amarilla",
-              "2"
+              "3"
             ],
             [
               "Doble tarjeta amarilla",
@@ -1676,16 +1676,16 @@
           "rows": [
             [
               "Total",
-              "4"
+              "5"
             ],
             [
               "Goles por partido",
-              "0.4"
+              "0.5"
             ]
           ]
         }
       ],
-      "profile_updated_at": "2026-11-10T09:59:33.796888+00:00"
+      "profile_updated_at": "2026-12-05T09:09:21.080918+00:00"
     },
     {
       "id": "6e144c7c23f38991",
@@ -2082,11 +2082,11 @@
           "rows": [
             [
               "Convocados",
-              "9"
+              "11"
             ],
             [
               "Titular",
-              "8"
+              "10"
             ],
             [
               "Suplente",
@@ -2094,7 +2094,7 @@
             ],
             [
               "Jugados",
-              "9"
+              "11"
             ]
           ]
         },
@@ -2103,11 +2103,11 @@
           "rows": [
             [
               "Total",
-              "4"
+              "5"
             ],
             [
               "Tarjeta amarilla",
-              "2"
+              "3"
             ],
             [
               "Doble tarjeta amarilla",
@@ -2124,7 +2124,7 @@
           "rows": [
             [
               "Total",
-              "8"
+              "10"
             ],
             [
               "Goles por partido",
@@ -2133,7 +2133,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-11-10T09:59:31.765626+00:00"
+      "profile_updated_at": "2026-12-05T09:09:14.690690+00:00"
     }
   ],
   "staff": [

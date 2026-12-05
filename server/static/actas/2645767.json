@@ -1525,11 +1525,11 @@
           "rows": [
             [
               "Convocados",
-              "9"
+              "11"
             ],
             [
               "Titular",
-              "8"
+              "10"
             ],
             [
               "Suplente",
@@ -1537,7 +1537,7 @@
             ],
             [
               "Jugados",
-              "9"
+              "11"
             ]
           ]
         },
@@ -1546,11 +1546,11 @@
           "rows": [
             [
               "Total",
-              "4"
+              "5"
             ],
             [
               "Tarjeta amarilla",
-              "2"
+              "3"
             ],
             [
               "Doble tarjeta amarilla",
@@ -1567,7 +1567,7 @@
           "rows": [
             [
               "Total",
-              "8"
+              "10"
             ],
             [
               "Goles por partido",
@@ -1576,7 +1576,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-11-10T09:59:31.765626+00:00"
+      "profile_updated_at": "2026-12-05T09:09:14.690690+00:00"
     },
     {
       "id": "756e61aea34a90b2",
@@ -1653,19 +1653,19 @@
           "rows": [
             [
               "Convocados",
-              "9"
+              "12"
             ],
             [
               "Titular",
-              "8"
+              "10"
             ],
             [
               "Suplente",
-              "1"
+              "2"
             ],
             [
               "Jugados",
-              "9"
+              "12"
             ]
           ]
         },
@@ -1674,15 +1674,15 @@
           "rows": [
             [
               "Total",
-              "3"
+              "6"
             ],
             [
               "Tarjeta amarilla",
-              "3"
+              "5"
             ],
             [
               "Doble tarjeta amarilla",
-              "0"
+              "1"
             ],
             [
               "Tarjeta roja",
@@ -1695,16 +1695,16 @@
           "rows": [
             [
               "Total",
-              "14"
+              "17"
             ],
             [
               "Goles por partido",
-              "1.6"
+              "1.4"
             ]
           ]
         }
       ],
-      "profile_updated_at": "2026-11-10T09:59:32.745107+00:00"
+      "profile_updated_at": "2026-12-05T09:09:14.631958+00:00"
     },
     {
       "id": "f1ef66117f2ca14f",
@@ -1717,19 +1717,19 @@
           "rows": [
             [
               "Convocados",
-              "9"
+              "11"
             ],
             [
               "Titular",
-              "4"
-            ],
-            [
-              "Suplente",
               "5"
             ],
             [
+              "Suplente",
+              "6"
+            ],
+            [
               "Jugados",
-              "8"
+              "10"
             ]
           ]
         },
@@ -1738,11 +1738,11 @@
           "rows": [
             [
               "Total",
-              "2"
+              "3"
             ],
             [
               "Tarjeta amarilla",
-              "2"
+              "3"
             ],
             [
               "Doble tarjeta amarilla",
@@ -1759,16 +1759,16 @@
           "rows": [
             [
               "Total",
-              "4"
+              "5"
             ],
             [
               "Goles por partido",
-              "0.4"
+              "0.5"
             ]
           ]
         }
       ],
-      "profile_updated_at": "2026-11-10T09:59:33.796888+00:00"
+      "profile_updated_at": "2026-12-05T09:09:21.080918+00:00"
     },
     {
       "id": "db01285f9dbeeac1",
@@ -1781,7 +1781,7 @@
           "rows": [
             [
               "Convocados",
-              "1"
+              "2"
             ],
             [
               "Titular",
@@ -1789,11 +1789,11 @@
             ],
             [
               "Suplente",
-              "1"
+              "2"
             ],
             [
               "Jugados",
-              "0"
+              "1"
             ]
           ]
         },
@@ -1832,7 +1832,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-11-09T18:55:18.936852+00:00"
+      "profile_updated_at": "2026-12-05T09:09:18.064138+00:00"
     },
     {
       "id": "ded6ec96b4fc3e95",
@@ -1896,7 +1896,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-04T18:04:17.753501+00:00"
+      "profile_updated_at": "2026-12-05T09:09:22.057969+00:00"
     },
     {
       "id": "0519a0a24965e09c",
@@ -2024,7 +2024,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-04T18:04:18.849175+00:00"
+      "profile_updated_at": "2026-12-05T09:09:19.081794+00:00"
     },
     {
       "id": "fe2eb8db28e83bd4",
@@ -2152,7 +2152,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-04T18:04:24.527642+00:00"
+      "profile_updated_at": "2026-12-05T09:09:20.063513+00:00"
     }
   ],
   "staff": [
