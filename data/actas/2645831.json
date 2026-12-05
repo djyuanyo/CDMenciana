@@ -591,8 +591,16 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-04T08:17:55.865128+00:00",
-      "stats_round": 12
+      "profile_updated_at": "2026-12-05T09:03:50.793389+00:00",
+      "stats_round": 12,
+      "competition_summary": {
+        "goals": 2,
+        "starts": 1,
+        "called": 1,
+        "played": null,
+        "team": "C.D. SANTAELLA 2010",
+        "source": "actas oficiales RFAF"
+      }
     },
     {
       "id": "862ceb862f32185c",
@@ -656,14 +664,30 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-11-09T18:55:16.989917+00:00"
+      "profile_updated_at": "2026-11-09T18:55:16.989917+00:00",
+      "competition_summary": {
+        "goals": 0,
+        "starts": 0,
+        "called": 1,
+        "played": null,
+        "team": "C.D. SANTAELLA 2010",
+        "source": "actas oficiales RFAF"
+      }
     },
     {
       "id": "8ab626885279c4ad",
       "name": "WARSCHKE ACERO, GONZALO",
       "profile_url": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=25324720&codacta=2645831&nueva_ventana=",
       "photo": "data:image/jpeg;base64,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",
-      "stats": []
+      "stats": [],
+      "competition_summary": {
+        "goals": 0,
+        "starts": 1,
+        "called": 1,
+        "played": null,
+        "team": "C.D. SANTAELLA 2010",
+        "source": "actas oficiales RFAF"
+      }
     },
     {
       "id": "caf7b2c737a5fcb8",
@@ -727,7 +751,15 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-11-10T23:27:47.347982+00:00"
+      "profile_updated_at": "2026-11-10T23:27:47.347982+00:00",
+      "competition_summary": {
+        "goals": 2,
+        "starts": 0,
+        "called": 1,
+        "played": null,
+        "team": "C.D. SANTAELLA 2010",
+        "source": "actas oficiales RFAF"
+      }
     },
     {
       "id": "41c37f9ce2e2375b",
@@ -798,7 +830,15 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-11-10T23:27:46.354006+00:00"
+      "profile_updated_at": "2026-11-10T23:27:46.354006+00:00",
+      "competition_summary": {
+        "goals": 0,
+        "starts": 0,
+        "called": 1,
+        "played": null,
+        "team": "C.D. SANTAELLA 2010",
+        "source": "actas oficiales RFAF"
+      }
     },
     {
       "id": "3dd82d4eec3d51e5",
@@ -926,8 +966,16 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-04T08:17:52.864661+00:00",
-      "stats_round": 12
+      "profile_updated_at": "2026-12-05T09:03:47.974952+00:00",
+      "stats_round": 12,
+      "competition_summary": {
+        "goals": 0,
+        "starts": 1,
+        "called": 1,
+        "played": null,
+        "team": "C.D. SANTAELLA 2010",
+        "source": "actas oficiales RFAF"
+      }
     },
     {
       "id": "d521d85f1dae64cd",
@@ -991,7 +1039,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-04T08:17:57.873684+00:00",
+      "profile_updated_at": "2026-12-05T09:03:52.813732+00:00",
       "stats_round": 12,
       "competition_summary": {
         "goals": 1,
@@ -1064,7 +1112,15 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-11-10T09:59:11.207535+00:00"
+      "profile_updated_at": "2026-11-10T09:59:11.207535+00:00",
+      "competition_summary": {
+        "goals": 0,
+        "starts": 1,
+        "called": 1,
+        "played": null,
+        "team": "C.D. SANTAELLA 2010",
+        "source": "actas oficiales RFAF"
+      }
     },
     {
       "id": "249d565ebab4870e",
@@ -1128,8 +1184,16 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-04T08:18:08.877407+00:00",
-      "stats_round": 12
+      "profile_updated_at": "2026-12-05T09:04:03.918989+00:00",
+      "stats_round": 12,
+      "competition_summary": {
+        "goals": 0,
+        "starts": 0,
+        "called": 1,
+        "played": null,
+        "team": "C.D. SANTAELLA 2010",
+        "source": "actas oficiales RFAF"
+      }
     },
     {
       "id": "65bff7f9a313ac4a",
