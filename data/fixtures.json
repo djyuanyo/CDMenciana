@@ -2380,9 +2380,9 @@
       "away_score": null,
       "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=48466108&CodGrupo=48466109&CodTemporada=22&CodJornada=15",
       "date_provisional": false,
-      "acta_url": "",
       "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=613617",
-      "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=1009518"
+      "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=1009518",
+      "acta_url": ""
     },
     {
       "id": "48466109-15",
@@ -6142,9 +6142,8 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-05T17:59:36.353140+00:00",
-      "competition_summary": {},
-      "stats_round": 12
+      "profile_updated_at": "2026-12-05T22:43:50.734813+00:00",
+      "competition_summary": {}
     },
     {
       "name": "MEDRANO GARCIA, CARLOS",
@@ -6212,16 +6211,15 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-05T17:59:37.313972+00:00",
+      "profile_updated_at": "2026-12-05T22:43:48.811401+00:00",
       "competition_summary": {
         "goals": 0,
-        "starts": 5,
-        "called": 6,
+        "starts": 0,
+        "called": 1,
         "played": null,
-        "team": "C.D. LA PALMA F.S.",
+        "team": "C.D. SANTAELLA 2010",
         "source": "actas oficiales RFAF"
-      },
-      "stats_round": 12
+      }
     },
     {
       "name": "CAMPOS ALGUACIL, MANUEL",
@@ -6427,9 +6425,8 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-05T17:59:39.182879+00:00",
-      "competition_summary": {},
-      "stats_round": 12
+      "profile_updated_at": "2026-12-05T22:43:56.744907+00:00",
+      "competition_summary": {}
     },
     {
       "name": "MARAÑON BAENA, JESUS",
@@ -6497,9 +6494,8 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-05T17:59:40.085886+00:00",
-      "competition_summary": {},
-      "stats_round": 12
+      "profile_updated_at": "2026-12-05T22:43:57.317556+00:00",
+      "competition_summary": {}
     },
     {
       "name": "CABEZAS CORDOBA, FRANCISCO MANUEL",
@@ -6567,9 +6563,8 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-05T17:59:41.051236+00:00",
-      "competition_summary": {},
-      "stats_round": 12
+      "profile_updated_at": "2026-12-05T22:43:59.300588+00:00",
+      "competition_summary": {}
     },
     {
       "name": "DEL VALLE MALDONADO, JUAN MANUEL",
@@ -6637,16 +6632,15 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-05T17:59:43.281533+00:00",
+      "profile_updated_at": "2026-12-05T22:44:00.284718+00:00",
       "competition_summary": {
-        "goals": 1,
-        "starts": 6,
-        "called": 7,
-        "played": 7,
-        "team": "C.D. LA PALMA F.S.",
+        "goals": 0,
+        "starts": 1,
+        "called": 1,
+        "played": null,
+        "team": "C.D. SANTAELLA 2010",
         "source": "actas oficiales RFAF"
-      },
-      "stats_round": 12
+      }
     },
     {
       "name": "TAMAJON GOMEZ, JAVIER JESUS",
@@ -6714,9 +6708,8 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-05T17:59:44.276839+00:00",
-      "competition_summary": {},
-      "stats_round": 12
+      "profile_updated_at": "2026-12-05T22:44:01.113337+00:00",
+      "competition_summary": {}
     },
     {
       "name": "SANCHEZ TIENDA, DAVID",
@@ -6784,9 +6777,8 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-05T17:59:45.081869+00:00",
-      "competition_summary": {},
-      "stats_round": 12
+      "profile_updated_at": "2026-12-05T22:44:02.434206+00:00",
+      "competition_summary": {}
     },
     {
       "name": "RODRIGUEZ GUERRA, ALBERTO",
@@ -6854,16 +6846,15 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-05T17:59:46.071448+00:00",
+      "profile_updated_at": "2026-12-05T22:44:03.113519+00:00",
       "competition_summary": {
-        "goals": 5,
+        "goals": 2,
         "starts": 1,
-        "called": 7,
-        "played": 3,
-        "team": "C.D. LA PALMA F.S.",
+        "called": 1,
+        "played": null,
+        "team": "C.D. SANTAELLA 2010",
         "source": "actas oficiales RFAF"
-      },
-      "stats_round": 12
+      }
     },
     {
       "name": "CUBERO CUBERO, JESUS",
@@ -6931,9 +6922,8 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-05T17:59:47.045990+00:00",
-      "competition_summary": {},
-      "stats_round": 12
+      "profile_updated_at": "2026-12-05T22:44:04.119520+00:00",
+      "competition_summary": {}
     },
     {
       "name": "PICHARDO SORIANO, ANTONIO JOSE",
@@ -7001,7 +6991,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-05T17:59:48.064496+00:00",
+      "profile_updated_at": "2026-12-05T22:44:05.113106+00:00",
       "competition_summary": {
         "goals": 1,
         "starts": 0,
@@ -7009,8 +6999,7 @@
         "played": null,
         "team": "CIRCULO MERCANTIL E INDUSTRIAL",
         "source": "actas oficiales RFAF"
-      },
-      "stats_round": 12
+      }
     },
     {
       "name": "RODRIGUEZ JIMENEZ, SERGIO",
@@ -7078,9 +7067,8 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-05T17:59:49.079513+00:00",
-      "competition_summary": {},
-      "stats_round": 12
+      "profile_updated_at": "2026-12-05T22:44:06.290873+00:00",
+      "competition_summary": {}
     },
     {
       "name": "CORDOBA CORTES, JUAN FRANCISCO",
@@ -7148,9 +7136,8 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-05T17:59:50.053466+00:00",
-      "competition_summary": {},
-      "stats_round": 12
+      "profile_updated_at": "2026-12-05T22:44:07.281780+00:00",
+      "competition_summary": {}
     },
     {
       "name": "BONILLA ACEITUNO, JUAN",
@@ -7218,9 +7205,8 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-05T17:59:51.075414+00:00",
-      "competition_summary": {},
-      "stats_round": 12
+      "profile_updated_at": "2026-12-05T22:44:08.274747+00:00",
+      "competition_summary": {}
     },
     {
       "name": "LUNA ACEITUNO, ADRIAN",
@@ -7288,9 +7274,8 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-05T17:59:52.300395+00:00",
-      "competition_summary": {},
-      "stats_round": 12
+      "profile_updated_at": "2026-12-05T22:44:09.117586+00:00",
+      "competition_summary": {}
     },
     {
       "name": "SANCHEZ CRUZ, LUIS MANUEL",
@@ -7358,7 +7343,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-05T17:59:53.063637+00:00",
+      "profile_updated_at": "2026-12-05T22:44:10.122346+00:00",
       "competition_summary": {
         "goals": 0,
         "starts": 0,
@@ -7366,8 +7351,7 @@
         "played": null,
         "team": "C.D. SANTAELLA 2010",
         "source": "actas oficiales RFAF"
-      },
-      "stats_round": 12
+      }
     },
     {
       "name": "BORRALLO LOPEZ, CARLOS",
@@ -7435,9 +7419,8 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-05T17:59:54.067504+00:00",
-      "competition_summary": {},
-      "stats_round": 12
+      "profile_updated_at": "2026-12-05T22:44:11.139269+00:00",
+      "competition_summary": {}
     },
     {
       "name": "PICHARDO BENJUMEA, JUAN MANUEL",
@@ -7505,7 +7488,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-05T17:59:55.051747+00:00",
+      "profile_updated_at": "2026-12-05T22:44:12.121209+00:00",
       "competition_summary": {
         "goals": 1,
         "starts": 3,
@@ -7513,8 +7496,7 @@
         "played": 3,
         "team": "C.D. LA PALMA F.S.",
         "source": "actas oficiales RFAF"
-      },
-      "stats_round": 12
+      }
     },
     {
       "name": "CABALLERO LAMA, ISAAC",
@@ -7582,9 +7564,8 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-05T17:59:56.077324+00:00",
-      "competition_summary": {},
-      "stats_round": 12
+      "profile_updated_at": "2026-12-05T22:44:13.119753+00:00",
+      "competition_summary": {}
     },
     {
       "name": "CABALLERO LAMA, ALEJANDRO",
@@ -7652,9 +7633,8 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-05T17:59:57.071918+00:00",
-      "competition_summary": {},
-      "stats_round": 12
+      "profile_updated_at": "2026-12-05T22:44:14.123367+00:00",
+      "competition_summary": {}
     },
     {
       "name": "CARRILLO RUBIO, ANTONIO JESUS",
@@ -7722,9 +7702,8 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-05T17:59:58.074175+00:00",
-      "competition_summary": {},
-      "stats_round": 12
+      "profile_updated_at": "2026-12-05T22:44:15.110844+00:00",
+      "competition_summary": {}
     },
     {
       "name": "PRUDENCIO MINCHON, PABLO",
@@ -7792,16 +7771,15 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-05T17:59:59.064269+00:00",
+      "profile_updated_at": "2026-12-05T22:44:16.117056+00:00",
       "competition_summary": {
-        "goals": 4,
+        "goals": 0,
         "starts": 0,
-        "called": 7,
-        "played": 4,
-        "team": "C.D. LA PALMA F.S.",
+        "called": 1,
+        "played": null,
+        "team": "C.D. SANTAELLA 2010",
         "source": "actas oficiales RFAF"
-      },
-      "stats_round": 12
+      }
     }
   ],
   "roster_source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=2137495",
@@ -7828,7 +7806,7 @@
   "season": "2026-2027",
   "team": "C.D. APAGA Y VAMONOS RAVI OBRAS & SERVICIOS",
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=48466108&CodGrupo=48466109&CodTemporada=22",
-  "updated_at": "2026-12-06T00:02:46.588696+00:00",
+  "updated_at": "2026-12-06T00:04:11.569685+00:00",
   "rounds": [
     1,
     2,
@@ -8744,7 +8722,7 @@
     "27": "Jugador de pista"
   },
   "roster_status": "verified",
-  "roster_updated_at": "2026-12-05T17:59:30.055270+00:00",
+  "roster_updated_at": "2026-12-06T00:13:58.169172+00:00",
   "stats_updated_at": "2026-12-05T17:59:30.055270+00:00",
   "staff": [
     {
@@ -8773,7 +8751,7 @@
     }
   ],
   "staff_source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=2137495",
-  "staff_updated_at": "2026-12-06T00:02:47.322010+00:00",
+  "staff_updated_at": "2026-12-06T00:04:12.451941+00:00",
   "staff_status": "verified",
   "details_status": "verified"
 }

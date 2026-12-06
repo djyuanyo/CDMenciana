@@ -554,15 +554,14 @@
       "date": "2027-01-10",
       "time": "",
       "venue": "Doña Mencia - PMD ALCALDE JULIO PRIEGO (PABELLON)",
-      "state": "Programado",
+      "state": "Fecha de jornada",
       "played": false,
       "home_score": null,
       "away_score": null,
       "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=49465203&CodGrupo=49465413&CodTemporada=22&CodJornada=10",
       "date_provisional": false,
       "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=485016",
-      "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=427815",
-      "acta_url": ""
+      "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=427815"
     },
     {
       "id": "49465413-10-2",
@@ -574,15 +573,14 @@
       "date": "2027-01-10",
       "time": "",
       "venue": "Santaella - PABELLON MUNICIPAL FELIPE REYES SANTAELLA",
-      "state": "Programado",
+      "state": "Fecha de jornada",
       "played": false,
       "home_score": null,
       "away_score": null,
       "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=49465203&CodGrupo=49465413&CodTemporada=22&CodJornada=10",
       "date_provisional": false,
       "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=6016981",
-      "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=34035605",
-      "acta_url": ""
+      "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=34035605"
     },
     {
       "id": "49465413-10-3",
@@ -594,15 +592,14 @@
       "date": "2027-01-10",
       "time": "",
       "venue": "Priego De Córdoba - PABELLON DE DEPORTES RAFA LOPEZ",
-      "state": "Programado",
+      "state": "Fecha de jornada",
       "played": false,
       "home_score": null,
       "away_score": null,
       "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=49465203&CodGrupo=49465413&CodTemporada=22&CodJornada=10",
       "date_provisional": false,
       "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=3768291",
-      "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=484317",
-      "acta_url": ""
+      "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=484317"
     },
     {
       "id": "49465413-11-1",
@@ -1448,8 +1445,7 @@
         "played": null,
         "team": "C.D. MENCIANA",
         "source": "actas oficiales RFAF"
-      },
-      "stats_round": 8
+      }
     },
     {
       "name": "TORO BRIONES, DANIEL",
@@ -1525,8 +1521,7 @@
         "played": null,
         "team": "C.D. MENCIANA",
         "source": "actas oficiales RFAF"
-      },
-      "stats_round": 8
+      }
     },
     {
       "name": "PEREZ REYES, MARIO",
@@ -1602,8 +1597,7 @@
         "played": null,
         "team": "C.D. BOCA F.S. PRIEGO",
         "source": "actas oficiales RFAF"
-      },
-      "stats_round": 8
+      }
     },
     {
       "name": "GONZALEZ DELGADO, MARCOS",
@@ -1679,8 +1673,7 @@
         "played": null,
         "team": "C.D. BOCA F.S. PRIEGO",
         "source": "actas oficiales RFAF"
-      },
-      "stats_round": 8
+      }
     },
     {
       "name": "CORTES BLANCA, SOFIA",
@@ -1756,8 +1749,7 @@
         "played": null,
         "team": "C.D. MENCIANA",
         "source": "actas oficiales RFAF"
-      },
-      "stats_round": 8
+      }
     },
     {
       "name": "GONZALEZ DELGADO, LEO",
@@ -1833,8 +1825,7 @@
         "played": null,
         "team": "C.D. BOCA F.S. PRIEGO",
         "source": "actas oficiales RFAF"
-      },
-      "stats_round": 8
+      }
     },
     {
       "name": "MARIN URBANO, ADRIAN",
@@ -1910,8 +1901,7 @@
         "played": 6,
         "team": "C.D. MENCIANA",
         "source": "actas oficiales RFAF"
-      },
-      "stats_round": 8
+      }
     },
     {
       "name": "RUIZ FERNÁNDEZ, MARIO",
@@ -1987,8 +1977,7 @@
         "played": null,
         "team": "C.D. BOCA F.S. PRIEGO",
         "source": "actas oficiales RFAF"
-      },
-      "stats_round": 8
+      }
     },
     {
       "name": "GORDILLO MOLINA, JUAN JOSE",
@@ -2064,8 +2053,7 @@
         "played": 4,
         "team": "C.D. MENCIANA",
         "source": "actas oficiales RFAF"
-      },
-      "stats_round": 8
+      }
     },
     {
       "name": "ESCALONA QUIRÓS, JUAN ANTONIO",
@@ -2141,8 +2129,7 @@
         "played": null,
         "team": "C.D. MENCIANA",
         "source": "actas oficiales RFAF"
-      },
-      "stats_round": 8
+      }
     },
     {
       "name": "JURADO ORDOÑEZ, MARCOS",
@@ -2218,8 +2205,7 @@
         "played": 6,
         "team": "C.D. MENCIANA",
         "source": "actas oficiales RFAF"
-      },
-      "stats_round": 8
+      }
     },
     {
       "name": "DE LA TORRE RAMIREZ, RODRIGO",
@@ -2295,8 +2281,7 @@
         "played": 7,
         "team": "C.D. MENCIANA",
         "source": "actas oficiales RFAF"
-      },
-      "stats_round": 8
+      }
     },
     {
       "name": "TRUJILLO MARTÍNEZ, GUILLERMO",
@@ -2372,8 +2357,7 @@
         "played": null,
         "team": "C.D. BOCA F.S. PRIEGO",
         "source": "actas oficiales RFAF"
-      },
-      "stats_round": 8
+      }
     },
     {
       "name": "LUQUE PÉREZ, JOSÉ",
@@ -2449,8 +2433,7 @@
         "played": null,
         "team": "C.D. MENCIANA",
         "source": "actas oficiales RFAF"
-      },
-      "stats_round": 8
+      }
     },
     {
       "name": "PRIEGO MONTES, LUIS",
@@ -2526,8 +2509,7 @@
         "played": 6,
         "team": "C.D. MENCIANA",
         "source": "actas oficiales RFAF"
-      },
-      "stats_round": 8
+      }
     },
     {
       "name": "GARCÍA MIRANDA, JESÚS",
@@ -3542,7 +3524,7 @@
   "season": "2026-2027",
   "team": "C.D. MENCIANA",
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=49465203&CodGrupo=49465413&CodTemporada=22",
-  "updated_at": "2026-12-06T00:03:02.963792+00:00",
+  "updated_at": "2026-12-06T00:04:26.474522+00:00",
   "rounds": [
     1,
     2,
@@ -3731,15 +3713,14 @@
       "date": "2027-01-10",
       "time": "",
       "venue": "Doña Mencia - PMD ALCALDE JULIO PRIEGO (PABELLON)",
-      "state": "Programado",
+      "state": "Fecha de jornada",
       "played": false,
       "home_score": null,
       "away_score": null,
       "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=49465203&CodGrupo=49465413&CodTemporada=22&CodJornada=10",
       "date_provisional": false,
       "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=485016",
-      "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=427815",
-      "acta_url": ""
+      "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=427815"
     },
     {
       "id": "49465413-12",
@@ -3933,7 +3914,7 @@
     "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0002252458_IMG_1343__1_.jpg": "crests/b35298dc2599e534.jpg"
   },
   "roster_status": "verified",
-  "roster_updated_at": "2026-12-05T18:01:23.205354+00:00",
+  "roster_updated_at": "2026-12-06T00:13:59.759052+00:00",
   "stats_updated_at": "2026-12-05T18:01:23.205354+00:00",
   "staff": [
     {
@@ -3956,7 +3937,7 @@
     }
   ],
   "staff_source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=485016",
-  "staff_updated_at": "2026-12-06T00:03:04.115342+00:00",
+  "staff_updated_at": "2026-12-06T00:04:27.430925+00:00",
   "staff_status": "verified",
   "details_status": "verified"
 }
