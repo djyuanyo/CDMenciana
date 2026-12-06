@@ -26,7 +26,7 @@
         ],
         [
           "",
-          "0 - 0",
+          "1 - 5",
           ""
         ]
       ]
@@ -74,6 +74,39 @@
     {
       "kind": "text",
       "text": "Goles"
+    },
+    {
+      "kind": "table",
+      "rows": [
+        [
+          "Gol · 0 - 1",
+          "(3') SUCINO MORENO, PABLO"
+        ],
+        [
+          "Gol · 1 - 1",
+          "(7') SAUCES JIMENEZ, RAFAEL"
+        ],
+        [
+          "Gol · 1 - 2",
+          "(15') DELGADO ROMERO, ISRAEL"
+        ],
+        [
+          "Gol · 1 - 3",
+          "(16') PEREZ MUÑOZ, SAMUEL"
+        ],
+        [
+          "Gol · 1 - 4",
+          "(38') SUCINO LOPEZ, JUAN DE DIOS"
+        ],
+        [
+          "Gol · 1 - 5",
+          "(39') SUCINO MORENO, PABLO"
+        ]
+      ]
+    },
+    {
+      "kind": "text",
+      "text": "Gol G. Penalti G. Propia Puerta"
     },
     {
       "kind": "table",
@@ -217,6 +250,35 @@
       ]
     },
     {
+      "kind": "heading",
+      "text": "Tarjetas"
+    },
+    {
+      "kind": "table",
+      "rows": [
+        [
+          "Tarjeta amarilla",
+          "(4') BORJAS LOZANO, RAFAEL"
+        ],
+        [
+          "Tarjeta amarilla",
+          "(12') CASTILLA SEGURA, ANTONIO JESUS"
+        ],
+        [
+          "Tarjeta amarilla",
+          "(15') MUÑOZ LUQUE, ANTONIO"
+        ],
+        [
+          "Tarjeta amarilla",
+          "(26') GRANADOS MOYANO, FRANCISCO"
+        ],
+        [
+          "Tarjeta amarilla",
+          "(39') CAMPAÑA POZO, FRANCISCO JAVIER"
+        ]
+      ]
+    },
+    {
       "kind": "text",
       "text": "C.D. ISLEÑO SAN FERNANDO F.S."
     },
@@ -310,6 +372,23 @@
         [
           "",
           "GAGO SANCHEZ, MIGUEL ANGEL"
+        ]
+      ]
+    },
+    {
+      "kind": "heading",
+      "text": "Tarjetas"
+    },
+    {
+      "kind": "table",
+      "rows": [
+        [
+          "Tarjeta amarilla",
+          "(15') RODRIGUEZ BORREGO, JONATAN"
+        ],
+        [
+          "Tarjeta amarilla",
+          "(37') SUCINO LOPEZ, JUAN DE DIOS"
         ]
       ]
     }
@@ -482,6 +561,5 @@
   ],
   "id": "2645863",
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2645863",
-  "updated_at": "2026-12-05T17:59:33.396916+00:00",
-  "preview": true
+  "updated_at": "2026-12-06T00:03:57.210699+00:00"
 }
