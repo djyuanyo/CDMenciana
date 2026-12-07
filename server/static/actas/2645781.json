@@ -434,7 +434,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-06T17:09:10.770806+00:00",
+      "profile_updated_at": "2026-12-07T02:19:12.552688+00:00",
       "stats_round": 12
     },
     {
@@ -564,7 +564,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-06T17:09:13.940947+00:00",
+      "profile_updated_at": "2026-12-07T02:19:15.520735+00:00",
       "stats_round": 12
     },
     {
@@ -629,7 +629,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-06T17:09:14.763729+00:00",
+      "profile_updated_at": "2026-12-07T02:19:16.541761+00:00",
       "stats_round": 12
     },
     {
@@ -694,7 +694,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-06T17:09:15.936608+00:00",
+      "profile_updated_at": "2026-12-07T02:19:17.365518+00:00",
       "stats_round": 12
     },
     {
@@ -759,7 +759,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-06T17:09:18.741206+00:00",
+      "profile_updated_at": "2026-12-07T02:19:20.387099+00:00",
       "stats_round": 12
     },
     {
@@ -824,7 +824,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-06T17:09:21.916659+00:00",
+      "profile_updated_at": "2026-12-07T02:19:23.374572+00:00",
       "stats_round": 12
     },
     {
@@ -889,7 +889,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-06T17:09:23.740509+00:00",
+      "profile_updated_at": "2026-12-07T02:19:25.388304+00:00",
       "stats_round": 12
     },
     {
@@ -954,7 +954,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-06T17:09:25.748303+00:00",
+      "profile_updated_at": "2026-12-07T02:19:27.369062+00:00",
       "stats_round": 12
     },
     {
@@ -1019,7 +1019,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-06T17:09:28.891318+00:00",
+      "profile_updated_at": "2026-12-07T02:19:30.376697+00:00",
       "stats_round": 12
     },
     {
@@ -1084,7 +1084,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-06T17:09:30.730006+00:00",
+      "profile_updated_at": "2026-12-07T02:19:32.375449+00:00",
       "stats_round": 12
     },
     {
@@ -1149,7 +1149,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-06T17:09:32.955493+00:00",
+      "profile_updated_at": "2026-12-07T02:19:34.365067+00:00",
       "stats_round": 12
     },
     {
@@ -1235,19 +1235,19 @@
           "rows": [
             [
               "Convocados",
-              "13"
+              "7"
             ],
             [
               "Titular",
-              "11"
+              "6"
             ],
             [
               "Suplente",
-              "2"
+              "1"
             ],
             [
               "Jugados",
-              "12"
+              "7"
             ]
           ]
         },
@@ -1256,11 +1256,11 @@
           "rows": [
             [
               "Total",
-              "3"
+              "2"
             ],
             [
               "Tarjeta amarilla",
-              "4"
+              "3"
             ],
             [
               "Doble tarjeta amarilla",
@@ -1277,11 +1277,11 @@
           "rows": [
             [
               "Total",
-              "7"
+              "3"
             ],
             [
               "Goles por partido",
-              "0.5"
+              "0.4"
             ]
           ]
         }
@@ -1290,11 +1290,11 @@
         "goals": 7,
         "starts": 11,
         "called": 13,
-        "played": 12,
+        "played": 13,
         "team": "C.D. SANTAELLA 2010",
         "source": "actas oficiales RFAF"
       },
-      "profile_updated_at": "2026-12-06T23:28:16.728335+00:00"
+      "profile_updated_at": "2026-10-27T02:12:07.337802+00:00"
     },
     {
       "id": "cc210e43a0fbbed5",
@@ -1307,19 +1307,19 @@
           "rows": [
             [
               "Convocados",
-              "11"
+              "6"
             ],
             [
               "Titular",
-              "7"
+              "5"
             ],
             [
               "Suplente",
-              "4"
+              "1"
             ],
             [
               "Jugados",
-              "11"
+              "6"
             ]
           ]
         },
@@ -1349,11 +1349,11 @@
           "rows": [
             [
               "Total",
-              "2"
+              "0"
             ],
             [
               "Goles por partido",
-              "0.2"
+              "0.0"
             ]
           ]
         }
@@ -1362,11 +1362,11 @@
         "goals": 2,
         "starts": 7,
         "called": 11,
-        "played": 10,
+        "played": 11,
         "team": "C.D. SANTAELLA 2010",
         "source": "actas oficiales RFAF"
       },
-      "profile_updated_at": "2026-12-06T23:28:22.664005+00:00"
+      "profile_updated_at": "2026-10-27T02:12:02.491702+00:00"
     },
     {
       "id": "46eb5927e7b8426f",
@@ -1435,7 +1435,7 @@
         "goals": 3,
         "starts": 2,
         "called": 9,
-        "played": 6,
+        "played": 7,
         "team": "C.D. SANTAELLA 2010",
         "source": "actas oficiales RFAF"
       }
@@ -1506,7 +1506,7 @@
         "goals": 12,
         "starts": 9,
         "called": 12,
-        "played": 11,
+        "played": 12,
         "team": "C.D. SANTAELLA 2010",
         "source": "actas oficiales RFAF"
       },
@@ -1523,19 +1523,19 @@
           "rows": [
             [
               "Convocados",
-              "12"
+              "8"
             ],
             [
               "Titular",
-              "5"
+              "4"
             ],
             [
               "Suplente",
-              "7"
+              "4"
             ],
             [
               "Jugados",
-              "11"
+              "8"
             ]
           ]
         },
@@ -1578,11 +1578,11 @@
         "goals": 1,
         "starts": 5,
         "called": 12,
-        "played": 10,
+        "played": 11,
         "team": "C.D. SANTAELLA 2010",
         "source": "actas oficiales RFAF"
       },
-      "profile_updated_at": "2026-12-06T23:28:15.678102+00:00"
+      "profile_updated_at": "2026-11-09T01:02:33.058117+00:00"
     },
     {
       "id": "a570224ac326ebe9",
@@ -1654,7 +1654,7 @@
         "team": "C.D. SANTAELLA 2010",
         "source": "actas oficiales RFAF"
       },
-      "profile_updated_at": "2026-12-06T23:28:23.672133+00:00"
+      "profile_updated_at": "2026-12-07T08:14:48.464828+00:00"
     },
     {
       "id": "dd1195e3c7fbba42",
@@ -1667,7 +1667,7 @@
           "rows": [
             [
               "Convocados",
-              "5"
+              "4"
             ],
             [
               "Titular",
@@ -1675,11 +1675,11 @@
             ],
             [
               "Suplente",
-              "4"
+              "3"
             ],
             [
               "Jugados",
-              "5"
+              "4"
             ]
           ]
         },
@@ -1713,7 +1713,7 @@
             ],
             [
               "Goles por partido",
-              "0.4"
+              "0.5"
             ]
           ]
         }
@@ -1722,11 +1722,11 @@
         "goals": 2,
         "starts": 1,
         "called": 5,
-        "played": 4,
+        "played": 5,
         "team": "C.D. SANTAELLA 2010",
         "source": "actas oficiales RFAF"
       },
-      "profile_updated_at": "2026-12-06T23:28:18.690129+00:00"
+      "profile_updated_at": "2026-11-04T15:33:09.732198+00:00"
     },
     {
       "id": "381f208a265a04bc",
@@ -1866,11 +1866,11 @@
         "goals": 1,
         "starts": 0,
         "called": 11,
-        "played": 8,
+        "played": 9,
         "team": "C.D. SANTAELLA 2010",
         "source": "actas oficiales RFAF"
       },
-      "profile_updated_at": "2026-12-06T23:28:24.678590+00:00"
+      "profile_updated_at": "2026-12-07T08:14:49.486574+00:00"
     },
     {
       "id": "38a19d868ca117e3",
@@ -1938,11 +1938,11 @@
         "goals": 3,
         "starts": 1,
         "called": 10,
-        "played": 9,
+        "played": 10,
         "team": "C.D. SANTAELLA 2010",
         "source": "actas oficiales RFAF"
       },
-      "profile_updated_at": "2026-12-06T23:28:21.689059+00:00"
+      "profile_updated_at": "2026-12-07T08:14:47.489199+00:00"
     },
     {
       "id": "78c6825750935ce5",
@@ -2014,7 +2014,7 @@
         "team": "C.D. SANTAELLA 2010",
         "source": "actas oficiales RFAF"
       },
-      "profile_updated_at": "2026-12-06T23:28:20.687816+00:00"
+      "profile_updated_at": "2026-12-07T08:14:46.486379+00:00"
     }
   ],
   "staff": [
