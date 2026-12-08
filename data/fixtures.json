@@ -2074,13 +2074,13 @@
       "date": "2026-12-08",
       "time": "18:30",
       "venue": "Doña Mencia - PMD ALCALDE JULIO PRIEGO (PABELLON)",
-      "state": "Programado",
-      "played": false,
-      "home_score": null,
-      "away_score": null,
+      "state": "Finalizado",
+      "played": true,
+      "home_score": 6,
+      "away_score": 5,
       "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=48466108&CodGrupo=48466109&CodTemporada=22&CodJornada=13",
       "date_provisional": false,
-      "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPrevio?cod_primaria=1000120&CodActa=2645866",
+      "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2645866&cod_acta=2645866",
       "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=2137495",
       "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=20710155"
     },
@@ -2091,8 +2091,8 @@
       "away": "HAMAR CLUB DEPORTIVO GSPORT CIUDAD INMOBILIARIA",
       "home_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/01875.png",
       "away_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000844206_20201013_014741.jpg",
-      "date": "2026-12-13",
-      "time": "",
+      "date": "2026-12-12",
+      "time": "17:00",
       "venue": "Alcalá De Guadaíra - DISTRITO SUR (Pabellón)",
       "state": "Programado",
       "played": false,
@@ -2102,7 +2102,7 @@
       "date_provisional": false,
       "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=187515",
       "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=1013915",
-      "acta_url": ""
+      "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPrevio?cod_primaria=1000120&CodActa=2645873"
     },
     {
       "id": "48466109-14-2",
@@ -2111,8 +2111,8 @@
       "away": "CIRCULO MERCANTIL E INDUSTRIAL",
       "home_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001363107_X_Escudo_CD_C_diz_Futsal2.png",
       "away_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001744093_Logo.jpg",
-      "date": "2026-12-13",
-      "time": "",
+      "date": "2026-12-12",
+      "time": "17:30",
       "venue": "Cádiz - CENTRO HISTORICO PABELLON PVO",
       "state": "Programado",
       "played": false,
@@ -2131,8 +2131,8 @@
       "away": "C.D. LA PALMA F.S. SMURFIT WESTROCK",
       "home_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000978449_a90c0f5e_dc3c_426b_827e_377b068aa927_copia.JPG",
       "away_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001802982_LA_PALMA_F__TBOL_SALA_LOGO_COLOR_1.jpg",
-      "date": "2026-12-13",
-      "time": "",
+      "date": "2026-12-12",
+      "time": "17:30",
       "venue": "Córdoba - IMD VALDEOLLEROS PABELLON",
       "state": "Programado",
       "played": false,
@@ -2142,7 +2142,7 @@
       "date_provisional": false,
       "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=20710155",
       "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=613617",
-      "acta_url": ""
+      "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPrevio?cod_primaria=1000120&CodActa=2645874"
     },
     {
       "id": "48466109-14",
@@ -2151,8 +2151,8 @@
       "away": "C.D. APAGA Y VAMONOS RAVI OBRAS & SERVICIOS",
       "home_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001375486_Escudo_Olimpic.jpg",
       "away_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000296951_Escudo_oficial_Apaga_y_Vamonos.JPG",
-      "date": "2026-12-13",
-      "time": "",
+      "date": "2026-12-12",
+      "time": "17:30",
       "venue": "Sevilla - EL PARAGUAS CD (Pabellón)",
       "state": "Programado",
       "played": false,
@@ -2171,8 +2171,8 @@
       "away": "C.D. BENALUP",
       "home_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001162576_PCD_UD_ALCHOYANO___3288.jpg",
       "away_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001011207_LOGO_CD_BENALUP.jpg",
-      "date": "2026-12-13",
-      "time": "",
+      "date": "2026-12-12",
+      "time": "20:00",
       "venue": "Alcalá De Los Gazules - PICO DEL CAMPO PABELLON POLIDEPORTIVO",
       "state": "Programado",
       "played": false,
@@ -2192,7 +2192,7 @@
       "home_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0002205899_logo_ADYO_512x512.jpg",
       "away_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0002218155_escudo.jpg",
       "date": "2026-12-13",
-      "time": "",
+      "time": "12:30",
       "venue": "Luisiana (La) - LA LUISIANA PABELLÓN MUNICIPAL(Pabellón)",
       "state": "Programado",
       "played": false,
@@ -2202,7 +2202,7 @@
       "date_provisional": false,
       "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=5907625",
       "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=24433997",
-      "acta_url": ""
+      "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPrevio?cod_primaria=1000120&CodActa=2645868"
     },
     {
       "id": "48466109-14-7",
@@ -2212,7 +2212,7 @@
       "home_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000287509_IMG_0133.JPG",
       "away_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000818866_escudo_c.d._santaella_2010__1_.jpg",
       "date": "2026-12-13",
-      "time": "",
+      "time": "12:30",
       "venue": "VILLALBA DE ALCOR, PABELLON MPAL.",
       "state": "Programado",
       "played": false,
@@ -2222,7 +2222,7 @@
       "date_provisional": false,
       "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=625715",
       "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=436620",
-      "acta_url": ""
+      "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPrevio?cod_primaria=1000120&CodActa=2645872"
     },
     {
       "id": "48466109-14-8",
@@ -2232,7 +2232,7 @@
       "home_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001284111_logo_isle_90_.png",
       "away_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001254_04404.jpg",
       "date": "2026-12-13",
-      "time": "",
+      "time": "13:00",
       "venue": "San Fernando - PABELLON BAHIA SUR",
       "state": "Programado",
       "played": false,
@@ -4626,20 +4626,20 @@
       "average": 1.25
     },
     {
+      "name": "LEÑA FERNÁNDEZ, SAMUEL",
+      "team": "C.D. DECORSENECA",
+      "played": 12,
+      "goals": 14,
+      "penalties": 0,
+      "average": 1.1667
+    },
+    {
       "name": "MENCHEN MARTÍNEZ, SANTIAGO",
       "team": "C.D. OLIMPIC DE TRIANA",
       "played": 9,
       "goals": 13,
       "penalties": 0,
       "average": 1.4444
-    },
-    {
-      "name": "LEÑA FERNÁNDEZ, SAMUEL",
-      "team": "C.D. DECORSENECA",
-      "played": 11,
-      "goals": 13,
-      "penalties": 0,
-      "average": 1.1818
     },
     {
       "name": "MORENO PEREZ, SANTOS",
@@ -4656,6 +4656,14 @@
       "goals": 13,
       "penalties": 0,
       "average": 1.0833
+    },
+    {
+      "name": "RODRIGUEZ JIMENEZ, SERGIO",
+      "team": "C.D. APAGA Y VAMONOS RAVI OBRAS & SERVICIOS",
+      "played": 10,
+      "goals": 12,
+      "penalties": 0,
+      "average": 1.2
     },
     {
       "name": "JIMENEZ CARRASCO, IVAN",
@@ -4680,14 +4688,6 @@
       "goals": 12,
       "penalties": 0,
       "average": 1.0
-    },
-    {
-      "name": "RODRIGUEZ JIMENEZ, SERGIO",
-      "team": "C.D. APAGA Y VAMONOS RAVI OBRAS & SERVICIOS",
-      "played": 9,
-      "goals": 11,
-      "penalties": 0,
-      "average": 1.2222
     },
     {
       "name": "MUÑOZ ROLDAN, JESUS",
@@ -4760,6 +4760,14 @@
       "goals": 9,
       "penalties": 0,
       "average": 0.75
+    },
+    {
+      "name": "SANCHEZ TIENDA, DAVID",
+      "team": "C.D. APAGA Y VAMONOS RAVI OBRAS & SERVICIOS",
+      "played": 6,
+      "goals": 8,
+      "penalties": 0,
+      "average": 1.3333
     },
     {
       "name": "MATEO RODRIGUEZ, FRANCISCO",
@@ -4842,14 +4850,6 @@
       "average": 0.5385
     },
     {
-      "name": "SANCHEZ TIENDA, DAVID",
-      "team": "C.D. APAGA Y VAMONOS RAVI OBRAS & SERVICIOS",
-      "played": 5,
-      "goals": 6,
-      "penalties": 0,
-      "average": 1.2
-    },
-    {
       "name": "REQUENA SANCHEZ, ALBERTO",
       "team": "C.D. DECORSENECA",
       "played": 6,
@@ -4914,14 +4914,6 @@
       "average": 0.6
     },
     {
-      "name": "CARRILLO RUBIO, ANTONIO JESUS",
-      "team": "C.D. APAGA Y VAMONOS RAVI OBRAS & SERVICIOS",
-      "played": 10,
-      "goals": 6,
-      "penalties": 0,
-      "average": 0.6
-    },
-    {
       "name": "RUIZ GONZALEZ, RAFAEL",
       "team": "CD CÁDIZ FUTSAL YOU ASESORÍA",
       "played": 10,
@@ -4938,16 +4930,16 @@
       "average": 0.6
     },
     {
-      "name": "CRESPO LUNA, MIGUEL",
-      "team": "C.D. DECORSENECA",
+      "name": "RIOS AIDO, FRANCISCO JOSE",
+      "team": "U.D. ALCHOYANO",
       "played": 11,
       "goals": 6,
       "penalties": 0,
       "average": 0.5455
     },
     {
-      "name": "RIOS AIDO, FRANCISCO JOSE",
-      "team": "U.D. ALCHOYANO",
+      "name": "CARRILLO RUBIO, ANTONIO JESUS",
+      "team": "C.D. APAGA Y VAMONOS RAVI OBRAS & SERVICIOS",
       "played": 11,
       "goals": 6,
       "penalties": 0,
@@ -4960,6 +4952,22 @@
       "goals": 6,
       "penalties": 0,
       "average": 0.5455
+    },
+    {
+      "name": "CRESPO LUNA, MIGUEL",
+      "team": "C.D. DECORSENECA",
+      "played": 12,
+      "goals": 6,
+      "penalties": 0,
+      "average": 0.5
+    },
+    {
+      "name": "CABALLERO LAMA, ISAAC",
+      "team": "C.D. APAGA Y VAMONOS RAVI OBRAS & SERVICIOS",
+      "played": 12,
+      "goals": 6,
+      "penalties": 0,
+      "average": 0.5
     },
     {
       "name": "LABRADOR GARCIA, JORGE",
@@ -5040,6 +5048,14 @@
       "goals": 5,
       "penalties": 0,
       "average": 0.5
+    },
+    {
+      "name": "RUIZ MANCHA, JUAN RAMON",
+      "team": "C.D. DECORSENECA",
+      "played": 11,
+      "goals": 5,
+      "penalties": 0,
+      "average": 0.4545
     },
     {
       "name": "SANCHEZ PEREZ DE AZPILLA, TOMAS",
@@ -5194,14 +5210,6 @@
       "average": 0.4
     },
     {
-      "name": "CABALLERO LAMA, ISAAC",
-      "team": "C.D. APAGA Y VAMONOS RAVI OBRAS & SERVICIOS",
-      "played": 11,
-      "goals": 4,
-      "penalties": 0,
-      "average": 0.3636
-    },
-    {
       "name": "VERANO VALENCIA, JESUS",
       "team": "U.D. ALCHOYANO",
       "played": 11,
@@ -5314,14 +5322,6 @@
       "average": 0.3333
     },
     {
-      "name": "BONILLA ACEITUNO, JUAN",
-      "team": "C.D. APAGA Y VAMONOS RAVI OBRAS & SERVICIOS",
-      "played": 9,
-      "goals": 3,
-      "penalties": 0,
-      "average": 0.3333
-    },
-    {
       "name": "VIGO PATRON, ALEJANDRO",
       "team": "CD CÁDIZ FUTSAL YOU ASESORÍA",
       "played": 9,
@@ -5338,14 +5338,6 @@
       "average": 0.3333
     },
     {
-      "name": "CUBERO CUBERO, JESUS",
-      "team": "C.D. APAGA Y VAMONOS RAVI OBRAS & SERVICIOS",
-      "played": 9,
-      "goals": 3,
-      "penalties": 0,
-      "average": 0.3333
-    },
-    {
       "name": "CATALAN CASADO, JOSE ANTONIO",
       "team": "C.D. ALCALA DE GUADAIRA F.S.",
       "played": 9,
@@ -5354,23 +5346,7 @@
       "average": 0.3333
     },
     {
-      "name": "GARCIA CUESTA, EMILIO",
-      "team": "C.D. DECORSENECA",
-      "played": 9,
-      "goals": 3,
-      "penalties": 0,
-      "average": 0.3333
-    },
-    {
-      "name": "RUIZ MANCHA, JUAN RAMON",
-      "team": "C.D. DECORSENECA",
-      "played": 10,
-      "goals": 3,
-      "penalties": 0,
-      "average": 0.3
-    },
-    {
-      "name": "MARAÑON BAENA, JESUS",
+      "name": "BONILLA ACEITUNO, JUAN",
       "team": "C.D. APAGA Y VAMONOS RAVI OBRAS & SERVICIOS",
       "played": 10,
       "goals": 3,
@@ -5418,8 +5394,24 @@
       "average": 0.3
     },
     {
+      "name": "CUBERO CUBERO, JESUS",
+      "team": "C.D. APAGA Y VAMONOS RAVI OBRAS & SERVICIOS",
+      "played": 10,
+      "goals": 3,
+      "penalties": 0,
+      "average": 0.3
+    },
+    {
       "name": "CAMPAÑA POZO, JOSE MANUEL",
       "team": "C.D. SANTAELLA 2010",
+      "played": 10,
+      "goals": 3,
+      "penalties": 0,
+      "average": 0.3
+    },
+    {
+      "name": "GARCIA CUESTA, EMILIO",
+      "team": "C.D. DECORSENECA",
       "played": 10,
       "goals": 3,
       "penalties": 0,
@@ -5432,6 +5424,14 @@
       "goals": 3,
       "penalties": 0,
       "average": 0.3
+    },
+    {
+      "name": "MARAÑON BAENA, JESUS",
+      "team": "C.D. APAGA Y VAMONOS RAVI OBRAS & SERVICIOS",
+      "played": 11,
+      "goals": 3,
+      "penalties": 0,
+      "average": 0.2727
     },
     {
       "name": "DEL VALLE MALDONADO, JUAN MANUEL",
@@ -5474,14 +5474,6 @@
       "average": 1.0
     },
     {
-      "name": "LUNA ACEITUNO, ADRIAN",
-      "team": "C.D. APAGA Y VAMONOS RAVI OBRAS & SERVICIOS",
-      "played": 2,
-      "goals": 2,
-      "penalties": 0,
-      "average": 1.0
-    },
-    {
       "name": "MARTINEZ GUTIERREZ, IGNACIO ANTONIO",
       "team": "C.D. ISLEÑO SAN FERNANDO F.S.",
       "played": 3,
@@ -5492,6 +5484,14 @@
     {
       "name": "CARO BARROSO, FRANCISCO ALEJANDRO",
       "team": "U.D. ALCHOYANO",
+      "played": 3,
+      "goals": 2,
+      "penalties": 0,
+      "average": 0.6667
+    },
+    {
+      "name": "LUNA ACEITUNO, ADRIAN",
+      "team": "C.D. APAGA Y VAMONOS RAVI OBRAS & SERVICIOS",
       "played": 3,
       "goals": 2,
       "penalties": 0,
@@ -5586,6 +5586,14 @@
       "average": 0.25
     },
     {
+      "name": "GONZALEZ ESPINOSA, ANTONIO",
+      "team": "C.D. DECORSENECA",
+      "played": 8,
+      "goals": 2,
+      "penalties": 0,
+      "average": 0.25
+    },
+    {
       "name": "LÓPEZ TORRES, ÁLVARO",
       "team": "C.D. CÓRDOBA FUTSAL PATRIMONIO",
       "played": 8,
@@ -5616,22 +5624,6 @@
       "goals": 2,
       "penalties": 0,
       "average": 0.2222
-    },
-    {
-      "name": "FLORES RUBIANO, DANIEL",
-      "team": "C.D. DECORSENECA",
-      "played": 10,
-      "goals": 2,
-      "penalties": 0,
-      "average": 0.2
-    },
-    {
-      "name": "RODRIGUEZ BLANCO, JESUS",
-      "team": "C.D. DECORSENECA",
-      "played": 11,
-      "goals": 2,
-      "penalties": 0,
-      "average": 0.1818
     },
     {
       "name": "JIMENEZ MÁRQUEZ, AGUSTÍN",
@@ -5674,6 +5666,14 @@
       "average": 0.1818
     },
     {
+      "name": "FLORES RUBIANO, DANIEL",
+      "team": "C.D. DECORSENECA",
+      "played": 11,
+      "goals": 2,
+      "penalties": 0,
+      "average": 0.1818
+    },
+    {
       "name": "LOPEZ FEIJOO, RAUL",
       "team": "HAMAR CLUB DEPORTIVO GSPORT CIUDAD INMOBILIARIA",
       "played": 11,
@@ -5684,6 +5684,14 @@
     {
       "name": "TORRES TORRELO, JULIO",
       "team": "C.D. ALCALA DE GUADAIRA F.S.",
+      "played": 12,
+      "goals": 2,
+      "penalties": 0,
+      "average": 0.1667
+    },
+    {
+      "name": "RODRIGUEZ BLANCO, JESUS",
+      "team": "C.D. DECORSENECA",
       "played": 12,
       "goals": 2,
       "penalties": 0,
@@ -5890,14 +5898,6 @@
       "average": 0.1667
     },
     {
-      "name": "GONZALEZ ESPINOSA, ANTONIO",
-      "team": "C.D. DECORSENECA",
-      "played": 7,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.1429
-    },
-    {
       "name": "CARRASCO MELGAR, PEDRO",
       "team": "U.D. ALCHOYANO",
       "played": 7,
@@ -5986,14 +5986,6 @@
       "average": 0.1111
     },
     {
-      "name": "LEDESMA REVUELTO, MARIO DANIEL",
-      "team": "C.D. DECORSENECA",
-      "played": 9,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.1111
-    },
-    {
       "name": "ROMERO VILCHES, DAVID",
       "team": "C.D. ISLEÑO SAN FERNANDO F.S.",
       "played": 9,
@@ -6042,8 +6034,24 @@
       "average": 0.1
     },
     {
+      "name": "CABEZAS CORDOBA, FRANCISCO MANUEL",
+      "team": "C.D. APAGA Y VAMONOS RAVI OBRAS & SERVICIOS",
+      "played": 10,
+      "goals": 1,
+      "penalties": 0,
+      "average": 0.1
+    },
+    {
       "name": "MARQUEZ ROMERO, DANIEL",
       "team": "U.D. ALCHOYANO",
+      "played": 10,
+      "goals": 1,
+      "penalties": 0,
+      "average": 0.1
+    },
+    {
+      "name": "LEDESMA REVUELTO, MARIO DANIEL",
+      "team": "C.D. DECORSENECA",
       "played": 10,
       "goals": 1,
       "penalties": 0,
@@ -6068,10 +6076,10 @@
     {
       "name": "BAENA PRIEGO, ALBERTO",
       "team": "C.D. APAGA Y VAMONOS RAVI OBRAS & SERVICIOS",
-      "played": 11,
+      "played": 12,
       "goals": 1,
       "penalties": 0,
-      "average": 0.0909
+      "average": 0.0833
     },
     {
       "name": "VELA ACEDO, SERGIO",
@@ -6098,7 +6106,7 @@
       "average": null
     }
   ],
-  "scorers_source": "https://www.rfaf.es/pnfg/NPcd/NFG_CMP_Goleadores?cod_primaria=1000120&CodJornada=12&codcompeticion=48466108&codtemporada=22&codgrupo=48466109",
+  "scorers_source": "https://www.rfaf.es/pnfg/NPcd/NFG_CMP_Goleadores?cod_primaria=1000120&CodJornada=13&codcompeticion=48466108&codtemporada=22&codgrupo=48466109",
   "roster": [
     {
       "name": "LUNA CUBERO, JESUS",
@@ -7830,7 +7838,7 @@
   "season": "2026-2027",
   "team": "C.D. APAGA Y VAMONOS RAVI OBRAS & SERVICIOS",
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=48466108&CodGrupo=48466109&CodTemporada=22",
-  "updated_at": "2026-12-08T07:43:19.715838+00:00",
+  "updated_at": "2026-12-08T20:25:46.906101+00:00",
   "rounds": [
     1,
     2,
@@ -8115,13 +8123,13 @@
       "date": "2026-12-08",
       "time": "18:30",
       "venue": "Doña Mencia - PMD ALCALDE JULIO PRIEGO (PABELLON)",
-      "state": "Programado",
-      "played": false,
-      "home_score": null,
-      "away_score": null,
+      "state": "Finalizado",
+      "played": true,
+      "home_score": 6,
+      "away_score": 5,
       "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=48466108&CodGrupo=48466109&CodTemporada=22&CodJornada=13",
       "date_provisional": false,
-      "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPrevio?cod_primaria=1000120&CodActa=2645866",
+      "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2645866&cod_acta=2645866",
       "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=2137495",
       "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=20710155"
     },
@@ -8132,8 +8140,8 @@
       "away": "C.D. APAGA Y VAMONOS RAVI OBRAS & SERVICIOS",
       "home_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001375486_Escudo_Olimpic.jpg",
       "away_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000296951_Escudo_oficial_Apaga_y_Vamonos.JPG",
-      "date": "2026-12-13",
-      "time": "",
+      "date": "2026-12-12",
+      "time": "17:30",
       "venue": "Sevilla - EL PARAGUAS CD (Pabellón)",
       "state": "Programado",
       "played": false,
@@ -8444,181 +8452,181 @@
   "standings": [
     {
       "position": 1,
-      "team": "C.D. DECORSENECA",
+      "team": "C.D. OLIMPIC DE TRIANA",
       "points": 28,
       "played": 12,
-      "won": 8,
-      "drawn": 4,
-      "lost": 0,
-      "gf": 47,
-      "ga": 20,
-      "gd": 27,
-      "form": "G G E G E",
-      "sanction": 0,
-      "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000978449_a90c0f5e_dc3c_426b_827e_377b068aa927_copia.JPG"
-    },
-    {
-      "position": 2,
-      "team": "C.D. OLIMPIC DE TRIANA",
-      "points": 25,
-      "played": 11,
-      "won": 8,
+      "won": 9,
       "drawn": 1,
       "lost": 2,
-      "gf": 57,
+      "gf": 60,
       "ga": 27,
-      "gd": 30,
-      "form": "P G G G E",
+      "gd": 33,
+      "form": "G G G E G",
       "sanction": 0,
       "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001375486_Escudo_Olimpic.jpg"
     },
     {
+      "position": 2,
+      "team": "C.D. DECORSENECA",
+      "points": 28,
+      "played": 13,
+      "won": 8,
+      "drawn": 4,
+      "lost": 1,
+      "gf": 52,
+      "ga": 26,
+      "gd": 26,
+      "form": "G E G E P",
+      "sanction": 0,
+      "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000978449_a90c0f5e_dc3c_426b_827e_377b068aa927_copia.JPG"
+    },
+    {
       "position": 3,
       "team": "C.D. CÓRDOBA FUTSAL PATRIMONIO",
-      "points": 24,
-      "played": 12,
-      "won": 8,
+      "points": 27,
+      "played": 13,
+      "won": 9,
       "drawn": 0,
       "lost": 4,
-      "gf": 72,
-      "ga": 48,
-      "gd": 24,
-      "form": "G G G G P",
+      "gf": 76,
+      "ga": 50,
+      "gd": 26,
+      "form": "G G G P G",
       "sanction": 0,
       "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001254_04404.jpg"
     },
     {
       "position": 4,
-      "team": "C.D. BENALUP",
-      "points": 23,
-      "played": 12,
-      "won": 7,
-      "drawn": 2,
-      "lost": 3,
-      "gf": 47,
-      "ga": 43,
-      "gd": 4,
-      "form": "G G P G G",
-      "sanction": 0,
-      "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001011207_LOGO_CD_BENALUP.jpg"
-    },
-    {
-      "position": 5,
       "team": "C.D. APAGA Y VAMONOS RAVI OBRAS & SERVICIOS",
-      "points": 22,
-      "played": 12,
-      "won": 7,
+      "points": 25,
+      "played": 13,
+      "won": 8,
       "drawn": 1,
       "lost": 4,
-      "gf": 46,
-      "ga": 41,
-      "gd": 5,
-      "form": "G G P G G",
+      "gf": 52,
+      "ga": 46,
+      "gd": 6,
+      "form": "G P G G G",
       "sanction": 0,
       "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000296951_Escudo_oficial_Apaga_y_Vamonos.JPG"
     },
     {
-      "position": 6,
+      "position": 5,
       "team": "U.D. ALCHOYANO",
-      "points": 20,
-      "played": 12,
-      "won": 6,
+      "points": 23,
+      "played": 13,
+      "won": 7,
       "drawn": 2,
       "lost": 4,
-      "gf": 50,
-      "ga": 37,
-      "gd": 13,
-      "form": "P E E G G",
+      "gf": 56,
+      "ga": 38,
+      "gd": 18,
+      "form": "E E G G G",
       "sanction": 0,
       "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001162576_PCD_UD_ALCHOYANO___3288.jpg"
     },
     {
-      "position": 7,
-      "team": "C.D. SANTAELLA 2010",
-      "points": 18,
-      "played": 12,
-      "won": 5,
-      "drawn": 3,
+      "position": 6,
+      "team": "C.D. BENALUP",
+      "points": 23,
+      "played": 13,
+      "won": 7,
+      "drawn": 2,
       "lost": 4,
-      "gf": 49,
-      "ga": 50,
-      "gd": -1,
-      "form": "G P E P G",
+      "gf": 47,
+      "ga": 47,
+      "gd": 0,
+      "form": "G P G G P",
       "sanction": 0,
-      "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000818866_escudo_c.d._santaella_2010__1_.jpg"
+      "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001011207_LOGO_CD_BENALUP.jpg"
     },
     {
-      "position": 8,
+      "position": 7,
       "team": "HAMAR CLUB DEPORTIVO GSPORT CIUDAD INMOBILIARIA",
-      "points": 18,
-      "played": 12,
-      "won": 5,
+      "points": 21,
+      "played": 13,
+      "won": 6,
       "drawn": 3,
       "lost": 4,
-      "gf": 44,
-      "ga": 52,
-      "gd": -8,
-      "form": "P G E G G",
+      "gf": 48,
+      "ga": 55,
+      "gd": -7,
+      "form": "G E G G G",
       "sanction": 0,
       "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000844206_20201013_014741.jpg"
     },
     {
-      "position": 9,
+      "position": 8,
       "team": "C.D. ALCALA DE GUADAIRA F.S.",
-      "points": 17,
-      "played": 12,
-      "won": 4,
+      "points": 20,
+      "played": 13,
+      "won": 5,
       "drawn": 5,
       "lost": 3,
-      "gf": 43,
-      "ga": 40,
-      "gd": 3,
-      "form": "G P E P P",
+      "gf": 46,
+      "ga": 42,
+      "gd": 4,
+      "form": "P E P P G",
       "sanction": 0,
       "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/01875.png"
     },
     {
-      "position": 10,
-      "team": "C.D. DEPORTE Y OCIO (ADYO)",
-      "points": 16,
-      "played": 12,
+      "position": 9,
+      "team": "C.D. ISLEÑO SAN FERNANDO F.S.",
+      "points": 18,
+      "played": 13,
       "won": 5,
-      "drawn": 1,
-      "lost": 6,
-      "gf": 51,
-      "ga": 41,
-      "gd": 10,
-      "form": "P G G P P",
+      "drawn": 3,
+      "lost": 5,
+      "gf": 38,
+      "ga": 46,
+      "gd": -8,
+      "form": "P G E P G",
       "sanction": 0,
-      "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0002205899_logo_ADYO_512x512.jpg"
+      "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001284111_logo_isle_90_.png"
+    },
+    {
+      "position": 10,
+      "team": "C.D. SANTAELLA 2010",
+      "points": 18,
+      "played": 13,
+      "won": 5,
+      "drawn": 3,
+      "lost": 5,
+      "gf": 50,
+      "ga": 55,
+      "gd": -5,
+      "form": "P E P G P",
+      "sanction": 0,
+      "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000818866_escudo_c.d._santaella_2010__1_.jpg"
     },
     {
       "position": 11,
-      "team": "C.D. ISLEÑO SAN FERNANDO F.S.",
-      "points": 15,
-      "played": 12,
-      "won": 4,
-      "drawn": 3,
-      "lost": 5,
-      "gf": 33,
-      "ga": 45,
-      "gd": -12,
-      "form": "P P G E P",
+      "team": "C.D. DEPORTE Y OCIO (ADYO)",
+      "points": 16,
+      "played": 13,
+      "won": 5,
+      "drawn": 1,
+      "lost": 7,
+      "gf": 51,
+      "ga": 44,
+      "gd": 7,
+      "form": "G G P P P",
       "sanction": 0,
-      "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001284111_logo_isle_90_.png"
+      "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0002205899_logo_ADYO_512x512.jpg"
     },
     {
       "position": 12,
       "team": "CD CÁDIZ FUTSAL YOU ASESORÍA",
       "points": 12,
-      "played": 11,
+      "played": 12,
       "won": 3,
       "drawn": 3,
-      "lost": 5,
-      "gf": 44,
-      "ga": 43,
-      "gd": 1,
-      "form": "P P G P P",
+      "lost": 6,
+      "gf": 46,
+      "ga": 47,
+      "gd": -1,
+      "form": "P G P P P",
       "sanction": 0,
       "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001363107_X_Escudo_CD_C_diz_Futsal2.png"
     },
@@ -8626,14 +8634,14 @@
       "position": 13,
       "team": "CIRCULO MERCANTIL E INDUSTRIAL",
       "points": 11,
-      "played": 12,
+      "played": 13,
       "won": 3,
       "drawn": 2,
-      "lost": 7,
-      "gf": 36,
-      "ga": 56,
-      "gd": -20,
-      "form": "P P P P G",
+      "lost": 8,
+      "gf": 37,
+      "ga": 62,
+      "gd": -25,
+      "form": "P P P G P",
       "sanction": 0,
       "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001744093_Logo.jpg"
     },
@@ -8641,29 +8649,29 @@
       "position": 14,
       "team": "C.D. LA PALMA F.S. SMURFIT WESTROCK",
       "points": 10,
-      "played": 12,
+      "played": 13,
       "won": 2,
       "drawn": 4,
-      "lost": 6,
-      "gf": 45,
-      "ga": 50,
-      "gd": -5,
-      "form": "E E P E G",
+      "lost": 7,
+      "gf": 47,
+      "ga": 53,
+      "gd": -6,
+      "form": "E P E G P",
       "sanction": 0,
       "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001802982_LA_PALMA_F__TBOL_SALA_LOGO_COLOR_1.jpg"
     },
     {
       "position": 15,
       "team": "C.D. UNION DEPORTIVA LOS AMIGOS",
-      "points": 6,
-      "played": 12,
-      "won": 1,
+      "points": 9,
+      "played": 13,
+      "won": 2,
       "drawn": 3,
       "lost": 8,
-      "gf": 39,
+      "gf": 43,
       "ga": 61,
-      "gd": -22,
-      "form": "E P E P P",
+      "gd": -18,
+      "form": "P E P P G",
       "sanction": 0,
       "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0002218155_escudo.jpg"
     },
@@ -8671,19 +8679,19 @@
       "position": 16,
       "team": "C.D. VILLALBA F.S.",
       "points": 1,
-      "played": 12,
+      "played": 13,
       "won": 0,
       "drawn": 1,
-      "lost": 11,
-      "gf": 30,
-      "ga": 79,
-      "gd": -49,
+      "lost": 12,
+      "gf": 33,
+      "ga": 83,
+      "gd": -50,
       "form": "P P P P P",
       "sanction": 0,
       "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000287509_IMG_0133.JPG"
     }
   ],
-  "standings_source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codjornada=12&codcompeticion=48466108&codgrupo=48466109&codjornada=12",
+  "standings_source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codjornada=13&codcompeticion=48466108&codgrupo=48466109&codjornada=13",
   "crest_assets": {
     "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001375486_Escudo_Olimpic.jpg": "crests/4cdb340d8ddf6745.jpg",
     "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001011207_LOGO_CD_BENALUP.jpg": "crests/7a50172f407cf933.jpg",
@@ -8775,7 +8783,7 @@
     }
   ],
   "staff_source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=2137495",
-  "staff_updated_at": "2026-12-08T07:43:20.489402+00:00",
+  "staff_updated_at": "2026-12-08T20:25:47.700037+00:00",
   "staff_status": "verified",
   "details_status": "verified"
 }
