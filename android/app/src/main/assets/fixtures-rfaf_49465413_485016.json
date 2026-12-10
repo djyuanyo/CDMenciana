@@ -502,7 +502,7 @@
       "date_provisional": false,
       "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=45102766",
       "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=3768291",
-      "acta_url": ""
+      "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPrevio?cod_primaria=1000120&CodActa=2718926"
     },
     {
       "id": "49465413-9",
@@ -3524,7 +3524,7 @@
   "season": "2026-2027",
   "team": "C.D. MENCIANA",
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=49465203&CodGrupo=49465413&CodTemporada=22",
-  "updated_at": "2026-12-09T20:58:06.419008+00:00",
+  "updated_at": "2026-12-10T09:36:00.584076+00:00",
   "rounds": [
     1,
     2,
@@ -3937,7 +3937,7 @@
     }
   ],
   "staff_source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=485016",
-  "staff_updated_at": "2026-12-09T20:58:07.291567+00:00",
+  "staff_updated_at": "2026-12-10T09:36:01.042122+00:00",
   "staff_status": "verified",
   "details_status": "verified"
 }
