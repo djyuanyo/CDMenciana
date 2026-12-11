@@ -419,7 +419,7 @@
           "rows": [
             [
               "Convocados",
-              "12"
+              "13"
             ],
             [
               "Titular",
@@ -427,11 +427,11 @@
             ],
             [
               "Suplente",
-              "5"
+              "6"
             ],
             [
               "Jugados",
-              "11"
+              "12"
             ]
           ]
         },
@@ -470,7 +470,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-04T08:44:06.466856+00:00",
+      "profile_updated_at": "2026-12-11T03:33:31.735505+00:00",
       "competition_summary": {
         "goals": 1,
         "starts": 7,
@@ -568,7 +568,64 @@
         "team": "C.D. BENALUP",
         "source": "actas oficiales RFAF"
       },
-      "stats": []
+      "stats": [
+        {
+          "title": "Partidos",
+          "rows": [
+            [
+              "Convocados",
+              "11"
+            ],
+            [
+              "Titular",
+              "3"
+            ],
+            [
+              "Suplente",
+              "8"
+            ],
+            [
+              "Jugados",
+              "9"
+            ]
+          ]
+        },
+        {
+          "title": "Sanciones",
+          "rows": [
+            [
+              "Total",
+              "1"
+            ],
+            [
+              "Tarjeta amarilla",
+              "1"
+            ],
+            [
+              "Doble tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Tarjeta roja",
+              "0"
+            ]
+          ]
+        },
+        {
+          "title": "Goles",
+          "rows": [
+            [
+              "Total",
+              "12"
+            ],
+            [
+              "Goles por partido",
+              "1.1"
+            ]
+          ]
+        }
+      ],
+      "profile_updated_at": "2026-12-11T03:33:32.743088+00:00"
     },
     {
       "id": "63a962819867703f",
