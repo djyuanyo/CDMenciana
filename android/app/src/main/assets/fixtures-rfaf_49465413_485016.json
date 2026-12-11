@@ -494,13 +494,13 @@
       "date": "2026-12-20",
       "time": "",
       "venue": "Encinas Reales - PABELLON MUNICIPAL",
-      "state": "Programado",
-      "played": false,
-      "home_score": null,
-      "away_score": null,
+      "state": "Finalizado",
+      "played": true,
+      "home_score": 9,
+      "away_score": 0,
       "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=49465203&CodGrupo=49465413&CodTemporada=22&CodJornada=9",
       "date_provisional": false,
-      "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPrevio?cod_primaria=1000120&CodActa=2718926",
+      "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2718926&cod_acta=2718926",
       "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=45102766",
       "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=3768291"
     },
@@ -851,18 +851,26 @@
     {
       "name": "ARCOS MORENO, CARLOS",
       "team": "C.D. ENCINAS REALES C.F.",
-      "played": 6,
-      "goals": 12,
+      "played": 7,
+      "goals": 13,
       "penalties": 0,
-      "average": 2.0
+      "average": 1.8571
     },
     {
       "name": "AGUILAR HOYOS, ALVARO",
       "team": "C.D. ENCINAS REALES C.F.",
-      "played": 6,
+      "played": 7,
+      "goals": 13,
+      "penalties": 0,
+      "average": 1.8571
+    },
+    {
+      "name": "MIGUELES DOMÍNGUEZ, VÍCTOR",
+      "team": "C.D. ENCINAS REALES C.F.",
+      "played": 8,
       "goals": 11,
       "penalties": 0,
-      "average": 1.8333
+      "average": 1.375
     },
     {
       "name": "VERA TORRES, RAFAEL",
@@ -889,6 +897,14 @@
       "average": 1.4286
     },
     {
+      "name": "SANCHEZ CAÑETE, ANGEL",
+      "team": "C.D. ENCINAS REALES C.F.",
+      "played": 8,
+      "goals": 9,
+      "penalties": 0,
+      "average": 1.125
+    },
+    {
       "name": "MARQUEZ QUERO, RAFAEL",
       "team": "C.D. SANTAELLA 2010",
       "played": 7,
@@ -897,36 +913,20 @@
       "average": 1.1429
     },
     {
-      "name": "SANCHEZ CAÑETE, ANGEL",
-      "team": "C.D. ENCINAS REALES C.F.",
-      "played": 7,
-      "goals": 8,
-      "penalties": 0,
-      "average": 1.1429
-    },
-    {
-      "name": "MIGUELES DOMÍNGUEZ, VÍCTOR",
-      "team": "C.D. ENCINAS REALES C.F.",
-      "played": 7,
-      "goals": 8,
-      "penalties": 0,
-      "average": 1.1429
-    },
-    {
-      "name": "BERMUDEZ GONZALEZ, VICTOR",
-      "team": "C.D. BOCA F.S. PRIEGO",
-      "played": 6,
-      "goals": 7,
-      "penalties": 0,
-      "average": 1.1667
-    },
-    {
       "name": "CASTRO MONTES, MANUEL",
       "team": "C.D. CARCABUEY",
       "played": 6,
       "goals": 7,
       "penalties": 0,
       "average": 1.1667
+    },
+    {
+      "name": "BERMUDEZ GONZALEZ, VICTOR",
+      "team": "C.D. BOCA F.S. PRIEGO",
+      "played": 7,
+      "goals": 7,
+      "penalties": 0,
+      "average": 1.0
     },
     {
       "name": "RUIZ GARCIA, RAFAEL",
@@ -963,10 +963,10 @@
     {
       "name": "MOLINA AGUILERA, RAUL",
       "team": "C.D. BOCA F.S. PRIEGO",
-      "played": 4,
+      "played": 5,
       "goals": 5,
       "penalties": 0,
-      "average": 1.25
+      "average": 1.0
     },
     {
       "name": "PRIEGO MONTES, LUIS",
@@ -977,12 +977,20 @@
       "average": 0.8333
     },
     {
-      "name": "PEDROSA HIDALGO, PABLO",
+      "name": "PEDROSA HIDALGO, JESÚS",
       "team": "C.D. ENCINAS REALES C.F.",
-      "played": 7,
+      "played": 8,
       "goals": 5,
       "penalties": 0,
-      "average": 0.7143
+      "average": 0.625
+    },
+    {
+      "name": "PEDROSA HIDALGO, PABLO",
+      "team": "C.D. ENCINAS REALES C.F.",
+      "played": 8,
+      "goals": 5,
+      "penalties": 0,
+      "average": 0.625
     },
     {
       "name": "TEJERO RUZ, DANIEL",
@@ -1009,24 +1017,8 @@
       "average": 0.6667
     },
     {
-      "name": "CAÑETE PEREA, CARLOS",
-      "team": "C.D. CARCABUEY",
-      "played": 7,
-      "goals": 4,
-      "penalties": 0,
-      "average": 0.5714
-    },
-    {
-      "name": "PEDROSA HIDALGO, JESÚS",
-      "team": "C.D. ENCINAS REALES C.F.",
-      "played": 7,
-      "goals": 4,
-      "penalties": 0,
-      "average": 0.5714
-    },
-    {
-      "name": "MORENO VAZQUEZ, JONATAN",
-      "team": "C.D. ENCINAS REALES C.F.",
+      "name": "CAMPAÑA JARABA, JUAN",
+      "team": "C.D. SANTAELLA 2010",
       "played": 7,
       "goals": 4,
       "penalties": 0,
@@ -1041,12 +1033,20 @@
       "average": 0.5714
     },
     {
-      "name": "CAMPAÑA JARABA, JUAN",
-      "team": "C.D. SANTAELLA 2010",
+      "name": "CAÑETE PEREA, CARLOS",
+      "team": "C.D. CARCABUEY",
       "played": 7,
       "goals": 4,
       "penalties": 0,
       "average": 0.5714
+    },
+    {
+      "name": "MORENO VAZQUEZ, JONATAN",
+      "team": "C.D. ENCINAS REALES C.F.",
+      "played": 8,
+      "goals": 4,
+      "penalties": 0,
+      "average": 0.5
     },
     {
       "name": "SALINAS JARABA, JOSE MARIA",
@@ -1057,14 +1057,6 @@
       "average": 0.6
     },
     {
-      "name": "MAIRELES RAMÍREZ, MANUEL",
-      "team": "C.D. ARAS FUTSAL A",
-      "played": 6,
-      "goals": 3,
-      "penalties": 0,
-      "average": 0.5
-    },
-    {
       "name": "POLICARPO GOMEZ, FRANCISCO",
       "team": "C.D. SANTAELLA 2010",
       "played": 6,
@@ -1073,12 +1065,12 @@
       "average": 0.5
     },
     {
-      "name": "ARJONA GARCIA, CARLOS",
-      "team": "C.D. ENCINAS REALES C.F.",
-      "played": 7,
+      "name": "MAIRELES RAMÍREZ, MANUEL",
+      "team": "C.D. ARAS FUTSAL A",
+      "played": 6,
       "goals": 3,
       "penalties": 0,
-      "average": 0.4286
+      "average": 0.5
     },
     {
       "name": "MORAL SANCHEZ, RAFAEL",
@@ -1091,10 +1083,26 @@
     {
       "name": "JIMENEZ BORREGO, ISRAEL",
       "team": "C.D. ENCINAS REALES C.F.",
-      "played": 7,
+      "played": 8,
       "goals": 3,
       "penalties": 0,
-      "average": 0.4286
+      "average": 0.375
+    },
+    {
+      "name": "ARJONA GARCIA, CARLOS",
+      "team": "C.D. ENCINAS REALES C.F.",
+      "played": 8,
+      "goals": 3,
+      "penalties": 0,
+      "average": 0.375
+    },
+    {
+      "name": "PRIETO MORENO, PABLO",
+      "team": "C.D. ENCINAS REALES C.F.",
+      "played": 8,
+      "goals": 3,
+      "penalties": 0,
+      "average": 0.375
     },
     {
       "name": "RODRIGUEZ GÓMEZ, JOSE MANUEL",
@@ -1105,14 +1113,6 @@
       "average": 1.0
     },
     {
-      "name": "GENIL MENDOZA, JOSE",
-      "team": "C.D. MIRAGENIL F.S. CODIMAR",
-      "played": 4,
-      "goals": 2,
-      "penalties": 0,
-      "average": 0.5
-    },
-    {
       "name": "GORDILLO MOLINA, JUAN JOSE",
       "team": "C.D. MENCIANA",
       "played": 4,
@@ -1121,7 +1121,15 @@
       "average": 0.5
     },
     {
-      "name": "IZZA SÁNCHEZ, JORGE",
+      "name": "GENIL MENDOZA, JOSE",
+      "team": "C.D. MIRAGENIL F.S. CODIMAR",
+      "played": 4,
+      "goals": 2,
+      "penalties": 0,
+      "average": 0.5
+    },
+    {
+      "name": "PEREZ MORON, MANUEL",
       "team": "C.D. MIRAGENIL F.S. CODIMAR",
       "played": 5,
       "goals": 2,
@@ -1129,15 +1137,7 @@
       "average": 0.4
     },
     {
-      "name": "JIMENEZ DUARTE, MAURO",
-      "team": "C.D. CARCABUEY",
-      "played": 5,
-      "goals": 2,
-      "penalties": 0,
-      "average": 0.4
-    },
-    {
-      "name": "PEREZ MORON, MANUEL",
+      "name": "IZZA SÁNCHEZ, JORGE",
       "team": "C.D. MIRAGENIL F.S. CODIMAR",
       "played": 5,
       "goals": 2,
@@ -1153,8 +1153,32 @@
       "average": 0.4
     },
     {
-      "name": "TRUJILLO MARTÍNEZ, GUILLERMO",
-      "team": "C.D. ARAS FUTSAL A",
+      "name": "JIMENEZ DUARTE, MAURO",
+      "team": "C.D. CARCABUEY",
+      "played": 5,
+      "goals": 2,
+      "penalties": 0,
+      "average": 0.4
+    },
+    {
+      "name": "JIMENEZ POYATO, JOSE ANTONIO",
+      "team": "C.D. MENCIANA",
+      "played": 6,
+      "goals": 2,
+      "penalties": 0,
+      "average": 0.3333
+    },
+    {
+      "name": "JIMENEZ LOPEZ, ANTONIO JESUS",
+      "team": "C.D. MIRAGENIL F.S. CODIMAR",
+      "played": 6,
+      "goals": 2,
+      "penalties": 0,
+      "average": 0.3333
+    },
+    {
+      "name": "MARIN MEDINA, MANUEL",
+      "team": "C.D. CARCABUEY",
       "played": 6,
       "goals": 2,
       "penalties": 0,
@@ -1177,24 +1201,8 @@
       "average": 0.3333
     },
     {
-      "name": "MARIN MEDINA, MANUEL",
-      "team": "C.D. CARCABUEY",
-      "played": 6,
-      "goals": 2,
-      "penalties": 0,
-      "average": 0.3333
-    },
-    {
-      "name": "JIMENEZ LOPEZ, ANTONIO JESUS",
-      "team": "C.D. MIRAGENIL F.S. CODIMAR",
-      "played": 6,
-      "goals": 2,
-      "penalties": 0,
-      "average": 0.3333
-    },
-    {
-      "name": "JIMENEZ POYATO, JOSE ANTONIO",
-      "team": "C.D. MENCIANA",
+      "name": "TRUJILLO MARTÍNEZ, GUILLERMO",
+      "team": "C.D. ARAS FUTSAL A",
       "played": 6,
       "goals": 2,
       "penalties": 0,
@@ -1207,14 +1215,6 @@
       "goals": 2,
       "penalties": 0,
       "average": 0.3333
-    },
-    {
-      "name": "PRIETO MORENO, PABLO",
-      "team": "C.D. ENCINAS REALES C.F.",
-      "played": 7,
-      "goals": 2,
-      "penalties": 0,
-      "average": 0.2857
     },
     {
       "name": "GUTIÉRREZ MATAS, MANUELA",
@@ -1233,14 +1233,6 @@
       "average": 0.5
     },
     {
-      "name": "GONZALEZ ZAVOIANU, LEONARDO",
-      "team": "C.D. BOCA F.S. PRIEGO",
-      "played": 3,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.3333
-    },
-    {
       "name": "REJANO RIVAS, SAMUEL",
       "team": "C.D. MIRAGENIL F.S. CODIMAR",
       "played": 3,
@@ -1257,7 +1249,7 @@
       "average": 0.25
     },
     {
-      "name": "CARRILLO ORTIZ, JOSÉ LUIS",
+      "name": "GONZALEZ ZAVOIANU, LEONARDO",
       "team": "C.D. BOCA F.S. PRIEGO",
       "played": 4,
       "goals": 1,
@@ -1273,12 +1265,20 @@
       "average": 0.25
     },
     {
-      "name": "COBO COMINO, DAVID",
-      "team": "C.D. BOCA F.S. PRIEGO",
-      "played": 4,
+      "name": "RUIZ MARTÍNEZ, JOSÉ ANTONIO",
+      "team": "C.D. MIRAGENIL F.S. CODIMAR",
+      "played": 5,
       "goals": 1,
       "penalties": 0,
-      "average": 0.25
+      "average": 0.2
+    },
+    {
+      "name": "COBO COMINO, DAVID",
+      "team": "C.D. BOCA F.S. PRIEGO",
+      "played": 5,
+      "goals": 1,
+      "penalties": 0,
+      "average": 0.2
     },
     {
       "name": "NIETO PERDIGÓN, JOSE ÁNGEL",
@@ -1289,7 +1289,7 @@
       "average": 0.2
     },
     {
-      "name": "RUIZ MARTÍNEZ, JOSÉ ANTONIO",
+      "name": "VELASCO AGUILERA, IVAN",
       "team": "C.D. MIRAGENIL F.S. CODIMAR",
       "played": 5,
       "goals": 1,
@@ -1299,14 +1299,6 @@
     {
       "name": "LORA GOMEZ, RAFAEL",
       "team": "C.D. SANTAELLA 2010",
-      "played": 5,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.2
-    },
-    {
-      "name": "VELASCO AGUILERA, IVAN",
-      "team": "C.D. MIRAGENIL F.S. CODIMAR",
       "played": 5,
       "goals": 1,
       "penalties": 0,
@@ -1329,7 +1321,7 @@
       "average": 0.2
     },
     {
-      "name": "LOPERA MOLINA, PABLO",
+      "name": "CARRILLO ORTIZ, JOSÉ LUIS",
       "team": "C.D. BOCA F.S. PRIEGO",
       "played": 5,
       "goals": 1,
@@ -1337,16 +1329,8 @@
       "average": 0.2
     },
     {
-      "name": "PÉREZ-ROSAS MONTES, CARLOS",
-      "team": "C.D. BOCA F.S. PRIEGO",
-      "played": 6,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.1667
-    },
-    {
-      "name": "ROLDAN MONTES, CARLOS",
-      "team": "C.D. BOCA F.S. PRIEGO",
+      "name": "PEREZ REYES, MARIO",
+      "team": "C.D. ARAS FUTSAL A",
       "played": 6,
       "goals": 1,
       "penalties": 0,
@@ -1361,12 +1345,28 @@
       "average": 0.1667
     },
     {
-      "name": "PEREZ REYES, MARIO",
-      "team": "C.D. ARAS FUTSAL A",
+      "name": "LOPERA MOLINA, PABLO",
+      "team": "C.D. BOCA F.S. PRIEGO",
       "played": 6,
       "goals": 1,
       "penalties": 0,
       "average": 0.1667
+    },
+    {
+      "name": "PÉREZ-ROSAS MONTES, CARLOS",
+      "team": "C.D. BOCA F.S. PRIEGO",
+      "played": 7,
+      "goals": 1,
+      "penalties": 0,
+      "average": 0.1429
+    },
+    {
+      "name": "ROLDAN MONTES, CARLOS",
+      "team": "C.D. BOCA F.S. PRIEGO",
+      "played": 7,
+      "goals": 1,
+      "penalties": 0,
+      "average": 0.1429
     }
   ],
   "scorers_source": "https://www.rfaf.es/pnfg/NPcd/NFG_CMP_Goleadores?cod_primaria=1000120&CodJornada=8&codcompeticion=49465203&codtemporada=22&codgrupo=49465413",
@@ -3539,7 +3539,7 @@
   "season": "2026-2027",
   "team": "C.D. MENCIANA",
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=49465203&CodGrupo=49465413&CodTemporada=22",
-  "updated_at": "2026-12-11T03:27:52.839646+00:00",
+  "updated_at": "2026-12-11T20:31:41.409894+00:00",
   "rounds": [
     1,
     2,
@@ -3952,7 +3952,7 @@
     }
   ],
   "staff_source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=485016",
-  "staff_updated_at": "2026-12-11T03:27:53.728678+00:00",
+  "staff_updated_at": "2026-12-11T20:31:42.003492+00:00",
   "staff_status": "verified",
   "details_status": "verified"
 }
