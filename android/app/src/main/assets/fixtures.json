@@ -2245,7 +2245,27 @@
       "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=12931043"
     },
     {
-      "id": "48466109-15-1",
+      "id": "48466109-15",
+      "round": 15,
+      "home": "C.D. APAGA Y VAMONOS RAVI OBRAS & SERVICIOS",
+      "away": "C.D. DEPORTE Y OCIO (ADYO)",
+      "home_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000296951_Escudo_oficial_Apaga_y_Vamonos.JPG",
+      "away_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0002205899_logo_ADYO_512x512.jpg",
+      "date": "2026-12-20",
+      "time": "",
+      "venue": "Doña Mencia - PMD ALCALDE JULIO PRIEGO (PABELLON)",
+      "state": "Programado",
+      "played": false,
+      "home_score": null,
+      "away_score": null,
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=48466108&CodGrupo=48466109&CodTemporada=22&CodJornada=15",
+      "date_provisional": false,
+      "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=2137495",
+      "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=5907625",
+      "acta_url": ""
+    },
+    {
+      "id": "48466109-15-2",
       "round": 15,
       "home": "C.D. UNION DEPORTIVA LOS AMIGOS",
       "away": "U.D. ALCHOYANO",
@@ -2265,7 +2285,7 @@
       "acta_url": ""
     },
     {
-      "id": "48466109-15-2",
+      "id": "48466109-15-3",
       "round": 15,
       "home": "C.D. BENALUP",
       "away": "CD CÁDIZ FUTSAL YOU ASESORÍA",
@@ -2285,7 +2305,7 @@
       "acta_url": ""
     },
     {
-      "id": "48466109-15-3",
+      "id": "48466109-15-4",
       "round": 15,
       "home": "CIRCULO MERCANTIL E INDUSTRIAL",
       "away": "C.D. ISLEÑO SAN FERNANDO F.S.",
@@ -2305,7 +2325,7 @@
       "acta_url": ""
     },
     {
-      "id": "48466109-15-4",
+      "id": "48466109-15-5",
       "round": 15,
       "home": "C.D. CÓRDOBA FUTSAL PATRIMONIO",
       "away": "C.D. VILLALBA F.S.",
@@ -2325,7 +2345,7 @@
       "acta_url": ""
     },
     {
-      "id": "48466109-15-5",
+      "id": "48466109-15-6",
       "round": 15,
       "home": "C.D. SANTAELLA 2010",
       "away": "C.D. ALCALA DE GUADAIRA F.S.",
@@ -2345,7 +2365,7 @@
       "acta_url": ""
     },
     {
-      "id": "48466109-15-6",
+      "id": "48466109-15-7",
       "round": 15,
       "home": "HAMAR CLUB DEPORTIVO GSPORT CIUDAD INMOBILIARIA",
       "away": "C.D. DECORSENECA",
@@ -2365,7 +2385,7 @@
       "acta_url": ""
     },
     {
-      "id": "48466109-15-7",
+      "id": "48466109-15-8",
       "round": 15,
       "home": "C.D. LA PALMA F.S. SMURFIT WESTROCK",
       "away": "C.D. OLIMPIC DE TRIANA",
@@ -2382,26 +2402,6 @@
       "date_provisional": false,
       "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=613617",
       "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=1009518",
-      "acta_url": ""
-    },
-    {
-      "id": "48466109-15",
-      "round": 15,
-      "home": "C.D. APAGA Y VAMONOS RAVI OBRAS & SERVICIOS",
-      "away": "C.D. DEPORTE Y OCIO (ADYO)",
-      "home_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000296951_Escudo_oficial_Apaga_y_Vamonos.JPG",
-      "away_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0002205899_logo_ADYO_512x512.jpg",
-      "date": "2026-12-20",
-      "time": "",
-      "venue": "Doña Mencia - PMD ALCALDE JULIO PRIEGO (PABELLON)",
-      "state": "Programado",
-      "played": false,
-      "home_score": null,
-      "away_score": null,
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=48466108&CodGrupo=48466109&CodTemporada=22&CodJornada=15",
-      "date_provisional": false,
-      "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=2137495",
-      "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=5907625",
       "acta_url": ""
     },
     {
@@ -7860,7 +7860,7 @@
   "season": "2026-2027",
   "team": "C.D. APAGA Y VAMONOS RAVI OBRAS & SERVICIOS",
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=48466108&CodGrupo=48466109&CodTemporada=22",
-  "updated_at": "2026-12-10T10:41:59.244415+00:00",
+  "updated_at": "2026-12-11T03:26:18.103630+00:00",
   "rounds": [
     1,
     2,
@@ -8805,7 +8805,7 @@
     }
   ],
   "staff_source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=2137495",
-  "staff_updated_at": "2026-12-10T10:42:00.086011+00:00",
+  "staff_updated_at": "2026-12-11T03:26:19.207959+00:00",
   "staff_status": "verified",
   "details_status": "verified"
 }
