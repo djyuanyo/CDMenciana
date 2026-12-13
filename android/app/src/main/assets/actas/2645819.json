@@ -1216,8 +1216,8 @@
       "photo": "data:image/jpeg;base64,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",
       "competition_summary": {
         "goals": 0,
-        "starts": 3,
-        "called": 5,
+        "starts": 4,
+        "called": 6,
         "played": null,
         "team": "C.D. VILLALBA F.S.",
         "source": "actas oficiales RFAF"
@@ -1292,11 +1292,11 @@
           "rows": [
             [
               "Convocados",
-              "9"
+              "8"
             ],
             [
               "Titular",
-              "9"
+              "8"
             ],
             [
               "Suplente",
@@ -1304,7 +1304,7 @@
             ],
             [
               "Jugados",
-              "9"
+              "8"
             ]
           ]
         },
@@ -1343,11 +1343,11 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-13T03:00:45.838604+00:00",
+      "profile_updated_at": "2026-11-10T09:59:36.795047+00:00",
       "competition_summary": {
         "goals": 0,
-        "starts": 9,
-        "called": 9,
+        "starts": 10,
+        "called": 10,
         "played": null,
         "team": "C.D. VILLALBA F.S.",
         "source": "actas oficiales RFAF"
@@ -1419,7 +1419,7 @@
       "competition_summary": {
         "goals": 0,
         "starts": 8,
-        "called": 12,
+        "called": 13,
         "played": null,
         "team": "C.D. VILLALBA F.S.",
         "source": "actas oficiales RFAF"
@@ -1490,9 +1490,9 @@
       "profile_updated_at": "2026-11-10T23:27:20.926082+00:00",
       "competition_summary": {
         "goals": 1,
-        "starts": 4,
-        "called": 11,
-        "played": 9,
+        "starts": 5,
+        "called": 12,
+        "played": 10,
         "team": "C.D. VILLALBA F.S.",
         "source": "actas oficiales RFAF"
       }
@@ -1563,7 +1563,7 @@
       "competition_summary": {
         "goals": 3,
         "starts": 6,
-        "called": 7,
+        "called": 8,
         "played": 7,
         "team": "C.D. VILLALBA F.S.",
         "source": "actas oficiales RFAF"
@@ -1580,7 +1580,7 @@
           "rows": [
             [
               "Convocados",
-              "12"
+              "8"
             ],
             [
               "Titular",
@@ -1588,11 +1588,11 @@
             ],
             [
               "Suplente",
-              "10"
+              "6"
             ],
             [
               "Jugados",
-              "10"
+              "7"
             ]
           ]
         },
@@ -1601,11 +1601,11 @@
           "rows": [
             [
               "Total",
-              "2"
+              "1"
             ],
             [
               "Tarjeta amarilla",
-              "2"
+              "1"
             ],
             [
               "Doble tarjeta amarilla",
@@ -1631,11 +1631,11 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-13T03:00:44.849444+00:00",
+      "profile_updated_at": "2026-11-10T09:59:35.800331+00:00",
       "competition_summary": {
         "goals": 0,
         "starts": 2,
-        "called": 12,
+        "called": 13,
         "played": null,
         "team": "C.D. VILLALBA F.S.",
         "source": "actas oficiales RFAF"
@@ -1649,7 +1649,7 @@
       "competition_summary": {
         "goals": 0,
         "starts": 4,
-        "called": 12,
+        "called": 13,
         "played": null,
         "team": "C.D. VILLALBA F.S.",
         "source": "actas oficiales RFAF"
@@ -1779,7 +1779,7 @@
       "competition_summary": {
         "goals": 6,
         "starts": 3,
-        "called": 12,
+        "called": 13,
         "played": 10,
         "team": "C.D. VILLALBA F.S.",
         "source": "actas oficiales RFAF"
@@ -1796,19 +1796,19 @@
           "rows": [
             [
               "Convocados",
-              "13"
+              "9"
             ],
             [
               "Titular",
-              "5"
+              "4"
             ],
             [
               "Suplente",
-              "8"
+              "5"
             ],
             [
               "Jugados",
-              "10"
+              "7"
             ]
           ]
         },
@@ -1838,21 +1838,21 @@
           "rows": [
             [
               "Total",
-              "13"
+              "10"
             ],
             [
               "Goles por partido",
-              "1.0"
+              "1.1"
             ]
           ]
         }
       ],
-      "profile_updated_at": "2026-12-13T03:00:46.852724+00:00",
+      "profile_updated_at": "2026-11-10T09:59:38.770696+00:00",
       "competition_summary": {
-        "goals": 13,
-        "starts": 5,
-        "called": 13,
-        "played": 11,
+        "goals": 16,
+        "starts": 6,
+        "called": 14,
+        "played": 12,
         "team": "C.D. VILLALBA F.S.",
         "source": "actas oficiales RFAF"
       }
@@ -1865,7 +1865,7 @@
       "competition_summary": {
         "goals": 4,
         "starts": 0,
-        "called": 12,
+        "called": 13,
         "played": 9,
         "team": "C.D. VILLALBA F.S.",
         "source": "actas oficiales RFAF"
