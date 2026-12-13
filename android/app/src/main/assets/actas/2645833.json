@@ -1160,11 +1160,11 @@
           "rows": [
             [
               "Convocados",
-              "12"
+              "8"
             ],
             [
               "Titular",
-              "8"
+              "4"
             ],
             [
               "Suplente",
@@ -1172,7 +1172,7 @@
             ],
             [
               "Jugados",
-              "9"
+              "5"
             ]
           ]
         },
@@ -1202,16 +1202,16 @@
           "rows": [
             [
               "Total",
-              "1"
+              "0"
             ],
             [
               "Goles por partido",
-              "0.1"
+              "0.0"
             ]
           ]
         }
       ],
-      "profile_updated_at": "2026-12-11T03:33:22.728371+00:00",
+      "profile_updated_at": "2026-11-04T15:33:11.455851+00:00",
       "competition_summary": {
         "goals": 0,
         "starts": 0,
@@ -1296,19 +1296,19 @@
           "rows": [
             [
               "Convocados",
-              "10"
+              "8"
             ],
             [
               "Titular",
-              "7"
+              "6"
             ],
             [
               "Suplente",
-              "3"
+              "2"
             ],
             [
               "Jugados",
-              "9"
+              "7"
             ]
           ]
         },
@@ -1347,7 +1347,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-11T03:33:27.725746+00:00",
+      "profile_updated_at": "2026-11-09T18:55:08.951861+00:00",
       "competition_summary": {
         "goals": 0,
         "starts": 1,
@@ -1368,19 +1368,19 @@
           "rows": [
             [
               "Convocados",
-              "10"
+              "7"
             ],
             [
               "Titular",
-              "8"
+              "6"
             ],
             [
               "Suplente",
-              "2"
+              "1"
             ],
             [
               "Jugados",
-              "8"
+              "6"
             ]
           ]
         },
@@ -1389,11 +1389,291 @@
           "rows": [
             [
               "Total",
-              "5"
+              "4"
             ],
             [
               "Tarjeta amarilla",
+              "4"
+            ],
+            [
+              "Doble tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Tarjeta roja",
+              "0"
+            ]
+          ]
+        },
+        {
+          "title": "Goles",
+          "rows": [
+            [
+              "Total",
+              "2"
+            ],
+            [
+              "Goles por partido",
+              "0.3"
+            ]
+          ]
+        }
+      ],
+      "profile_updated_at": "2026-11-10T17:57:34.677102+00:00"
+    },
+    {
+      "id": "48e51894ecec3e85",
+      "name": "BELGRANO PAEZ, BRYAN",
+      "profile_url": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=18349&codacta=2645833&nueva_ventana=",
+      "photo": "data:image/jpeg;base64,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",
+      "stats": [
+        {
+          "title": "Partidos",
+          "rows": [
+            [
+              "Convocados",
+              "8"
+            ],
+            [
+              "Titular",
+              "7"
+            ],
+            [
+              "Suplente",
+              "1"
+            ],
+            [
+              "Jugados",
+              "7"
+            ]
+          ]
+        },
+        {
+          "title": "Sanciones",
+          "rows": [
+            [
+              "Total",
+              "4"
+            ],
+            [
+              "Tarjeta amarilla",
+              "4"
+            ],
+            [
+              "Doble tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Tarjeta roja",
+              "0"
+            ]
+          ]
+        },
+        {
+          "title": "Goles",
+          "rows": [
+            [
+              "Total",
+              "2"
+            ],
+            [
+              "Goles por partido",
+              "0.3"
+            ]
+          ]
+        }
+      ],
+      "profile_updated_at": "2026-11-09T18:55:05.939156+00:00",
+      "competition_summary": {
+        "goals": 0,
+        "starts": 0,
+        "called": 1,
+        "played": null,
+        "team": "C.D. UNION DEPORTIVA LOS AMIGOS",
+        "source": "actas oficiales RFAF"
+      }
+    },
+    {
+      "id": "333927b52f57d469",
+      "name": "ARAGÓN VARGAS, JOSE GABRIEL",
+      "profile_url": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=35117416&codacta=2645833&nueva_ventana=",
+      "photo": "data:image/jpeg;base64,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",
+      "stats": [
+        {
+          "title": "Partidos",
+          "rows": [
+            [
+              "Convocados",
+              "8"
+            ],
+            [
+              "Titular",
+              "4"
+            ],
+            [
+              "Suplente",
+              "4"
+            ],
+            [
+              "Jugados",
               "5"
+            ]
+          ]
+        },
+        {
+          "title": "Sanciones",
+          "rows": [
+            [
+              "Total",
+              "0"
+            ],
+            [
+              "Tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Doble tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Tarjeta roja",
+              "0"
+            ]
+          ]
+        },
+        {
+          "title": "Goles",
+          "rows": [
+            [
+              "Total",
+              "0"
+            ],
+            [
+              "Goles por partido",
+              "0.0"
+            ]
+          ]
+        }
+      ],
+      "profile_updated_at": "2026-11-09T18:55:07.934135+00:00",
+      "competition_summary": {
+        "goals": 0,
+        "starts": 1,
+        "called": 1,
+        "played": null,
+        "team": "C.D. UNION DEPORTIVA LOS AMIGOS",
+        "source": "actas oficiales RFAF"
+      }
+    },
+    {
+      "id": "5a4917d6b3ea9496",
+      "name": "RODRIGUEZ CABALLERO, ENRIQUE",
+      "profile_url": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=86456&codacta=2645833&nueva_ventana=",
+      "photo": "data:image/jpeg;base64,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",
+      "stats": [
+        {
+          "title": "Partidos",
+          "rows": [
+            [
+              "Convocados",
+              "9"
+            ],
+            [
+              "Titular",
+              "4"
+            ],
+            [
+              "Suplente",
+              "5"
+            ],
+            [
+              "Jugados",
+              "6"
+            ]
+          ]
+        },
+        {
+          "title": "Sanciones",
+          "rows": [
+            [
+              "Total",
+              "1"
+            ],
+            [
+              "Tarjeta amarilla",
+              "1"
+            ],
+            [
+              "Doble tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Tarjeta roja",
+              "0"
+            ]
+          ]
+        },
+        {
+          "title": "Goles",
+          "rows": [
+            [
+              "Total",
+              "0"
+            ],
+            [
+              "Goles por partido",
+              "0.0"
+            ]
+          ]
+        }
+      ],
+      "profile_updated_at": "2026-11-09T18:55:04.938385+00:00",
+      "competition_summary": {
+        "goals": 0,
+        "starts": 1,
+        "called": 1,
+        "played": null,
+        "team": "C.D. UNION DEPORTIVA LOS AMIGOS",
+        "source": "actas oficiales RFAF"
+      }
+    },
+    {
+      "id": "de9d2c593b8f4a39",
+      "name": "CASAL RAMOS, JESUS",
+      "profile_url": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=2132932&codacta=2645833&nueva_ventana=",
+      "photo": "data:image/jpeg;base64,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",
+      "stats": [
+        {
+          "title": "Partidos",
+          "rows": [
+            [
+              "Convocados",
+              "9"
+            ],
+            [
+              "Titular",
+              "0"
+            ],
+            [
+              "Suplente",
+              "9"
+            ],
+            [
+              "Jugados",
+              "3"
+            ]
+          ]
+        },
+        {
+          "title": "Sanciones",
+          "rows": [
+            [
+              "Total",
+              "0"
+            ],
+            [
+              "Tarjeta amarilla",
+              "0"
             ],
             [
               "Doble tarjeta amarilla",
@@ -1419,287 +1699,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-11T03:33:28.731548+00:00"
-    },
-    {
-      "id": "48e51894ecec3e85",
-      "name": "BELGRANO PAEZ, BRYAN",
-      "profile_url": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=18349&codacta=2645833&nueva_ventana=",
-      "photo": "data:image/jpeg;base64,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",
-      "stats": [
-        {
-          "title": "Partidos",
-          "rows": [
-            [
-              "Convocados",
-              "10"
-            ],
-            [
-              "Titular",
-              "8"
-            ],
-            [
-              "Suplente",
-              "2"
-            ],
-            [
-              "Jugados",
-              "9"
-            ]
-          ]
-        },
-        {
-          "title": "Sanciones",
-          "rows": [
-            [
-              "Total",
-              "4"
-            ],
-            [
-              "Tarjeta amarilla",
-              "4"
-            ],
-            [
-              "Doble tarjeta amarilla",
-              "0"
-            ],
-            [
-              "Tarjeta roja",
-              "0"
-            ]
-          ]
-        },
-        {
-          "title": "Goles",
-          "rows": [
-            [
-              "Total",
-              "5"
-            ],
-            [
-              "Goles por partido",
-              "0.5"
-            ]
-          ]
-        }
-      ],
-      "profile_updated_at": "2026-12-11T03:33:23.739613+00:00",
-      "competition_summary": {
-        "goals": 0,
-        "starts": 0,
-        "called": 1,
-        "played": null,
-        "team": "C.D. UNION DEPORTIVA LOS AMIGOS",
-        "source": "actas oficiales RFAF"
-      }
-    },
-    {
-      "id": "333927b52f57d469",
-      "name": "ARAGÓN VARGAS, JOSE GABRIEL",
-      "profile_url": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=35117416&codacta=2645833&nueva_ventana=",
-      "photo": "data:image/jpeg;base64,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",
-      "stats": [
-        {
-          "title": "Partidos",
-          "rows": [
-            [
-              "Convocados",
-              "11"
-            ],
-            [
-              "Titular",
-              "6"
-            ],
-            [
-              "Suplente",
-              "5"
-            ],
-            [
-              "Jugados",
-              "8"
-            ]
-          ]
-        },
-        {
-          "title": "Sanciones",
-          "rows": [
-            [
-              "Total",
-              "0"
-            ],
-            [
-              "Tarjeta amarilla",
-              "0"
-            ],
-            [
-              "Doble tarjeta amarilla",
-              "0"
-            ],
-            [
-              "Tarjeta roja",
-              "0"
-            ]
-          ]
-        },
-        {
-          "title": "Goles",
-          "rows": [
-            [
-              "Total",
-              "0"
-            ],
-            [
-              "Goles por partido",
-              "0.0"
-            ]
-          ]
-        }
-      ],
-      "profile_updated_at": "2026-12-11T03:33:26.760134+00:00",
-      "competition_summary": {
-        "goals": 0,
-        "starts": 1,
-        "called": 1,
-        "played": null,
-        "team": "C.D. UNION DEPORTIVA LOS AMIGOS",
-        "source": "actas oficiales RFAF"
-      }
-    },
-    {
-      "id": "5a4917d6b3ea9496",
-      "name": "RODRIGUEZ CABALLERO, ENRIQUE",
-      "profile_url": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=86456&codacta=2645833&nueva_ventana=",
-      "photo": "data:image/jpeg;base64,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",
-      "stats": [
-        {
-          "title": "Partidos",
-          "rows": [
-            [
-              "Convocados",
-              "13"
-            ],
-            [
-              "Titular",
-              "7"
-            ],
-            [
-              "Suplente",
-              "6"
-            ],
-            [
-              "Jugados",
-              "10"
-            ]
-          ]
-        },
-        {
-          "title": "Sanciones",
-          "rows": [
-            [
-              "Total",
-              "1"
-            ],
-            [
-              "Tarjeta amarilla",
-              "1"
-            ],
-            [
-              "Doble tarjeta amarilla",
-              "0"
-            ],
-            [
-              "Tarjeta roja",
-              "0"
-            ]
-          ]
-        },
-        {
-          "title": "Goles",
-          "rows": [
-            [
-              "Total",
-              "0"
-            ],
-            [
-              "Goles por partido",
-              "0.0"
-            ]
-          ]
-        }
-      ],
-      "profile_updated_at": "2026-12-11T03:33:25.753027+00:00",
-      "competition_summary": {
-        "goals": 0,
-        "starts": 1,
-        "called": 1,
-        "played": null,
-        "team": "C.D. UNION DEPORTIVA LOS AMIGOS",
-        "source": "actas oficiales RFAF"
-      }
-    },
-    {
-      "id": "de9d2c593b8f4a39",
-      "name": "CASAL RAMOS, JESUS",
-      "profile_url": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=2132932&codacta=2645833&nueva_ventana=",
-      "photo": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAgAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCAC0AJYDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD3+iiigAooooAKKKhu5ZYLSaWCAzyohZIgwBc44GT0zQBNSEgAkkADqTXg178ctbtLie3n06ztpo2KlHViVP581yWm/GbXbZ9WttRk+3wX6OF3MV8osCMqew56VHOug+Vn1MrK6hkYMp6EHINLXg/w2+K9lonh210XU4LmQws+2ZME7GbcowevU9/Sutn+MGkQtqUrNKIYkBtgYT87beQTnjmjnQcrPS6K53wf4rt/FGjQ3PmWy3ZXMtvHLuKfUHkV0VUmmroQUUUUwCiiigAooooAKKKKACiiigAoorJ1zxLpPh22M2pXkcRxlY85d/YL1ovYC1qmqWejafLfX86w28QyzmvHPF3xzh+ez8PBozsO+4nQbu2NgyffqPwrl/iH8RZPFLCCP/R7SE4EQbOcnlj6nHT0rzWfUkZ9v2dAF424xmsnJvbYtRtuJd3v9qTNczys00rEknv15z1rMuAAflkD9OQaU3QV1ZIlTaemc5oEKMrOrAjHTuDVJWBu4611CaDgOcgfLVq51CaVfs/mAZbJOe/vWWp2NnGRSorNLhecd6OVXuLmext2+sahYXEUtteOsqEFXViCD7EV9J/C74oxeLoV0rU2SPWYkJyOFnA7j0b1H4j2+XljfYGdyAoPtSWV1d6fcR3lpK8cysGRlbBUg5B4pJW2G9T7voryj4Y/FyHxMkel668UGqdIpQNqXHH5Bvbv29K9Xq07kBRRRTAKKKKACiiigAooooAK+d/GCWtr4YbxNqTG/wBa1W7mit1lclII0ZlyqjqQAMZ4GRxXvmrm5GjXxslLXX2d/JAOCX2nGPxr5/8AjLPb2Wsafodqqx2dlCZViUAbGfqvH0Bz/tVExrc8qm3DDyNgsOQT+lUpBE4xLHtbPDIeD+FXbkK6M7kn/P8AhWaVDpIQT8nT6VMS2H2NinnIRJHnBx1H1HaohIYVKADJPJpUlML7o3Iz1pkszSsWbBJ9sVoQKj5fLKD9e1OaX5AiFgOpwMZpImRgQQ27tgZzUcn3zjIHoe1AF6CBZYJG8wNjr82MfUU9MRcs4IJ6gg/lUEHkqAPMfzD0wAAPem3AWOUEdMdOMn8Klq40ySS6/fGSBmjOcgocYrtvDPxk8W+HJoo5r99Rs1I3Q3fznb6Bj8w/OvP+GPAIHWkwQuWXP400hPU+4fCniay8XeHbbWLDIimBDRsfmjYHBU/56YNbVeHfs36m02jazprsuIZY5UHfDAg/+givcaaJQUUUUxhRRRQAUUUUAFfKnxda7T4iakl5jcwUxkcfJj5f0r6rr5h+OYX/AIWJMzc4tYgR7YqJjW55nIS0j84OelVwrwuzsCAwIIz1FNaWUHIZiB2zxirsemXl/CHt4HYDt6Uttykm9EZQwOcDHbNKAeTjg9/St630a+td26wKsRkSSn7o9qqzac4WTeSGBxjGMfX86fOug/Zy6oyD14qZoGWESyCTDfd+Xg/jTYYJJphHGpLZ7CpnEwjAmEhA4AzjFVciz3K6hSMZIb9KYeDz1pzL3FKwZn6HPGaYhAcDOfpShvlOec0jgq2CMU2kB6t+z/PdQ/EhYoAximtJVnA6BRgg/wDfQX86+qa+cP2bIw3iLW5SoJW0RQ2ORl+n6fpX0fTAKKKKACiiigAooooAK+d/2iNFa21vTdcX/VXMP2Z8f3kJI/MN/wCO19EV598X9Dh13wnFBMvKXCsjjqhwRmonJRjdlQi5yUVufJyDICdTkY+ma9w8JaHEukxzYVfk5LdDXBaD4MdPGcem6inmQoC25Tw64yDXout6PHaWg3ahNFZwqNsY24GPqDn8a4q81JpXO/CwcE5NFC7t7AzMIIoZnydjLOmzPpyc/pXGaxpOrPLNJa2UsckjMCGAAGeu38uTUGpx6TJB50NvfhTkrNvRQ23rwxBNP0KG8uDG9vqM6q4PlxzZBIHHHUVSjyLmE6ntHy2+4Tw94clspXkuV/euuFB7D/GtG+8NwyRsCo3MM49T7fj/ADrrbTR7j7CzXMgdh7ZJrivEAu3/ANHacoobIIJzWam5Svc2dPkp7HIy6cqahJbeYi+WcMznABrQtLTQoWxPfeZJ3P8ADms+WzjiCSOss0RYjKkKGOOeTmrli+jyKiy6fJGHyFdn3ZrqnqupxQdpbIk1fR1ljE1qVYYyCpyCK5cggkHqK9Hs9IhtY3aAt5b87SeK5JNKM+uTo6nyI3LP9M9KijVSum9EVWpNtNLVnsP7NVjJ9o17UP8AlkEihHuck/0H519B1518F7e0tvBUi2sCxA3bl8fxHA/pXotdMJKSujllFxbTCiiiqEFFFFABRRRQAVk+I9NOqaLNAv3x86fUVrUhGQR61M4qUXFlQk4SUl0PH1to/wC2rebywJI4trMB9P8A69bc1pFOg3Ro2P7y5qvfwSWl/IvDIZSrN6EZA/OtGAhkFeKt7M+jTj8S66nLap4es79Sr6fayn1YD/CqVp4PtbN1lZI1KfcVFxt+ldfcpFFl2k2iqcM4uc+UAwzwapyla1yo04N81iukYt7aQbcgrxmvPtZsEubqRXXGWr1NvJW3feRuxiuG1RUmumaDA29alXTLlyyjYwItAs0t9ptoWTujLx9ali0S2VdkVtAgHZVrfsPJulAON44INW3tYoiCox61UqkupnGhT3RzNxbrbxbABj2rm0jWO9vhtGZMYP4f/XrqtTOZCAcisS0tJb3UY0wAGmEagDk5IFEWc1RJVPQ90+FWly6b4HtzOMPcu0+PQHgfoM121RWtulpaQ28ShY4kVFA7ADFS17EI8sUjxJy5pOQUUUVRIUUUUAFFFFABRRRQB5/4iU2d5cGZSN8m6M9jk8VTW68pMV3ut2gvtEvYPLLu0LbAOu7HGPfOK82wZIQSCpZRweCDXk4ml7OV11PYwldzjZ9Dndc1hrq+W0jk2rnDt6D0+tWru+0+HTxa+e0bhRgr3+tcXrej6ql/HNGsjQ+YxkER+cnP+H8q39GvNN1ZZI4NOkeeADetxgSL1wcZ6df1oUFbmNlVldqWg6HUZY45Eh3uTwAzkr9RnOOK4u+vbq21cPcSyruOcjPA9h0r1BrLUFRfL0uFVztAbH07VzOtWL+aWv7G2y3yZJHoTVRlG5MlC11IyLfXLS3li2zjDHO7Pf3rqhfCe3DAjPtXlWo28OpzLDptrcK5b738Fdl4UsNRtdJl+35UR/KmT1FKpTUY3FCvNytbQmvJN0hOa0fAOnzav4ksGtgHjt5lnmbOQoVs/rjArHuiQjnuc4r074Z/DLVfBMs0s+txyRXTJJNBDb7WZlDYUsT90bycY645qsPS53fsc2JruDsup6hRRRXpnmhRRRQAUUUUAFFFFABRRRQAVwXiWy+xaqz7f3U/zr9e4/Pn8a72uf8AGMHm6EXAG+KRWXP5Y/WsMTBTpvyN8PUcKiaOLjgSSXJAIHNQ3ejWFxKJ5LYM2CN6cMAeoyOcUkE4yME46VfeJnT5GxkV5kW4s92E00ZVzFbtEkDXEnlK2/lyOQMDPr2/KubvrXTvPZ44xJIesj/MfzPNat/o11LL8rKFPUk1BHpa25bdhiDjr3raUtBxb6QsZcNlbwgysAoHJNXLi7X7IIhwKZqEkcEBRiCW4xWPJcgRM7EAAZrHVmVSSWhc0Exz+NdGs3ha4WW7UtGvZRzn6DGT+NfR1fMvg7xTZ+G/FUWtakJDbFWiJQZKBuAcV9H6bqdlq9hFfafcJcW0oykiHg/4H2r0sLG0DxK8r1NS3RRRXQZBRRRQAUUUUAFFFFABRRSFgDjv6UALXmHxI8Qywalp9lHIUgF0iSc8Nng5+mf0r0x3KxswHQE818/fFaSWLSIr9eWjuUfPvnNdNGiqkJt9EzjxNZwqUorrJfgzoLnfCvmou4dSBSW2uIRgHOByp4I+tWbOVLq2R1IZGXINZep6UrN5kfDZ6g4r56Mk9JH1E4yj70S/PqUEkeQ4w3XnpWPfalGq/Ju4HUVnPZTgYD8+hrC1A3yMUbZ6dDV8kWS8RVsPvr0TOZJH2RofvHuay5biS/xFGpWBev8Atf8A1qVbCS4cNMxYj1/pWhHAsUQKjim2lsZRjKTvI53xCoTTGXoMr/Out+DPjWbRNUGn3EzGymYLIhPC54DD6d/auR8TtusmQeo/nVLwUjya30O2ONmY9sV62WpTtTfU8nNrwTqL7Op9rg5GR0orn/B2sjWPDNjPIcT+XscE8kqSufxxmugpSVm0+goSU4qS6hRRRSKCiiigApC3YcmkwT149qcBigBuCepx9KUADoKWigBsn+rb6GvJfEukxa1pF1YyjKyD8j6ivW25Uj14rzmUETOpGCCQa9LL7e8mePmra5GvP9DhPCF5NBaf2bd8T2p8s+4HQ11jASLz371ia5okovF1HT8ecOJY+m9f8an06/3rslDI44KtwRXgZjgpYeq2l7r2Z9RlePji6Ku/eW6G3tmxBx+BFctc6e5nLEsfXNdtLIrAhX5+tYl4pYn5h+dccWztlHUwBDg4x0qK7YImO4rSaJUBY81kzQT305itoyx7nsPrWtKlOrNRgrtkVakKMHObskchrJe6uEt4lLux4VRkmul0TR20HS384D7ZdcuB/AvYVuaboVvpQaVgJLlvvSEc/QegpIojqOuW1seRLMkf5kCvs8DlqwkPa1H71vuPgsxzZ46p7Ckvdv8Af/wD1PwtbGz8N2MeMER7iD2LfN/WuotrudcAnev+1/jVSGERxxjaBknj6cD9MVbAr5yTbk5dz6iMFGCj2NCO5STg/K3oamrKqaO5eMYPI96al3E4PoX6KjjnSQcHn0NFVdGZJRRRTAKKKKAENeeXh/025x/z1b+Zr0M9K82uHL3M0gx8zlvpk16OXL3pHkZs/divUrykCTGe2apXMETxPLKViVRw54xT5riQybbSE3Ex6tj5RWnY+EZ9SiW4uZnMwUgxv90g9QPSu+tWoqPJPW/Q4sLhsQ2p0/dt1OSVJbvd9llDKOA7Hbn6Zpn2KQvtlcA+p71Fc6PLazvayQySSiQxReW4ByDjr09PzqtqtpqFtIomCBcbRht2Mds1hPI8FKaUJNXOunxBj4wblFO27/4Y0JLSGZfKiZWbGWAb5sfTrTlEFomyNdpHbFdD4Y8MtLpFvMUJmmUsxxg9eB9KXW/C90iF0BZlHOOo/wAa1wP1TDVHSireb3ZlmX17F0lVk7+S2RyM0vmE/SpvBNn9p8W2hYZCOW/IE1UkhkicqwOe9dP8OrbPiJnxykTuP5f1r1sdZYeUl2Z4WXJvFQT7o9KePBj78Ej9KUA1O0RMyqo+5GP8/pSbSDgivh3ufoSehFtpwX1qwYiU7UiIMc9aVg5iAxA0VbMZb2oo5RcyJqKKK1MQooooAK8+lsYp9bubdy3lRyEBQcD8aKK6aEmozt2OTExUpwujr9P061giURwqOPStEKqjCgD6UUVzs6zyPxMzRa1dMhKlZWYEdjuzVC7nbVI984RNrYCxKFGcdfrRRX1dFK1N9bHx1WTtVjfS563osCRaNYhB/wAu8f8A6CKszQxyKdy/jRRXy8377PsKfwo43XNEspg0pj2yYzuXv9fWqfgBA+qTv0IhI/UUUV6sJSeDndnjVYRjj4WR3qsf7QkHby1/manIoorxD3AHQ1EvDmiik9xomHSiiiqIP//Z",
-      "stats": [
-        {
-          "title": "Partidos",
-          "rows": [
-            [
-              "Convocados",
-              "13"
-            ],
-            [
-              "Titular",
-              "1"
-            ],
-            [
-              "Suplente",
-              "12"
-            ],
-            [
-              "Jugados",
-              "6"
-            ]
-          ]
-        },
-        {
-          "title": "Sanciones",
-          "rows": [
-            [
-              "Total",
-              "0"
-            ],
-            [
-              "Tarjeta amarilla",
-              "0"
-            ],
-            [
-              "Doble tarjeta amarilla",
-              "0"
-            ],
-            [
-              "Tarjeta roja",
-              "0"
-            ]
-          ]
-        },
-        {
-          "title": "Goles",
-          "rows": [
-            [
-              "Total",
-              "4"
-            ],
-            [
-              "Goles por partido",
-              "0.3"
-            ]
-          ]
-        }
-      ],
-      "profile_updated_at": "2026-12-11T03:33:30.753717+00:00",
+      "profile_updated_at": "2026-11-10T17:57:14.020532+00:00",
       "competition_summary": {
         "goals": 1,
         "starts": 0,
