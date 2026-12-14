@@ -867,7 +867,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-13T17:47:22.461161+00:00"
+      "profile_updated_at": "2026-12-14T07:59:31.653359+00:00"
     },
     {
       "id": "f838ece15e3538c5",
@@ -939,7 +939,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-13T17:47:27.431709+00:00"
+      "profile_updated_at": "2026-12-14T07:59:36.651452+00:00"
     },
     {
       "id": "0c16b5d0924b7a4b",
@@ -1011,7 +1011,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-13T17:47:28.425148+00:00"
+      "profile_updated_at": "2026-12-14T07:59:37.653666+00:00"
     },
     {
       "id": "bee97184b55b657c",
@@ -1083,7 +1083,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-13T17:47:23.459534+00:00"
+      "profile_updated_at": "2026-12-14T07:59:32.637844+00:00"
     },
     {
       "id": "2d36bd5f5039b774",
@@ -1170,7 +1170,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-13T17:47:26.462087+00:00"
+      "profile_updated_at": "2026-12-14T07:59:35.645761+00:00"
     },
     {
       "id": "2ec53c19d10d8e5d",
@@ -1242,7 +1242,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-13T17:47:24.436655+00:00"
+      "profile_updated_at": "2026-12-14T07:59:33.674206+00:00"
     },
     {
       "id": "09762d1481344445",
@@ -1314,7 +1314,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-13T17:47:25.429199+00:00"
+      "profile_updated_at": "2026-12-14T07:59:34.633189+00:00"
     },
     {
       "id": "8dc0488ae5a81745",
@@ -1386,7 +1386,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-13T17:47:29.471866+00:00"
+      "profile_updated_at": "2026-12-14T07:59:38.682551+00:00"
     },
     {
       "id": "01e5d9f1ec165052",
@@ -1458,7 +1458,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-13T17:47:30.415497+00:00"
+      "profile_updated_at": "2026-12-14T07:59:39.653606+00:00"
     },
     {
       "id": "f1411d848643ec49",
@@ -1530,7 +1530,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-13T17:47:31.412876+00:00"
+      "profile_updated_at": "2026-12-14T07:59:40.630423+00:00"
     },
     {
       "id": "ccb36487926c6a29",
@@ -1545,7 +1545,64 @@
         "team": "C.D. ALCALA DE GUADAIRA F.S.",
         "source": "actas oficiales RFAF"
       },
-      "stats": []
+      "stats": [
+        {
+          "title": "Partidos",
+          "rows": [
+            [
+              "Convocados",
+              "13"
+            ],
+            [
+              "Titular",
+              "1"
+            ],
+            [
+              "Suplente",
+              "12"
+            ],
+            [
+              "Jugados",
+              "10"
+            ]
+          ]
+        },
+        {
+          "title": "Sanciones",
+          "rows": [
+            [
+              "Total",
+              "2"
+            ],
+            [
+              "Tarjeta amarilla",
+              "2"
+            ],
+            [
+              "Doble tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Tarjeta roja",
+              "0"
+            ]
+          ]
+        },
+        {
+          "title": "Goles",
+          "rows": [
+            [
+              "Total",
+              "0"
+            ],
+            [
+              "Goles por partido",
+              "0.0"
+            ]
+          ]
+        }
+      ],
+      "profile_updated_at": "2026-12-14T07:59:41.634155+00:00"
     },
     {
       "id": "e94c43229849f308",
@@ -1560,7 +1617,64 @@
         "team": "C.D. ALCALA DE GUADAIRA F.S.",
         "source": "actas oficiales RFAF"
       },
-      "stats": []
+      "stats": [
+        {
+          "title": "Partidos",
+          "rows": [
+            [
+              "Convocados",
+              "6"
+            ],
+            [
+              "Titular",
+              "0"
+            ],
+            [
+              "Suplente",
+              "6"
+            ],
+            [
+              "Jugados",
+              "4"
+            ]
+          ]
+        },
+        {
+          "title": "Sanciones",
+          "rows": [
+            [
+              "Total",
+              "0"
+            ],
+            [
+              "Tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Doble tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Tarjeta roja",
+              "0"
+            ]
+          ]
+        },
+        {
+          "title": "Goles",
+          "rows": [
+            [
+              "Total",
+              "3"
+            ],
+            [
+              "Goles por partido",
+              "0.5"
+            ]
+          ]
+        }
+      ],
+      "profile_updated_at": "2026-12-14T07:59:42.631178+00:00"
     },
     {
       "id": "3d84e083841feaf4",
@@ -1573,11 +1687,11 @@
           "rows": [
             [
               "Convocados",
-              "11"
+              "12"
             ],
             [
               "Titular",
-              "2"
+              "3"
             ],
             [
               "Suplente",
@@ -1585,7 +1699,7 @@
             ],
             [
               "Jugados",
-              "9"
+              "10"
             ]
           ]
         },
@@ -1594,11 +1708,11 @@
           "rows": [
             [
               "Total",
-              "2"
+              "3"
             ],
             [
               "Tarjeta amarilla",
-              "3"
+              "4"
             ],
             [
               "Doble tarjeta amarilla",
@@ -1624,7 +1738,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-08T07:48:44.889258+00:00",
+      "profile_updated_at": "2026-12-14T07:59:43.646284+00:00",
       "competition_summary": {
         "goals": 3,
         "starts": 3,
