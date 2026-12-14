@@ -2367,26 +2367,6 @@
     {
       "id": "48466109-15-7",
       "round": 15,
-      "home": "HAMAR CLUB DEPORTIVO GSPORT CIUDAD INMOBILIARIA",
-      "away": "C.D. DECORSENECA",
-      "home_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000844206_20201013_014741.jpg",
-      "away_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000978449_a90c0f5e_dc3c_426b_827e_377b068aa927_copia.JPG",
-      "date": "2026-12-20",
-      "time": "",
-      "venue": "Bormujos - PABELLON JUAN MANUEL ACEVEDO (Pabellón)",
-      "state": "Programado",
-      "played": false,
-      "home_score": null,
-      "away_score": null,
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=48466108&CodGrupo=48466109&CodTemporada=22&CodJornada=15",
-      "date_provisional": false,
-      "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=1013915",
-      "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=20710155",
-      "acta_url": ""
-    },
-    {
-      "id": "48466109-15-8",
-      "round": 15,
       "home": "C.D. LA PALMA F.S. SMURFIT WESTROCK",
       "away": "C.D. OLIMPIC DE TRIANA",
       "home_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001802982_LA_PALMA_F__TBOL_SALA_LOGO_COLOR_1.jpg",
@@ -2402,6 +2382,26 @@
       "date_provisional": false,
       "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=613617",
       "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=1009518",
+      "acta_url": ""
+    },
+    {
+      "id": "48466109-15-8",
+      "round": 15,
+      "home": "HAMAR CLUB DEPORTIVO GSPORT CIUDAD INMOBILIARIA",
+      "away": "C.D. DECORSENECA",
+      "home_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000844206_20201013_014741.jpg",
+      "away_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000978449_a90c0f5e_dc3c_426b_827e_377b068aa927_copia.JPG",
+      "date": "2026-12-20",
+      "time": "",
+      "venue": "Bormujos - PABELLON JUAN MANUEL ACEVEDO (Pabellón)",
+      "state": "Programado",
+      "played": false,
+      "home_score": null,
+      "away_score": null,
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=48466108&CodGrupo=48466109&CodTemporada=22&CodJornada=15",
+      "date_provisional": false,
+      "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=1013915",
+      "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=20710155",
       "acta_url": ""
     },
     {
@@ -7870,7 +7870,7 @@
   "season": "2026-2027",
   "team": "C.D. APAGA Y VAMONOS RAVI OBRAS & SERVICIOS",
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=48466108&CodGrupo=48466109&CodTemporada=22",
-  "updated_at": "2026-12-13T17:41:36.963980+00:00",
+  "updated_at": "2026-12-14T07:52:41.223820+00:00",
   "rounds": [
     1,
     2,
@@ -8815,7 +8815,7 @@
     }
   ],
   "staff_source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=2137495",
-  "staff_updated_at": "2026-12-13T17:41:37.869590+00:00",
+  "staff_updated_at": "2026-12-14T07:52:42.083753+00:00",
   "staff_status": "verified",
   "details_status": "verified"
 }

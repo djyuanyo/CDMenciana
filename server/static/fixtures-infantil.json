@@ -807,6 +807,26 @@
     {
       "id": "49520774-9-1",
       "round": 9,
+      "home": "C. D. ALBENDÍN CAPRICHO DEL GUADAJOZ",
+      "away": "C. D. FÚTBOL SALA LUQUE",
+      "home_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001585668_FB_IMG_1725613168543_2.jpg",
+      "away_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001362321_Escudo_C.D._F_tbol_Sala_Luque.jpg",
+      "date": "2026-12-20",
+      "time": "",
+      "venue": "Pabellón Baena - ALBENDIN (PABELLON)",
+      "state": "Programado",
+      "played": false,
+      "home_score": null,
+      "away_score": null,
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=49520234&CodGrupo=49520774&CodTemporada=22&CodJornada=9",
+      "date_provisional": false,
+      "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=34387430",
+      "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=48925003",
+      "acta_url": ""
+    },
+    {
+      "id": "49520774-9-2",
+      "round": 9,
       "home": "C.D. BOCA F.S. PRIEGO",
       "away": "C.D. ENCINAS REALES C.F.",
       "home_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000225701_Escudo_Boca_blanco_Linea.jpg",
@@ -825,7 +845,7 @@
       "acta_url": ""
     },
     {
-      "id": "49520774-9-2",
+      "id": "49520774-9-3",
       "round": 9,
       "home": "C.D. TOXAR",
       "away": "C.D. MIRAGENIL F.S. CODIMAR",
@@ -845,7 +865,7 @@
       "acta_url": ""
     },
     {
-      "id": "49520774-9-3",
+      "id": "49520774-9-4",
       "round": 9,
       "home": "C.D. CABRA F.S.",
       "away": "C.D. ASOC. JUVENIL PALENCIANA",
@@ -882,26 +902,6 @@
       "date_provisional": false,
       "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=34035588",
       "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=34369965",
-      "acta_url": ""
-    },
-    {
-      "id": "49520774-9-5",
-      "round": 9,
-      "home": "C. D. ALBENDÍN CAPRICHO DEL GUADAJOZ",
-      "away": "C. D. FÚTBOL SALA LUQUE",
-      "home_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001585668_FB_IMG_1725613168543_2.jpg",
-      "away_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001362321_Escudo_C.D._F_tbol_Sala_Luque.jpg",
-      "date": "2026-12-20",
-      "time": "",
-      "venue": "Pabellón Baena - ALBENDIN (PABELLON)",
-      "state": "Programado",
-      "played": false,
-      "home_score": null,
-      "away_score": null,
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=49520234&CodGrupo=49520774&CodTemporada=22&CodJornada=9",
-      "date_provisional": false,
-      "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=34387430",
-      "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=48925003",
       "acta_url": ""
     },
     {
@@ -3360,7 +3360,7 @@
   "season": "2026-2027",
   "team": "C.D. MENCIANA CENTRO CICLOTURISTA SUBBETICA",
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=49520234&CodGrupo=49520774&CodTemporada=22",
-  "updated_at": "2026-12-13T16:25:50.391410+00:00",
+  "updated_at": "2026-12-14T07:53:04.800716+00:00",
   "rounds": [
     1,
     2,
@@ -3942,7 +3942,7 @@
     }
   ],
   "staff_source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=34369965",
-  "staff_updated_at": "2026-12-04T17:09:26.053526+00:00",
-  "staff_status": "cached",
+  "staff_updated_at": "2026-12-14T07:53:05.246425+00:00",
+  "staff_status": "verified",
   "details_status": "verified"
 }
