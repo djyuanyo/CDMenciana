@@ -1274,10 +1274,10 @@
       "date": "2026-12-15",
       "time": "21:00",
       "venue": "Cádiz - Francisco Blanca Pabellon",
-      "state": "Programado",
-      "played": false,
-      "home_score": null,
-      "away_score": null,
+      "state": "Finalizado",
+      "played": true,
+      "home_score": 1,
+      "away_score": 5,
       "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=48466108&CodGrupo=48466109&CodTemporada=22&CodJornada=8",
       "date_provisional": false,
       "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPrevio?cod_primaria=1000120&CodActa=2817241",
@@ -2247,12 +2247,32 @@
     {
       "id": "48466109-15-1",
       "round": 15,
+      "home": "C.D. UNION DEPORTIVA LOS AMIGOS",
+      "away": "U.D. ALCHOYANO",
+      "home_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0002218155_escudo.jpg",
+      "away_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001162576_PCD_UD_ALCHOYANO___3288.jpg",
+      "date": "2026-12-19",
+      "time": "12:30",
+      "venue": "Puerto Real - PABELLON SALA DE BARRIO (RIO SAN PEDRO)",
+      "state": "Programado",
+      "played": false,
+      "home_score": null,
+      "away_score": null,
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=48466108&CodGrupo=48466109&CodTemporada=22&CodJornada=15",
+      "date_provisional": false,
+      "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=24433997",
+      "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=328819",
+      "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPrevio?cod_primaria=1000120&CodActa=2645876"
+    },
+    {
+      "id": "48466109-15-2",
+      "round": 15,
       "home": "C.D. LA PALMA F.S. SMURFIT WESTROCK",
       "away": "C.D. OLIMPIC DE TRIANA",
       "home_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001802982_LA_PALMA_F__TBOL_SALA_LOGO_COLOR_1.jpg",
       "away_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001375486_Escudo_Olimpic.jpg",
-      "date": "2026-12-20",
-      "time": "",
+      "date": "2026-12-19",
+      "time": "17:20",
       "venue": "LA PALMA DEL CONDADO PABELLÓN MUNICIPAL (Pabellón)",
       "state": "Programado",
       "played": false,
@@ -2271,8 +2291,8 @@
       "away": "C.D. DEPORTE Y OCIO (ADYO)",
       "home_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000296951_Escudo_oficial_Apaga_y_Vamonos.JPG",
       "away_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0002205899_logo_ADYO_512x512.jpg",
-      "date": "2026-12-20",
-      "time": "",
+      "date": "2026-12-19",
+      "time": "18:30",
       "venue": "Doña Mencia - PMD ALCALDE JULIO PRIEGO (PABELLON)",
       "state": "Programado",
       "played": false,
@@ -2282,17 +2302,17 @@
       "date_provisional": false,
       "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=2137495",
       "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=5907625",
-      "acta_url": ""
+      "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPrevio?cod_primaria=1000120&CodActa=2645883"
     },
     {
-      "id": "48466109-15-3",
+      "id": "48466109-15-4",
       "round": 15,
       "home": "C.D. SANTAELLA 2010",
       "away": "C.D. ALCALA DE GUADAIRA F.S.",
       "home_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000818866_escudo_c.d._santaella_2010__1_.jpg",
       "away_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/01875.png",
-      "date": "2026-12-20",
-      "time": "",
+      "date": "2026-12-19",
+      "time": "19:00",
       "venue": "Santaella - PABELLON MUNICIPAL FELIPE REYES SANTAELLA",
       "state": "Programado",
       "played": false,
@@ -2302,17 +2322,17 @@
       "date_provisional": false,
       "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=436620",
       "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=187515",
-      "acta_url": ""
+      "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPrevio?cod_primaria=1000120&CodActa=2645880"
     },
     {
-      "id": "48466109-15-4",
+      "id": "48466109-15-5",
       "round": 15,
       "home": "CIRCULO MERCANTIL E INDUSTRIAL",
       "away": "C.D. ISLEÑO SAN FERNANDO F.S.",
       "home_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001744093_Logo.jpg",
       "away_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001284111_logo_isle_90_.png",
-      "date": "2026-12-20",
-      "time": "",
+      "date": "2026-12-19",
+      "time": "19:30",
       "venue": "Sevilla - MAR DE PLATA (Pabellón)",
       "state": "Programado",
       "played": false,
@@ -2323,26 +2343,6 @@
       "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPrevio?cod_primaria=1000120&CodActa=2645878",
       "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=181715",
       "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=2065721"
-    },
-    {
-      "id": "48466109-15-5",
-      "round": 15,
-      "home": "C.D. UNION DEPORTIVA LOS AMIGOS",
-      "away": "U.D. ALCHOYANO",
-      "home_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0002218155_escudo.jpg",
-      "away_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001162576_PCD_UD_ALCHOYANO___3288.jpg",
-      "date": "2026-12-20",
-      "time": "",
-      "venue": "Puerto Real - PABELLON SALA DE BARRIO (RIO SAN PEDRO)",
-      "state": "Programado",
-      "played": false,
-      "home_score": null,
-      "away_score": null,
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=48466108&CodGrupo=48466109&CodTemporada=22&CodJornada=15",
-      "date_provisional": false,
-      "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=24433997",
-      "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=328819",
-      "acta_url": ""
     },
     {
       "id": "48466109-15-6",
@@ -2372,7 +2372,7 @@
       "home_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000844206_20201013_014741.jpg",
       "away_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000978449_a90c0f5e_dc3c_426b_827e_377b068aa927_copia.JPG",
       "date": "2026-12-20",
-      "time": "",
+      "time": "11:00",
       "venue": "Bormujos - PABELLON JUAN MANUEL ACEVEDO (Pabellón)",
       "state": "Programado",
       "played": false,
@@ -2392,7 +2392,7 @@
       "home_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001254_04404.jpg",
       "away_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000287509_IMG_0133.JPG",
       "date": "2026-12-20",
-      "time": "",
+      "time": "13:00",
       "venue": "Córdoba - PABELLON VISTALEGRE (FS)",
       "state": "Programado",
       "played": false,
@@ -2402,7 +2402,7 @@
       "date_provisional": false,
       "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=12931043",
       "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=625715",
-      "acta_url": ""
+      "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPrevio?cod_primaria=1000120&CodActa=2645879"
     },
     {
       "id": "48466109-16",
@@ -4610,20 +4610,20 @@
       "average": 1.4286
     },
     {
+      "name": "ROLDAN AGUILERA, JESUS",
+      "team": "C.D. OLIMPIC DE TRIANA",
+      "played": 12,
+      "goals": 18,
+      "penalties": 0,
+      "average": 1.5
+    },
+    {
       "name": "LEÑA FERNÁNDEZ, SAMUEL",
       "team": "C.D. DECORSENECA",
       "played": 13,
       "goals": 17,
       "penalties": 0,
       "average": 1.3077
-    },
-    {
-      "name": "ROLDAN AGUILERA, JESUS",
-      "team": "C.D. OLIMPIC DE TRIANA",
-      "played": 12,
-      "goals": 16,
-      "penalties": 0,
-      "average": 1.3333
     },
     {
       "name": "MORENO PEREZ, SANTOS",
@@ -4844,10 +4844,10 @@
     {
       "name": "SUAZO TORRES, ALEJANDRO",
       "team": "CD CÁDIZ FUTSAL YOU ASESORÍA",
-      "played": 9,
+      "played": 10,
       "goals": 7,
       "penalties": 0,
-      "average": 0.7778
+      "average": 0.7
     },
     {
       "name": "GARCIA PERALTA, ADRIAN",
@@ -5148,10 +5148,10 @@
     {
       "name": "CEPERO ANGERIZ, MARIO",
       "team": "CD CÁDIZ FUTSAL YOU ASESORÍA",
-      "played": 13,
+      "played": 14,
       "goals": 5,
       "penalties": 0,
-      "average": 0.3846
+      "average": 0.3571
     },
     {
       "name": "POZO PEÑA, CANDIDO",
@@ -5234,6 +5234,14 @@
       "average": 0.3636
     },
     {
+      "name": "ARRIAZA FRANCO, JORGE",
+      "team": "CD CÁDIZ FUTSAL YOU ASESORÍA",
+      "played": 11,
+      "goals": 4,
+      "penalties": 0,
+      "average": 0.3636
+    },
+    {
       "name": "VERANO VALENCIA, JESUS",
       "team": "U.D. ALCHOYANO",
       "played": 12,
@@ -5306,14 +5314,6 @@
       "average": 0.375
     },
     {
-      "name": "DOPICO UROZ, JESUS VICENTE",
-      "team": "CD CÁDIZ FUTSAL YOU ASESORÍA",
-      "played": 8,
-      "goals": 3,
-      "penalties": 0,
-      "average": 0.375
-    },
-    {
       "name": "VEGA CORBELLA, FRANCISCO",
       "team": "C.D. UNION DEPORTIVA LOS AMIGOS",
       "played": 8,
@@ -5324,6 +5324,14 @@
     {
       "name": "RGUIGUE MEKLAA, SOUFIANE",
       "team": "C.D. LA PALMA F.S. SMURFIT WESTROCK",
+      "played": 9,
+      "goals": 3,
+      "penalties": 0,
+      "average": 0.3333
+    },
+    {
+      "name": "DOPICO UROZ, JESUS VICENTE",
+      "team": "CD CÁDIZ FUTSAL YOU ASESORÍA",
       "played": 9,
       "goals": 3,
       "penalties": 0,
@@ -5466,14 +5474,6 @@
       "average": 0.2727
     },
     {
-      "name": "ARRIAZA FRANCO, JORGE",
-      "team": "CD CÁDIZ FUTSAL YOU ASESORÍA",
-      "played": 11,
-      "goals": 3,
-      "penalties": 0,
-      "average": 0.2727
-    },
-    {
       "name": "GARCIA CUESTA, EMILIO",
       "team": "C.D. DECORSENECA",
       "played": 11,
@@ -5492,6 +5492,14 @@
     {
       "name": "CARMONA CARMONA, ALEJANDRO",
       "team": "C.D. DEPORTE Y OCIO (ADYO)",
+      "played": 13,
+      "goals": 3,
+      "penalties": 0,
+      "average": 0.2308
+    },
+    {
+      "name": "BUEZAS HUMANES, GONZALO",
+      "team": "C.D. OLIMPIC DE TRIANA",
       "played": 13,
       "goals": 3,
       "penalties": 0,
@@ -5554,20 +5562,20 @@
       "average": 0.5
     },
     {
-      "name": "AL LAL GRIMALDI, JOSE LUIS",
-      "team": "CD CÁDIZ FUTSAL YOU ASESORÍA",
-      "played": 5,
-      "goals": 2,
-      "penalties": 0,
-      "average": 0.4
-    },
-    {
       "name": "GOMEZ VERDUGO, JOSE",
       "team": "C.D. SANTAELLA 2010",
       "played": 5,
       "goals": 2,
       "penalties": 0,
       "average": 0.4
+    },
+    {
+      "name": "AL LAL GRIMALDI, JOSE LUIS",
+      "team": "CD CÁDIZ FUTSAL YOU ASESORÍA",
+      "played": 6,
+      "goals": 2,
+      "penalties": 0,
+      "average": 0.3333
     },
     {
       "name": "ENRIQUEZ GONZALEZ, JOSE LUIS",
@@ -5634,6 +5642,22 @@
       "average": 0.2
     },
     {
+      "name": "GIL MARTIN, JAVIER JACOB",
+      "team": "C.D. OLIMPIC DE TRIANA",
+      "played": 10,
+      "goals": 2,
+      "penalties": 0,
+      "average": 0.2
+    },
+    {
+      "name": "GOMEZ FERNANDEZ, ALVARO",
+      "team": "C.D. OLIMPIC DE TRIANA",
+      "played": 10,
+      "goals": 2,
+      "penalties": 0,
+      "average": 0.2
+    },
+    {
       "name": "JIMENEZ MÁRQUEZ, AGUSTÍN",
       "team": "C.D. SANTAELLA 2010",
       "played": 11,
@@ -5652,14 +5676,6 @@
     {
       "name": "RODRIGUEZ BLANCO, JESUS",
       "team": "C.D. DECORSENECA",
-      "played": 12,
-      "goals": 2,
-      "penalties": 0,
-      "average": 0.1667
-    },
-    {
-      "name": "BUEZAS HUMANES, GONZALO",
-      "team": "C.D. OLIMPIC DE TRIANA",
       "played": 12,
       "goals": 2,
       "penalties": 0,
@@ -5962,14 +5978,6 @@
       "average": 0.125
     },
     {
-      "name": "GIL MARTIN, JAVIER JACOB",
-      "team": "C.D. OLIMPIC DE TRIANA",
-      "played": 9,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.1111
-    },
-    {
       "name": "JIMENEZ PEÑA, ALEJANDRO",
       "team": "C.D. BENALUP",
       "played": 9,
@@ -5980,14 +5988,6 @@
     {
       "name": "FLOR GARCIA, RAUL",
       "team": "C.D. BENALUP",
-      "played": 9,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.1111
-    },
-    {
-      "name": "FERNANDEZ MATEO, IGNACIO",
-      "team": "C.D. OLIMPIC DE TRIANA",
       "played": 9,
       "goals": 1,
       "penalties": 0,
@@ -6026,14 +6026,6 @@
       "average": 0.1111
     },
     {
-      "name": "MARTIN RODRIGO, JUAN CARLOS",
-      "team": "C.D. OLIMPIC DE TRIANA",
-      "played": 10,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.1
-    },
-    {
       "name": "CABEZAS CORDOBA, FRANCISCO MANUEL",
       "team": "C.D. APAGA Y VAMONOS RAVI OBRAS & SERVICIOS",
       "played": 10,
@@ -6050,16 +6042,16 @@
       "average": 0.1
     },
     {
-      "name": "LEDESMA REVUELTO, MARIO DANIEL",
-      "team": "C.D. DECORSENECA",
+      "name": "FERNANDEZ MATEO, IGNACIO",
+      "team": "C.D. OLIMPIC DE TRIANA",
       "played": 10,
       "goals": 1,
       "penalties": 0,
       "average": 0.1
     },
     {
-      "name": "GOMEZ FERNANDEZ, ALVARO",
-      "team": "C.D. OLIMPIC DE TRIANA",
+      "name": "LEDESMA REVUELTO, MARIO DANIEL",
+      "team": "C.D. DECORSENECA",
       "played": 10,
       "goals": 1,
       "penalties": 0,
@@ -6084,6 +6076,14 @@
     {
       "name": "GOMEZ ROSA, MIGUEL",
       "team": "C.D. SANTAELLA 2010",
+      "played": 11,
+      "goals": 1,
+      "penalties": 0,
+      "average": 0.0909
+    },
+    {
+      "name": "MARTIN RODRIGO, JUAN CARLOS",
+      "team": "C.D. OLIMPIC DE TRIANA",
       "played": 11,
       "goals": 1,
       "penalties": 0,
@@ -7870,7 +7870,7 @@
   "season": "2026-2027",
   "team": "C.D. APAGA Y VAMONOS RAVI OBRAS & SERVICIOS",
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=48466108&CodGrupo=48466109&CodTemporada=22",
-  "updated_at": "2026-12-15T05:06:38.869566+00:00",
+  "updated_at": "2026-12-15T22:15:55.436159+00:00",
   "rounds": [
     1,
     2,
@@ -8192,8 +8192,8 @@
       "away": "C.D. DEPORTE Y OCIO (ADYO)",
       "home_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000296951_Escudo_oficial_Apaga_y_Vamonos.JPG",
       "away_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0002205899_logo_ADYO_512x512.jpg",
-      "date": "2026-12-20",
-      "time": "",
+      "date": "2026-12-19",
+      "time": "18:30",
       "venue": "Doña Mencia - PMD ALCALDE JULIO PRIEGO (PABELLON)",
       "state": "Programado",
       "played": false,
@@ -8203,7 +8203,7 @@
       "date_provisional": false,
       "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=2137495",
       "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=5907625",
-      "acta_url": ""
+      "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPrevio?cod_primaria=1000120&CodActa=2645883"
     },
     {
       "id": "48466109-16",
@@ -8485,14 +8485,14 @@
     {
       "position": 1,
       "team": "C.D. OLIMPIC DE TRIANA",
-      "points": 31,
-      "played": 13,
-      "won": 10,
+      "points": 34,
+      "played": 14,
+      "won": 11,
       "drawn": 1,
       "lost": 2,
-      "gf": 65,
-      "ga": 30,
-      "gd": 35,
+      "gf": 70,
+      "ga": 31,
+      "gd": 39,
       "form": "G G E G G",
       "sanction": 0,
       "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001375486_Escudo_Olimpic.jpg"
@@ -8651,13 +8651,13 @@
       "position": 12,
       "team": "CD CÁDIZ FUTSAL YOU ASESORÍA",
       "points": 15,
-      "played": 13,
+      "played": 14,
       "won": 4,
       "drawn": 3,
-      "lost": 6,
-      "gf": 52,
-      "ga": 50,
-      "gd": 2,
+      "lost": 7,
+      "gf": 53,
+      "ga": 55,
+      "gd": -2,
       "form": "G P P P G",
       "sanction": 0,
       "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001363107_X_Escudo_CD_C_diz_Futsal2.png"
@@ -8815,7 +8815,7 @@
     }
   ],
   "staff_source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=2137495",
-  "staff_updated_at": "2026-12-15T05:06:39.847136+00:00",
+  "staff_updated_at": "2026-12-15T22:15:56.405751+00:00",
   "staff_status": "verified",
   "details_status": "verified"
 }
