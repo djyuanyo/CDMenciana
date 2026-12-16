@@ -2247,6 +2247,26 @@
     {
       "id": "48466109-15-1",
       "round": 15,
+      "home": "C.D. BENALUP",
+      "away": "CD CÁDIZ FUTSAL YOU ASESORÍA",
+      "home_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001011207_LOGO_CD_BENALUP.jpg",
+      "away_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001363107_X_Escudo_CD_C_diz_Futsal2.png",
+      "date": "2026-12-18",
+      "time": "21:30",
+      "venue": "Benalup-Casas Viejas - 28 DE FEBRERO PABELLON MPAL",
+      "state": "Programado",
+      "played": false,
+      "home_score": null,
+      "away_score": null,
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=48466108&CodGrupo=48466109&CodTemporada=22&CodJornada=15",
+      "date_provisional": false,
+      "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=4131731",
+      "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=33701154",
+      "acta_url": ""
+    },
+    {
+      "id": "48466109-15-2",
+      "round": 15,
       "home": "C.D. UNION DEPORTIVA LOS AMIGOS",
       "away": "U.D. ALCHOYANO",
       "home_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0002218155_escudo.jpg",
@@ -2265,7 +2285,7 @@
       "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=328819"
     },
     {
-      "id": "48466109-15-2",
+      "id": "48466109-15-3",
       "round": 15,
       "home": "C.D. LA PALMA F.S. SMURFIT WESTROCK",
       "away": "C.D. OLIMPIC DE TRIANA",
@@ -2305,7 +2325,7 @@
       "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=5907625"
     },
     {
-      "id": "48466109-15-4",
+      "id": "48466109-15-5",
       "round": 15,
       "home": "C.D. SANTAELLA 2010",
       "away": "C.D. ALCALA DE GUADAIRA F.S.",
@@ -2325,7 +2345,7 @@
       "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=187515"
     },
     {
-      "id": "48466109-15-5",
+      "id": "48466109-15-6",
       "round": 15,
       "home": "CIRCULO MERCANTIL E INDUSTRIAL",
       "away": "C.D. ISLEÑO SAN FERNANDO F.S.",
@@ -2343,26 +2363,6 @@
       "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPrevio?cod_primaria=1000120&CodActa=2645878",
       "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=181715",
       "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=2065721"
-    },
-    {
-      "id": "48466109-15-6",
-      "round": 15,
-      "home": "C.D. BENALUP",
-      "away": "CD CÁDIZ FUTSAL YOU ASESORÍA",
-      "home_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001011207_LOGO_CD_BENALUP.jpg",
-      "away_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001363107_X_Escudo_CD_C_diz_Futsal2.png",
-      "date": "2026-12-20",
-      "time": "",
-      "venue": "Benalup-Casas Viejas - 28 DE FEBRERO PABELLON MPAL",
-      "state": "Programado",
-      "played": false,
-      "home_score": null,
-      "away_score": null,
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=48466108&CodGrupo=48466109&CodTemporada=22&CodJornada=15",
-      "date_provisional": false,
-      "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=4131731",
-      "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=33701154",
-      "acta_url": ""
     },
     {
       "id": "48466109-15-7",
@@ -7870,7 +7870,7 @@
   "season": "2026-2027",
   "team": "C.D. APAGA Y VAMONOS RAVI OBRAS & SERVICIOS",
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=48466108&CodGrupo=48466109&CodTemporada=22",
-  "updated_at": "2026-12-16T01:12:08.680903+00:00",
+  "updated_at": "2026-12-16T09:53:43.148249+00:00",
   "rounds": [
     1,
     2,
@@ -8815,7 +8815,7 @@
     }
   ],
   "staff_source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=2137495",
-  "staff_updated_at": "2026-12-16T01:12:11.579246+00:00",
+  "staff_updated_at": "2026-12-16T09:53:44.135807+00:00",
   "staff_status": "verified",
   "details_status": "verified"
 }
