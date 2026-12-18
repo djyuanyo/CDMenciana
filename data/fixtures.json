@@ -2254,13 +2254,13 @@
       "date": "2026-12-18",
       "time": "21:30",
       "venue": "Benalup-Casas Viejas - 28 DE FEBRERO PABELLON MPAL",
-      "state": "Programado",
-      "played": false,
-      "home_score": null,
-      "away_score": null,
+      "state": "Finalizado",
+      "played": true,
+      "home_score": 4,
+      "away_score": 2,
       "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=48466108&CodGrupo=48466109&CodTemporada=22&CodJornada=15",
       "date_provisional": false,
-      "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPrevio?cod_primaria=1000120&CodActa=2645877",
+      "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2645877&cod_acta=2645877",
       "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=4131731",
       "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=33701154"
     },
@@ -4746,6 +4746,14 @@
       "average": 0.9091
     },
     {
+      "name": "RUIZ GONZALEZ, RAFAEL",
+      "team": "CD CÁDIZ FUTSAL YOU ASESORÍA",
+      "played": 12,
+      "goals": 10,
+      "penalties": 1,
+      "average": 0.8333
+    },
+    {
       "name": "MORALES RODRIGUEZ, IVAN",
       "team": "HAMAR CLUB DEPORTIVO GSPORT CIUDAD INMOBILIARIA",
       "played": 13,
@@ -4786,14 +4794,6 @@
       "average": 1.2857
     },
     {
-      "name": "RUIZ GONZALEZ, RAFAEL",
-      "team": "CD CÁDIZ FUTSAL YOU ASESORÍA",
-      "played": 11,
-      "goals": 9,
-      "penalties": 1,
-      "average": 0.8182
-    },
-    {
       "name": "BORJAS LOZANO, RAFAEL",
       "team": "C.D. SANTAELLA 2010",
       "played": 14,
@@ -4802,16 +4802,16 @@
       "average": 0.6429
     },
     {
-      "name": "MATEO RODRIGUEZ, FRANCISCO",
-      "team": "C.D. BENALUP",
-      "played": 8,
-      "goals": 8,
-      "penalties": 0,
-      "average": 1.0
-    },
-    {
       "name": "TOSINA LUQUE, DIEGO",
       "team": "C.D. CÓRDOBA FUTSAL PATRIMONIO",
+      "played": 9,
+      "goals": 8,
+      "penalties": 0,
+      "average": 0.8889
+    },
+    {
+      "name": "MATEO RODRIGUEZ, FRANCISCO",
+      "team": "C.D. BENALUP",
       "played": 9,
       "goals": 8,
       "penalties": 0,
@@ -4832,6 +4832,14 @@
       "goals": 8,
       "penalties": 0,
       "average": 0.8
+    },
+    {
+      "name": "ENRIQUEZ PEÑA, MANUEL JESUS",
+      "team": "C.D. BENALUP",
+      "played": 13,
+      "goals": 8,
+      "penalties": 0,
+      "average": 0.6154
     },
     {
       "name": "GUIJARRO VALLES, RAFAEL",
@@ -4994,14 +5002,6 @@
       "average": 0.5
     },
     {
-      "name": "ENRIQUEZ PEÑA, MANUEL JESUS",
-      "team": "C.D. BENALUP",
-      "played": 12,
-      "goals": 6,
-      "penalties": 0,
-      "average": 0.5
-    },
-    {
       "name": "BAJO PAVÉS, CARLOS",
       "team": "C.D. CÓRDOBA FUTSAL PATRIMONIO",
       "played": 12,
@@ -5074,14 +5074,6 @@
       "average": 0.5
     },
     {
-      "name": "COBELO DORADO, CHRISTIAN",
-      "team": "C.D. BENALUP",
-      "played": 10,
-      "goals": 5,
-      "penalties": 0,
-      "average": 0.5
-    },
-    {
       "name": "JULIAN PAEZ, SERGIO",
       "team": "C.D. UNION DEPORTIVA LOS AMIGOS",
       "played": 10,
@@ -5092,6 +5084,14 @@
     {
       "name": "DELIS LOPEZ, JOSE",
       "team": "C.D. DEPORTE Y OCIO (ADYO)",
+      "played": 11,
+      "goals": 5,
+      "penalties": 0,
+      "average": 0.4545
+    },
+    {
+      "name": "COBELO DORADO, CHRISTIAN",
+      "team": "C.D. BENALUP",
       "played": 11,
       "goals": 5,
       "penalties": 0,
@@ -5148,10 +5148,10 @@
     {
       "name": "CEPERO ANGERIZ, MARIO",
       "team": "CD CÁDIZ FUTSAL YOU ASESORÍA",
-      "played": 14,
+      "played": 15,
       "goals": 5,
       "penalties": 0,
-      "average": 0.3571
+      "average": 0.3333
     },
     {
       "name": "POZO PEÑA, CANDIDO",
@@ -5210,14 +5210,6 @@
       "average": 0.4444
     },
     {
-      "name": "VIGO PATRON, ALEJANDRO",
-      "team": "CD CÁDIZ FUTSAL YOU ASESORÍA",
-      "played": 10,
-      "goals": 4,
-      "penalties": 0,
-      "average": 0.4
-    },
-    {
       "name": "BERRO BARNETO, DANIEL",
       "team": "C.D. ALCALA DE GUADAIRA F.S.",
       "played": 10,
@@ -5234,8 +5226,16 @@
       "average": 0.3636
     },
     {
-      "name": "ARRIAZA FRANCO, JORGE",
+      "name": "VIGO PATRON, ALEJANDRO",
       "team": "CD CÁDIZ FUTSAL YOU ASESORÍA",
+      "played": 11,
+      "goals": 4,
+      "penalties": 0,
+      "average": 0.3636
+    },
+    {
+      "name": "BREA PARRADO, CHRISTIAN",
+      "team": "C.D. BENALUP",
       "played": 11,
       "goals": 4,
       "penalties": 0,
@@ -5244,6 +5244,14 @@
     {
       "name": "VERANO VALENCIA, JESUS",
       "team": "U.D. ALCHOYANO",
+      "played": 12,
+      "goals": 4,
+      "penalties": 0,
+      "average": 0.3333
+    },
+    {
+      "name": "ARRIAZA FRANCO, JORGE",
+      "team": "CD CÁDIZ FUTSAL YOU ASESORÍA",
       "played": 12,
       "goals": 4,
       "penalties": 0,
@@ -5330,14 +5338,6 @@
       "average": 0.3333
     },
     {
-      "name": "DOPICO UROZ, JESUS VICENTE",
-      "team": "CD CÁDIZ FUTSAL YOU ASESORÍA",
-      "played": 9,
-      "goals": 3,
-      "penalties": 0,
-      "average": 0.3333
-    },
-    {
       "name": "MONTERO MIRANDA, DIEGO",
       "team": "C.D. UNION DEPORTIVA LOS AMIGOS",
       "played": 9,
@@ -5378,24 +5378,16 @@
       "average": 0.3
     },
     {
-      "name": "RUIZ PEÑA, PABLO",
-      "team": "C.D. BENALUP",
-      "played": 10,
-      "goals": 3,
-      "penalties": 0,
-      "average": 0.3
-    },
-    {
-      "name": "BREA PARRADO, CHRISTIAN",
-      "team": "C.D. BENALUP",
-      "played": 10,
-      "goals": 3,
-      "penalties": 0,
-      "average": 0.3
-    },
-    {
       "name": "PEREZ CORTES, ANIBAL",
       "team": "HAMAR CLUB DEPORTIVO GSPORT CIUDAD INMOBILIARIA",
+      "played": 10,
+      "goals": 3,
+      "penalties": 0,
+      "average": 0.3
+    },
+    {
+      "name": "DOPICO UROZ, JESUS VICENTE",
+      "team": "CD CÁDIZ FUTSAL YOU ASESORÍA",
       "played": 10,
       "goals": 3,
       "penalties": 0,
@@ -5452,6 +5444,14 @@
     {
       "name": "SANCHEZ SANCHEZ, CARLOS",
       "team": "C.D. ISLEÑO SAN FERNANDO F.S.",
+      "played": 11,
+      "goals": 3,
+      "penalties": 0,
+      "average": 0.2727
+    },
+    {
+      "name": "RUIZ PEÑA, PABLO",
+      "team": "C.D. BENALUP",
       "played": 11,
       "goals": 3,
       "penalties": 0,
@@ -5570,22 +5570,6 @@
       "average": 0.4
     },
     {
-      "name": "AL LAL GRIMALDI, JOSE LUIS",
-      "team": "CD CÁDIZ FUTSAL YOU ASESORÍA",
-      "played": 6,
-      "goals": 2,
-      "penalties": 0,
-      "average": 0.3333
-    },
-    {
-      "name": "ENRIQUEZ GONZALEZ, JOSE LUIS",
-      "team": "C.D. BENALUP",
-      "played": 6,
-      "goals": 2,
-      "penalties": 0,
-      "average": 0.3333
-    },
-    {
       "name": "DELGADO ROMERO, ISRAEL",
       "team": "C.D. ISLEÑO SAN FERNANDO F.S.",
       "played": 6,
@@ -5596,6 +5580,22 @@
     {
       "name": "SUAREZ CARRERA, JOSE MANUEL",
       "team": "HAMAR CLUB DEPORTIVO GSPORT CIUDAD INMOBILIARIA",
+      "played": 7,
+      "goals": 2,
+      "penalties": 0,
+      "average": 0.2857
+    },
+    {
+      "name": "AL LAL GRIMALDI, JOSE LUIS",
+      "team": "CD CÁDIZ FUTSAL YOU ASESORÍA",
+      "played": 7,
+      "goals": 2,
+      "penalties": 0,
+      "average": 0.2857
+    },
+    {
+      "name": "ENRIQUEZ GONZALEZ, JOSE LUIS",
+      "team": "C.D. BENALUP",
       "played": 7,
       "goals": 2,
       "penalties": 0,
@@ -5644,6 +5644,14 @@
     {
       "name": "GIL MARTIN, JAVIER JACOB",
       "team": "C.D. OLIMPIC DE TRIANA",
+      "played": 10,
+      "goals": 2,
+      "penalties": 0,
+      "average": 0.2
+    },
+    {
+      "name": "FLOR GARCIA, RAUL",
+      "team": "C.D. BENALUP",
       "played": 10,
       "goals": 2,
       "penalties": 0,
@@ -5938,24 +5946,8 @@
       "average": 0.1429
     },
     {
-      "name": "BARRERA RODRIGUEZ, DAVID",
-      "team": "CD CÁDIZ FUTSAL YOU ASESORÍA",
-      "played": 7,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.1429
-    },
-    {
       "name": "MAQUEDA MIJES, MARCOS",
       "team": "C.D. OLIMPIC DE TRIANA",
-      "played": 8,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.125
-    },
-    {
-      "name": "ESTUDILLO CASTELLANO, MANUEL ALEJANDRO",
-      "team": "C.D. BENALUP",
       "played": 8,
       "goals": 1,
       "penalties": 0,
@@ -5978,15 +5970,15 @@
       "average": 0.125
     },
     {
-      "name": "JIMENEZ PEÑA, ALEJANDRO",
-      "team": "C.D. BENALUP",
-      "played": 9,
+      "name": "BARRERA RODRIGUEZ, DAVID",
+      "team": "CD CÁDIZ FUTSAL YOU ASESORÍA",
+      "played": 8,
       "goals": 1,
       "penalties": 0,
-      "average": 0.1111
+      "average": 0.125
     },
     {
-      "name": "FLOR GARCIA, RAUL",
+      "name": "ESTUDILLO CASTELLANO, MANUEL ALEJANDRO",
       "team": "C.D. BENALUP",
       "played": 9,
       "goals": 1,
@@ -6028,6 +6020,14 @@
     {
       "name": "CABEZAS CORDOBA, FRANCISCO MANUEL",
       "team": "C.D. APAGA Y VAMONOS RAVI OBRAS & SERVICIOS",
+      "played": 10,
+      "goals": 1,
+      "penalties": 0,
+      "average": 0.1
+    },
+    {
+      "name": "JIMENEZ PEÑA, ALEJANDRO",
+      "team": "C.D. BENALUP",
       "played": 10,
       "goals": 1,
       "penalties": 0,
@@ -6124,10 +6124,10 @@
     {
       "name": "VELA ACEDO, SERGIO",
       "team": "C.D. BENALUP",
-      "played": 13,
+      "played": 14,
       "goals": 1,
       "penalties": 0,
-      "average": 0.0769
+      "average": 0.0714
     },
     {
       "name": "BARROSO GONZÁLEZ, ENRIQUE",
@@ -7870,7 +7870,7 @@
   "season": "2026-2027",
   "team": "C.D. APAGA Y VAMONOS RAVI OBRAS & SERVICIOS",
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=48466108&CodGrupo=48466109&CodTemporada=22",
-  "updated_at": "2026-12-18T18:55:21.112639+00:00",
+  "updated_at": "2026-12-18T22:47:00.893704+00:00",
   "rounds": [
     1,
     2,
@@ -8815,7 +8815,7 @@
     }
   ],
   "staff_source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=2137495",
-  "staff_updated_at": "2026-12-18T18:55:22.059934+00:00",
+  "staff_updated_at": "2026-12-18T22:47:01.499700+00:00",
   "staff_status": "verified",
   "details_status": "verified"
 }
