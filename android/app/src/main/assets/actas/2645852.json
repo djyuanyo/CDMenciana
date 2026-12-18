@@ -470,7 +470,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-16T01:18:02.713339+00:00",
+      "profile_updated_at": "2026-12-18T13:59:34.407659+00:00",
       "competition_summary": {
         "goals": 1,
         "starts": 8,
@@ -493,7 +493,64 @@
         "team": "C.D. BENALUP",
         "source": "actas oficiales RFAF"
       },
-      "stats": []
+      "stats": [
+        {
+          "title": "Partidos",
+          "rows": [
+            [
+              "Convocados",
+              "13"
+            ],
+            [
+              "Titular",
+              "6"
+            ],
+            [
+              "Suplente",
+              "7"
+            ],
+            [
+              "Jugados",
+              "10"
+            ]
+          ]
+        },
+        {
+          "title": "Sanciones",
+          "rows": [
+            [
+              "Total",
+              "5"
+            ],
+            [
+              "Tarjeta amarilla",
+              "5"
+            ],
+            [
+              "Doble tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Tarjeta roja",
+              "0"
+            ]
+          ]
+        },
+        {
+          "title": "Goles",
+          "rows": [
+            [
+              "Total",
+              "3"
+            ],
+            [
+              "Goles por partido",
+              "0.2"
+            ]
+          ]
+        }
+      ],
+      "profile_updated_at": "2026-12-18T13:59:41.421059+00:00"
     },
     {
       "id": "497acc2a037cad53",
@@ -580,7 +637,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-16T01:18:05.711690+00:00"
+      "profile_updated_at": "2026-12-18T13:59:37.399634+00:00"
     },
     {
       "id": "99686dc3b78465b4",
@@ -667,7 +724,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-16T01:18:07.704987+00:00"
+      "profile_updated_at": "2026-12-18T13:59:39.409037+00:00"
     },
     {
       "id": "fee91ddb7faf20ff",
@@ -739,7 +796,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-16T01:18:03.704473+00:00"
+      "profile_updated_at": "2026-12-18T13:59:35.391377+00:00"
     },
     {
       "id": "63a962819867703f",
@@ -826,7 +883,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-16T01:18:06.700696+00:00"
+      "profile_updated_at": "2026-12-18T13:59:38.382380+00:00"
     },
     {
       "id": "087cc4d33f7e7d8b",
