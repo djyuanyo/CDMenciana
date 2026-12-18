@@ -26,7 +26,7 @@
         ],
         [
           "",
-          "2 - 3",
+          "4 - 6",
           ""
         ]
       ]
@@ -62,6 +62,55 @@
     {
       "kind": "text",
       "text": "Goles"
+    },
+    {
+      "kind": "table",
+      "rows": [
+        [
+          "Gol · 0 - 1",
+          "(4') EXPOSITO MARIN, CARLOS"
+        ],
+        [
+          "Gol · 0 - 2",
+          "(9') LOPEZ JIMENEZ, MANUEL"
+        ],
+        [
+          "Gol · 1 - 2",
+          "(11') MARIN CAMPOS, PAULA"
+        ],
+        [
+          "Gol · 2 - 2",
+          "(13') GONZALEZ BUJALANCE, JESUS"
+        ],
+        [
+          "Gol · 2 - 3",
+          "(14') EXPOSITO MARIN, CARLOS"
+        ],
+        [
+          "Gol · 3 - 3",
+          "(22') LUNA CORPAS, DAVID"
+        ],
+        [
+          "Gol · 3 - 4",
+          "(24') LOPEZ JIMENEZ, MANUEL"
+        ],
+        [
+          "Gol · 4 - 4",
+          "(24') LUNA CORPAS, DAVID"
+        ],
+        [
+          "Gol · 4 - 5",
+          "(38') LOPEZ JIMENEZ, MANUEL"
+        ],
+        [
+          "Gol · 4 - 6",
+          "(39') LOPEZ JIMENEZ, MANUEL"
+        ]
+      ]
+    },
+    {
+      "kind": "text",
+      "text": "Gol G. Penalti G. Propia Puerta"
     },
     {
       "kind": "table",
@@ -180,6 +229,23 @@
       ]
     },
     {
+      "kind": "heading",
+      "text": "Tarjetas"
+    },
+    {
+      "kind": "table",
+      "rows": [
+        [
+          "Tarjeta amarilla",
+          "(31') MARIN CAMPOS, PAULA"
+        ],
+        [
+          "Tarjeta amarilla",
+          "(38') LUNA CORPAS, DAVID"
+        ]
+      ]
+    },
+    {
       "kind": "text",
       "text": "C. D. FÚTBOL SALA LUQUE"
     },
@@ -288,6 +354,19 @@
         [
           "",
           "No presenta"
+        ]
+      ]
+    },
+    {
+      "kind": "heading",
+      "text": "Tarjetas"
+    },
+    {
+      "kind": "table",
+      "rows": [
+        [
+          "Tarjeta amarilla",
+          "(33') LOPEZ JIMENEZ, MANUEL"
         ]
       ]
     }
@@ -442,5 +521,5 @@
   ],
   "id": "2745989",
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2745989",
-  "updated_at": "2026-12-18T18:55:23.624372+00:00"
+  "updated_at": "2026-12-18T22:48:09.435832+00:00"
 }
