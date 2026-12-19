@@ -515,7 +515,64 @@
         "team": "C.D. OLIMPIC DE TRIANA",
         "source": "actas oficiales RFAF"
       },
-      "stats": []
+      "stats": [
+        {
+          "title": "Partidos",
+          "rows": [
+            [
+              "Convocados",
+              "1"
+            ],
+            [
+              "Titular",
+              "0"
+            ],
+            [
+              "Suplente",
+              "1"
+            ],
+            [
+              "Jugados",
+              "1"
+            ]
+          ]
+        },
+        {
+          "title": "Sanciones",
+          "rows": [
+            [
+              "Total",
+              "0"
+            ],
+            [
+              "Tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Doble tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Tarjeta roja",
+              "0"
+            ]
+          ]
+        },
+        {
+          "title": "Goles",
+          "rows": [
+            [
+              "Total",
+              "0"
+            ],
+            [
+              "Goles por partido",
+              "0.0"
+            ]
+          ]
+        }
+      ],
+      "profile_updated_at": "2026-12-19T08:00:38.268875+00:00"
     },
     {
       "id": "338d3f8bf6d3d835",
@@ -669,7 +726,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-18T22:48:16.651416+00:00",
+      "profile_updated_at": "2026-12-19T07:46:04.059719+00:00",
       "stats_round": 14
     },
     {
@@ -798,7 +855,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-18T22:48:19.624375+00:00",
+      "profile_updated_at": "2026-12-19T07:46:07.030286+00:00",
       "stats_round": 14
     },
     {
@@ -863,7 +920,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-18T22:48:20.675478+00:00",
+      "profile_updated_at": "2026-12-19T07:46:08.029991+00:00",
       "stats_round": 14
     },
     {
@@ -928,7 +985,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-18T22:48:24.598324+00:00",
+      "profile_updated_at": "2026-12-19T07:46:12.064509+00:00",
       "stats_round": 14
     },
     {
@@ -993,7 +1050,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-18T22:48:30.454155+00:00",
+      "profile_updated_at": "2026-12-19T07:46:18.048255+00:00",
       "stats_round": 14
     },
     {
@@ -1058,7 +1115,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-18T22:48:21.462284+00:00",
+      "profile_updated_at": "2026-12-19T07:46:09.019121+00:00",
       "stats_round": 14
     },
     {
@@ -1123,7 +1180,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-18T22:48:25.619907+00:00",
+      "profile_updated_at": "2026-12-19T07:46:13.012753+00:00",
       "stats_round": 14
     },
     {
@@ -1188,7 +1245,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-18T22:48:27.461577+00:00",
+      "profile_updated_at": "2026-12-19T07:46:15.012750+00:00",
       "stats_round": 14
     },
     {
@@ -1253,7 +1310,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-18T22:48:29.479782+00:00",
+      "profile_updated_at": "2026-12-19T07:46:17.020136+00:00",
       "stats_round": 14
     },
     {
@@ -1318,7 +1375,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-18T22:48:31.452378+00:00",
+      "profile_updated_at": "2026-12-19T07:46:19.078294+00:00",
       "stats_round": 14
     },
     {
@@ -1383,7 +1440,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-18T22:48:36.444876+00:00",
+      "profile_updated_at": "2026-12-19T07:46:24.036314+00:00",
       "stats_round": 14
     },
     {
@@ -1448,7 +1505,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-18T22:48:38.448997+00:00",
+      "profile_updated_at": "2026-12-19T07:46:26.038657+00:00",
       "stats_round": 14
     }
   ],
