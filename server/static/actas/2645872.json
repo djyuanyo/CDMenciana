@@ -418,8 +418,7 @@
         "played": null,
         "team": "C.D. VILLALBA F.S.",
         "source": "actas oficiales RFAF"
-      },
-      "stats": []
+      }
     },
     {
       "id": "52ce515643eda3f6",
@@ -505,8 +504,7 @@
         "played": null,
         "team": "C.D. VILLALBA F.S.",
         "source": "actas oficiales RFAF"
-      },
-      "stats": []
+      }
     },
     {
       "id": "8e14f9ec8839b06e",
@@ -1017,14 +1015,6 @@
       "name": "GARCÍA RODRÍGUEZ, JESÚS",
       "profile_url": "https://www.rfaf.es/pnfg/NPcd/NFG_EstadisticasJugador?cod_primaria=5000274&jugador=26305455&codacta=2645872&nueva_ventana=",
       "photo": "data:image/jpeg;base64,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",
-      "competition_summary": {
-        "goals": 0,
-        "starts": 0,
-        "called": 1,
-        "played": null,
-        "team": "C.D. VILLALBA F.S.",
-        "source": "actas oficiales RFAF"
-      },
       "stats": [
         {
           "title": "Partidos",
@@ -1082,7 +1072,15 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-19T08:00:31.840926+00:00"
+      "profile_updated_at": "2026-12-19T08:00:31.840926+00:00",
+      "competition_summary": {
+        "goals": 0,
+        "starts": 0,
+        "called": 1,
+        "played": null,
+        "team": "C.D. VILLALBA F.S.",
+        "source": "actas oficiales RFAF"
+      }
     },
     {
       "id": "3019445ba1fb6dda",
@@ -1096,8 +1094,7 @@
         "played": 7,
         "team": "C.D. VILLALBA F.S.",
         "source": "actas oficiales RFAF"
-      },
-      "stats": []
+      }
     },
     {
       "id": "eedafdbf4d1fd94f",
@@ -1255,8 +1252,7 @@
         "played": 9,
         "team": "C.D. SANTAELLA 2010",
         "source": "actas oficiales RFAF"
-      },
-      "stats": []
+      }
     },
     {
       "id": "20de053f2990175b",
@@ -1270,8 +1266,7 @@
         "played": 10,
         "team": "C.D. SANTAELLA 2010",
         "source": "actas oficiales RFAF"
-      },
-      "stats": []
+      }
     },
     {
       "id": "d99c63723d01b85b",
@@ -1285,8 +1280,7 @@
         "played": 8,
         "team": "C.D. SANTAELLA 2010",
         "source": "actas oficiales RFAF"
-      },
-      "stats": []
+      }
     },
     {
       "id": "bf47aec6fa7a51bd",
@@ -1444,8 +1438,7 @@
         "played": null,
         "team": "C.D. SANTAELLA 2010",
         "source": "actas oficiales RFAF"
-      },
-      "stats": []
+      }
     },
     {
       "id": "0931d803223f9b94",
@@ -1459,8 +1452,7 @@
         "played": 1,
         "team": "C.D. SANTAELLA 2010",
         "source": "actas oficiales RFAF"
-      },
-      "stats": []
+      }
     }
   ],
   "staff": [
@@ -1503,5 +1495,5 @@
   ],
   "id": "2645872",
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2645872",
-  "updated_at": "2026-12-19T07:46:00.293088+00:00"
+  "updated_at": "2026-12-19T13:39:41.924032+00:00"
 }
