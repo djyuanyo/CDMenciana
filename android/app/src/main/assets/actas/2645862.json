@@ -484,7 +484,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-15T05:12:09.954277+00:00"
+      "profile_updated_at": "2026-12-19T22:14:23.637086+00:00"
     },
     {
       "id": "5c2de81be2d743b6",
@@ -555,7 +555,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-14T07:59:45.736384+00:00"
+      "profile_updated_at": "2026-12-19T22:14:19.635650+00:00"
     },
     {
       "id": "246d19e122f9795f",
@@ -619,7 +619,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-15T05:12:03.553804+00:00"
+      "profile_updated_at": "2026-12-19T22:14:20.642857+00:00"
     },
     {
       "id": "339793f1858cb3f1",
@@ -683,7 +683,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-14T07:59:44.650120+00:00"
+      "profile_updated_at": "2026-12-19T22:14:18.658565+00:00"
     },
     {
       "id": "e0caaaf5ed660b7c",
@@ -768,7 +768,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-15T05:12:10.946618+00:00"
+      "profile_updated_at": "2026-12-19T22:14:24.652950+00:00"
     },
     {
       "id": "f4c73f3352289bb3",
@@ -839,7 +839,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-15T05:12:12.968753+00:00"
+      "profile_updated_at": "2026-12-19T22:14:26.638251+00:00"
     },
     {
       "id": "9fef8157e6a1f379",
@@ -903,7 +903,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-15T05:12:11.952505+00:00"
+      "profile_updated_at": "2026-12-19T22:14:25.674031+00:00"
     },
     {
       "id": "08e6ceb2c4f5c9ec",
@@ -967,7 +967,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-15T05:12:07.978014+00:00"
+      "profile_updated_at": "2026-12-19T22:14:21.667404+00:00"
     },
     {
       "id": "90fb41f24226dff4",
@@ -997,7 +997,64 @@
         "team": "CD CÁDIZ FUTSAL YOU ASESORÍA",
         "source": "actas oficiales RFAF"
       },
-      "stats": []
+      "stats": [
+        {
+          "title": "Partidos",
+          "rows": [
+            [
+              "Convocados",
+              "14"
+            ],
+            [
+              "Titular",
+              "9"
+            ],
+            [
+              "Suplente",
+              "5"
+            ],
+            [
+              "Jugados",
+              "14"
+            ]
+          ]
+        },
+        {
+          "title": "Sanciones",
+          "rows": [
+            [
+              "Total",
+              "1"
+            ],
+            [
+              "Tarjeta amarilla",
+              "1"
+            ],
+            [
+              "Doble tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Tarjeta roja",
+              "0"
+            ]
+          ]
+        },
+        {
+          "title": "Goles",
+          "rows": [
+            [
+              "Total",
+              "0"
+            ],
+            [
+              "Goles por partido",
+              "0.0"
+            ]
+          ]
+        }
+      ],
+      "profile_updated_at": "2026-12-19T22:14:41.851255+00:00"
     },
     {
       "id": "dc57c2a54bf4dd35",
@@ -1072,7 +1129,64 @@
         "team": "CD CÁDIZ FUTSAL YOU ASESORÍA",
         "source": "actas oficiales RFAF"
       },
-      "stats": []
+      "stats": [
+        {
+          "title": "Partidos",
+          "rows": [
+            [
+              "Convocados",
+              "4"
+            ],
+            [
+              "Titular",
+              "3"
+            ],
+            [
+              "Suplente",
+              "1"
+            ],
+            [
+              "Jugados",
+              "4"
+            ]
+          ]
+        },
+        {
+          "title": "Sanciones",
+          "rows": [
+            [
+              "Total",
+              "0"
+            ],
+            [
+              "Tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Doble tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Tarjeta roja",
+              "0"
+            ]
+          ]
+        },
+        {
+          "title": "Goles",
+          "rows": [
+            [
+              "Total",
+              "1"
+            ],
+            [
+              "Goles por partido",
+              "0.3"
+            ]
+          ]
+        }
+      ],
+      "profile_updated_at": "2026-12-19T22:14:38.841627+00:00"
     },
     {
       "id": "57ecc9c7f5997723",
@@ -1102,7 +1216,64 @@
         "team": "CD CÁDIZ FUTSAL YOU ASESORÍA",
         "source": "actas oficiales RFAF"
       },
-      "stats": []
+      "stats": [
+        {
+          "title": "Partidos",
+          "rows": [
+            [
+              "Convocados",
+              "15"
+            ],
+            [
+              "Titular",
+              "13"
+            ],
+            [
+              "Suplente",
+              "2"
+            ],
+            [
+              "Jugados",
+              "15"
+            ]
+          ]
+        },
+        {
+          "title": "Sanciones",
+          "rows": [
+            [
+              "Total",
+              "0"
+            ],
+            [
+              "Tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Doble tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Tarjeta roja",
+              "0"
+            ]
+          ]
+        },
+        {
+          "title": "Goles",
+          "rows": [
+            [
+              "Total",
+              "5"
+            ],
+            [
+              "Goles por partido",
+              "0.3"
+            ]
+          ]
+        }
+      ],
+      "profile_updated_at": "2026-12-19T22:14:40.659370+00:00"
     },
     {
       "id": "f306f423a136da5f",
@@ -1117,7 +1288,64 @@
         "team": "CD CÁDIZ FUTSAL YOU ASESORÍA",
         "source": "actas oficiales RFAF"
       },
-      "stats": []
+      "stats": [
+        {
+          "title": "Partidos",
+          "rows": [
+            [
+              "Convocados",
+              "13"
+            ],
+            [
+              "Titular",
+              "6"
+            ],
+            [
+              "Suplente",
+              "7"
+            ],
+            [
+              "Jugados",
+              "11"
+            ]
+          ]
+        },
+        {
+          "title": "Sanciones",
+          "rows": [
+            [
+              "Total",
+              "1"
+            ],
+            [
+              "Tarjeta amarilla",
+              "1"
+            ],
+            [
+              "Doble tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Tarjeta roja",
+              "0"
+            ]
+          ]
+        },
+        {
+          "title": "Goles",
+          "rows": [
+            [
+              "Total",
+              "10"
+            ],
+            [
+              "Goles por partido",
+              "0.8"
+            ]
+          ]
+        }
+      ],
+      "profile_updated_at": "2026-12-19T22:14:42.830316+00:00"
     },
     {
       "id": "d11d4d88c0ef121a",

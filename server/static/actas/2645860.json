@@ -475,7 +475,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-18T22:54:20.687553+00:00"
+      "profile_updated_at": "2026-12-19T02:16:12.476887+00:00"
     },
     {
       "id": "bdc551ce3132d4a0",
@@ -496,7 +496,7 @@
           "rows": [
             [
               "Convocados",
-              "13"
+              "14"
             ],
             [
               "Titular",
@@ -504,11 +504,11 @@
             ],
             [
               "Suplente",
-              "7"
+              "8"
             ],
             [
               "Jugados",
-              "10"
+              "11"
             ]
           ]
         },
@@ -547,7 +547,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-18T13:59:41.421059+00:00"
+      "profile_updated_at": "2026-12-19T22:14:33.607295+00:00"
     },
     {
       "id": "facc367c1fcc220f",
@@ -562,7 +562,64 @@
         "team": "C.D. BENALUP",
         "source": "actas oficiales RFAF"
       },
-      "stats": []
+      "stats": [
+        {
+          "title": "Partidos",
+          "rows": [
+            [
+              "Convocados",
+              "14"
+            ],
+            [
+              "Titular",
+              "4"
+            ],
+            [
+              "Suplente",
+              "10"
+            ],
+            [
+              "Jugados",
+              "10"
+            ]
+          ]
+        },
+        {
+          "title": "Sanciones",
+          "rows": [
+            [
+              "Total",
+              "1"
+            ],
+            [
+              "Tarjeta amarilla",
+              "1"
+            ],
+            [
+              "Doble tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Tarjeta roja",
+              "0"
+            ]
+          ]
+        },
+        {
+          "title": "Goles",
+          "rows": [
+            [
+              "Total",
+              "1"
+            ],
+            [
+              "Goles por partido",
+              "0.1"
+            ]
+          ]
+        }
+      ],
+      "profile_updated_at": "2026-12-19T22:14:34.649342+00:00"
     },
     {
       "id": "35934784479d07db",
@@ -577,7 +634,64 @@
         "team": "C.D. BENALUP",
         "source": "actas oficiales RFAF"
       },
-      "stats": []
+      "stats": [
+        {
+          "title": "Partidos",
+          "rows": [
+            [
+              "Convocados",
+              "15"
+            ],
+            [
+              "Titular",
+              "3"
+            ],
+            [
+              "Suplente",
+              "12"
+            ],
+            [
+              "Jugados",
+              "9"
+            ]
+          ]
+        },
+        {
+          "title": "Sanciones",
+          "rows": [
+            [
+              "Total",
+              "0"
+            ],
+            [
+              "Tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Doble tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Tarjeta roja",
+              "0"
+            ]
+          ]
+        },
+        {
+          "title": "Goles",
+          "rows": [
+            [
+              "Total",
+              "2"
+            ],
+            [
+              "Goles por partido",
+              "0.1"
+            ]
+          ]
+        }
+      ],
+      "profile_updated_at": "2026-12-19T22:14:35.617977+00:00"
     },
     {
       "id": "cffd86dc303dd10d",
@@ -649,7 +763,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-18T22:54:18.671559+00:00"
+      "profile_updated_at": "2026-12-19T02:16:10.484964+00:00"
     },
     {
       "id": "e7ab15b1e844d004",
@@ -713,7 +827,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-18T22:54:15.673711+00:00",
+      "profile_updated_at": "2026-12-19T02:16:07.469252+00:00",
       "competition_summary": {
         "goals": 1,
         "starts": 8,
@@ -823,7 +937,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-18T22:54:19.660601+00:00"
+      "profile_updated_at": "2026-12-19T02:16:11.469732+00:00"
     },
     {
       "id": "d031c64878f6fa89",
@@ -853,7 +967,64 @@
         "team": "C.D. BENALUP",
         "source": "actas oficiales RFAF"
       },
-      "stats": []
+      "stats": [
+        {
+          "title": "Partidos",
+          "rows": [
+            [
+              "Convocados",
+              "14"
+            ],
+            [
+              "Titular",
+              "8"
+            ],
+            [
+              "Suplente",
+              "6"
+            ],
+            [
+              "Jugados",
+              "11"
+            ]
+          ]
+        },
+        {
+          "title": "Sanciones",
+          "rows": [
+            [
+              "Total",
+              "4"
+            ],
+            [
+              "Tarjeta amarilla",
+              "3"
+            ],
+            [
+              "Doble tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Tarjeta roja",
+              "1"
+            ]
+          ]
+        },
+        {
+          "title": "Goles",
+          "rows": [
+            [
+              "Total",
+              "4"
+            ],
+            [
+              "Goles por partido",
+              "0.3"
+            ]
+          ]
+        }
+      ],
+      "profile_updated_at": "2026-12-19T22:14:36.783276+00:00"
     },
     {
       "id": "c1e61d5a5119a6d1",
@@ -868,7 +1039,64 @@
         "team": "C.D. BENALUP",
         "source": "actas oficiales RFAF"
       },
-      "stats": []
+      "stats": [
+        {
+          "title": "Partidos",
+          "rows": [
+            [
+              "Convocados",
+              "13"
+            ],
+            [
+              "Titular",
+              "4"
+            ],
+            [
+              "Suplente",
+              "9"
+            ],
+            [
+              "Jugados",
+              "9"
+            ]
+          ]
+        },
+        {
+          "title": "Sanciones",
+          "rows": [
+            [
+              "Total",
+              "1"
+            ],
+            [
+              "Tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Doble tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Tarjeta roja",
+              "1"
+            ]
+          ]
+        },
+        {
+          "title": "Goles",
+          "rows": [
+            [
+              "Total",
+              "1"
+            ],
+            [
+              "Goles por partido",
+              "0.1"
+            ]
+          ]
+        }
+      ],
+      "profile_updated_at": "2026-12-19T22:14:37.851416+00:00"
     },
     {
       "id": "410d1c88732c1ea3",
@@ -907,8 +1135,8 @@
       "photo": "data:image/jpeg;base64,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",
       "competition_summary": {
         "goals": 5,
-        "starts": 10,
-        "called": 12,
+        "starts": 11,
+        "called": 13,
         "played": 12,
         "team": "C.D. UNION DEPORTIVA LOS AMIGOS",
         "source": "actas oficiales RFAF"
@@ -922,8 +1150,8 @@
       "photo": "data:image/jpeg;base64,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",
       "competition_summary": {
         "goals": 8,
-        "starts": 8,
-        "called": 11,
+        "starts": 9,
+        "called": 12,
         "played": 10,
         "team": "C.D. UNION DEPORTIVA LOS AMIGOS",
         "source": "actas oficiales RFAF"
@@ -937,8 +1165,8 @@
       "photo": "data:image/jpeg;base64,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",
       "competition_summary": {
         "goals": 1,
-        "starts": 2,
-        "called": 9,
+        "starts": 3,
+        "called": 10,
         "played": 7,
         "team": "C.D. UNION DEPORTIVA LOS AMIGOS",
         "source": "actas oficiales RFAF"
@@ -953,7 +1181,7 @@
       "competition_summary": {
         "goals": 0,
         "starts": 1,
-        "called": 2,
+        "called": 3,
         "played": null,
         "team": "C.D. UNION DEPORTIVA LOS AMIGOS",
         "source": "actas oficiales RFAF"
@@ -983,7 +1211,7 @@
       "competition_summary": {
         "goals": 7,
         "starts": 3,
-        "called": 12,
+        "called": 13,
         "played": 10,
         "team": "C.D. UNION DEPORTIVA LOS AMIGOS",
         "source": "actas oficiales RFAF"
@@ -1028,7 +1256,7 @@
       "competition_summary": {
         "goals": 3,
         "starts": 0,
-        "called": 12,
+        "called": 13,
         "played": 9,
         "team": "C.D. UNION DEPORTIVA LOS AMIGOS",
         "source": "actas oficiales RFAF"

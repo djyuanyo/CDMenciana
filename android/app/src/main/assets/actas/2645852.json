@@ -470,7 +470,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-18T22:54:15.673711+00:00",
+      "profile_updated_at": "2026-12-19T02:16:07.469252+00:00",
       "competition_summary": {
         "goals": 1,
         "starts": 8,
@@ -499,7 +499,7 @@
           "rows": [
             [
               "Convocados",
-              "13"
+              "14"
             ],
             [
               "Titular",
@@ -507,11 +507,11 @@
             ],
             [
               "Suplente",
-              "7"
+              "8"
             ],
             [
               "Jugados",
-              "10"
+              "11"
             ]
           ]
         },
@@ -550,7 +550,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-18T13:59:41.421059+00:00"
+      "profile_updated_at": "2026-12-19T22:14:33.607295+00:00"
     },
     {
       "id": "497acc2a037cad53",
@@ -565,7 +565,64 @@
         "team": "C.D. BENALUP",
         "source": "actas oficiales RFAF"
       },
-      "stats": []
+      "stats": [
+        {
+          "title": "Partidos",
+          "rows": [
+            [
+              "Convocados",
+              "15"
+            ],
+            [
+              "Titular",
+              "3"
+            ],
+            [
+              "Suplente",
+              "12"
+            ],
+            [
+              "Jugados",
+              "9"
+            ]
+          ]
+        },
+        {
+          "title": "Sanciones",
+          "rows": [
+            [
+              "Total",
+              "0"
+            ],
+            [
+              "Tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Doble tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Tarjeta roja",
+              "0"
+            ]
+          ]
+        },
+        {
+          "title": "Goles",
+          "rows": [
+            [
+              "Total",
+              "2"
+            ],
+            [
+              "Goles por partido",
+              "0.1"
+            ]
+          ]
+        }
+      ],
+      "profile_updated_at": "2026-12-19T22:14:35.617977+00:00"
     },
     {
       "id": "2151532341372b81",
@@ -637,7 +694,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-18T22:54:18.671559+00:00"
+      "profile_updated_at": "2026-12-19T02:16:10.484964+00:00"
     },
     {
       "id": "99686dc3b78465b4",
@@ -724,7 +781,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-18T22:54:20.687553+00:00"
+      "profile_updated_at": "2026-12-19T02:16:12.476887+00:00"
     },
     {
       "id": "fee91ddb7faf20ff",
@@ -796,7 +853,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-18T22:54:16.654408+00:00"
+      "profile_updated_at": "2026-12-19T02:16:08.463322+00:00"
     },
     {
       "id": "63a962819867703f",
@@ -811,7 +868,64 @@
         "team": "C.D. BENALUP",
         "source": "actas oficiales RFAF"
       },
-      "stats": []
+      "stats": [
+        {
+          "title": "Partidos",
+          "rows": [
+            [
+              "Convocados",
+              "14"
+            ],
+            [
+              "Titular",
+              "4"
+            ],
+            [
+              "Suplente",
+              "10"
+            ],
+            [
+              "Jugados",
+              "10"
+            ]
+          ]
+        },
+        {
+          "title": "Sanciones",
+          "rows": [
+            [
+              "Total",
+              "1"
+            ],
+            [
+              "Tarjeta amarilla",
+              "1"
+            ],
+            [
+              "Doble tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Tarjeta roja",
+              "0"
+            ]
+          ]
+        },
+        {
+          "title": "Goles",
+          "rows": [
+            [
+              "Total",
+              "1"
+            ],
+            [
+              "Goles por partido",
+              "0.1"
+            ]
+          ]
+        }
+      ],
+      "profile_updated_at": "2026-12-19T22:14:34.649342+00:00"
     },
     {
       "id": "b09a7e35a19d70cb",
@@ -883,7 +997,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-18T22:54:19.660601+00:00"
+      "profile_updated_at": "2026-12-19T02:16:11.469732+00:00"
     },
     {
       "id": "087cc4d33f7e7d8b",
@@ -898,7 +1012,64 @@
         "team": "C.D. BENALUP",
         "source": "actas oficiales RFAF"
       },
-      "stats": []
+      "stats": [
+        {
+          "title": "Partidos",
+          "rows": [
+            [
+              "Convocados",
+              "14"
+            ],
+            [
+              "Titular",
+              "8"
+            ],
+            [
+              "Suplente",
+              "6"
+            ],
+            [
+              "Jugados",
+              "11"
+            ]
+          ]
+        },
+        {
+          "title": "Sanciones",
+          "rows": [
+            [
+              "Total",
+              "4"
+            ],
+            [
+              "Tarjeta amarilla",
+              "3"
+            ],
+            [
+              "Doble tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Tarjeta roja",
+              "1"
+            ]
+          ]
+        },
+        {
+          "title": "Goles",
+          "rows": [
+            [
+              "Total",
+              "4"
+            ],
+            [
+              "Goles por partido",
+              "0.3"
+            ]
+          ]
+        }
+      ],
+      "profile_updated_at": "2026-12-19T22:14:36.783276+00:00"
     },
     {
       "id": "ba148d4f92550a54",
@@ -913,7 +1084,64 @@
         "team": "C.D. BENALUP",
         "source": "actas oficiales RFAF"
       },
-      "stats": []
+      "stats": [
+        {
+          "title": "Partidos",
+          "rows": [
+            [
+              "Convocados",
+              "13"
+            ],
+            [
+              "Titular",
+              "4"
+            ],
+            [
+              "Suplente",
+              "9"
+            ],
+            [
+              "Jugados",
+              "9"
+            ]
+          ]
+        },
+        {
+          "title": "Sanciones",
+          "rows": [
+            [
+              "Total",
+              "1"
+            ],
+            [
+              "Tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Doble tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Tarjeta roja",
+              "1"
+            ]
+          ]
+        },
+        {
+          "title": "Goles",
+          "rows": [
+            [
+              "Total",
+              "1"
+            ],
+            [
+              "Goles por partido",
+              "0.1"
+            ]
+          ]
+        }
+      ],
+      "profile_updated_at": "2026-12-19T22:14:37.851416+00:00"
     },
     {
       "id": "ec883c60c14ae8f6",
