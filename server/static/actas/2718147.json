@@ -429,7 +429,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-18T22:48:42.575320+00:00",
+      "profile_updated_at": "2026-12-19T07:46:28.308954+00:00",
       "competition_summary": {
         "goals": 1,
         "starts": 3,
@@ -437,7 +437,8 @@
         "played": 9,
         "team": "C.D. APAGA Y VAMONOS",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats_round": 9
     },
     {
       "id": "9b98926b0bc89a3b",
@@ -450,11 +451,11 @@
           "rows": [
             [
               "Convocados",
-              "6"
+              "8"
             ],
             [
               "Titular",
-              "6"
+              "8"
             ],
             [
               "Suplente",
@@ -462,7 +463,7 @@
             ],
             [
               "Jugados",
-              "6"
+              "8"
             ]
           ]
         },
@@ -501,7 +502,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-01T12:02:07.242950+00:00",
+      "profile_updated_at": "2026-12-19T07:55:09.017116+00:00",
       "competition_summary": {
         "goals": 0,
         "starts": 8,
@@ -509,7 +510,8 @@
         "played": null,
         "team": "C.D. APAGA Y VAMONOS",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats_round": 9
     },
     {
       "id": "77c0352224410b90",
@@ -522,11 +524,11 @@
           "rows": [
             [
               "Convocados",
-              "7"
+              "9"
             ],
             [
               "Titular",
-              "5"
+              "7"
             ],
             [
               "Suplente",
@@ -534,7 +536,7 @@
             ],
             [
               "Jugados",
-              "7"
+              "9"
             ]
           ]
         },
@@ -568,12 +570,12 @@
             ],
             [
               "Goles por partido",
-              "0.3"
+              "0.2"
             ]
           ]
         }
       ],
-      "profile_updated_at": "2026-12-01T12:02:09.095162+00:00",
+      "profile_updated_at": "2026-12-19T07:55:10.907839+00:00",
       "competition_summary": {
         "goals": 2,
         "starts": 7,
@@ -581,7 +583,8 @@
         "played": 9,
         "team": "C.D. APAGA Y VAMONOS",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats_round": 9
     },
     {
       "id": "d06d41a5ba2d5d6d",
@@ -594,19 +597,19 @@
           "rows": [
             [
               "Convocados",
-              "4"
+              "6"
             ],
             [
               "Titular",
-              "0"
+              "1"
             ],
             [
               "Suplente",
-              "4"
+              "5"
             ],
             [
               "Jugados",
-              "4"
+              "6"
             ]
           ]
         },
@@ -640,12 +643,12 @@
             ],
             [
               "Goles por partido",
-              "0.3"
+              "0.2"
             ]
           ]
         }
       ],
-      "profile_updated_at": "2026-12-01T12:02:15.109859+00:00",
+      "profile_updated_at": "2026-12-19T07:55:17.960424+00:00",
       "competition_summary": {
         "goals": 1,
         "starts": 1,
@@ -653,7 +656,8 @@
         "played": 6,
         "team": "C.D. APAGA Y VAMONOS",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats_round": 9
     },
     {
       "id": "009e6aca2f366287",
@@ -666,11 +670,11 @@
           "rows": [
             [
               "Convocados",
-              "4"
+              "6"
             ],
             [
               "Titular",
-              "3"
+              "5"
             ],
             [
               "Suplente",
@@ -678,7 +682,7 @@
             ],
             [
               "Jugados",
-              "4"
+              "6"
             ]
           ]
         },
@@ -712,12 +716,12 @@
             ],
             [
               "Goles por partido",
-              "0.3"
+              "0.2"
             ]
           ]
         }
       ],
-      "profile_updated_at": "2026-12-01T12:02:17.090201+00:00",
+      "profile_updated_at": "2026-12-19T07:55:19.931379+00:00",
       "competition_summary": {
         "goals": 1,
         "starts": 5,
@@ -725,7 +729,8 @@
         "played": 6,
         "team": "C.D. APAGA Y VAMONOS",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats_round": 9
     },
     {
       "id": "25750dbc2eb2273e",
@@ -739,7 +744,66 @@
         "played": null,
         "team": "C.D. APAGA Y VAMONOS",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats": [
+        {
+          "title": "Partidos",
+          "rows": [
+            [
+              "Convocados",
+              "1"
+            ],
+            [
+              "Titular",
+              "0"
+            ],
+            [
+              "Suplente",
+              "1"
+            ],
+            [
+              "Jugados",
+              "1"
+            ]
+          ]
+        },
+        {
+          "title": "Sanciones",
+          "rows": [
+            [
+              "Total",
+              "0"
+            ],
+            [
+              "Tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Doble tarjeta amarilla",
+              "0"
+            ],
+            [
+              "Tarjeta roja",
+              "0"
+            ]
+          ]
+        },
+        {
+          "title": "Goles",
+          "rows": [
+            [
+              "Total",
+              "0"
+            ],
+            [
+              "Goles por partido",
+              "0.0"
+            ]
+          ]
+        }
+      ],
+      "profile_updated_at": "2026-12-19T07:55:15.935956+00:00",
+      "stats_round": 9
     },
     {
       "id": "65e8bfd1a3d53f18",
@@ -803,7 +867,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-18T22:48:43.744307+00:00",
+      "profile_updated_at": "2026-12-19T07:46:29.274941+00:00",
       "competition_summary": {
         "goals": 1,
         "starts": 0,
@@ -811,7 +875,8 @@
         "played": 4,
         "team": "C.D. APAGA Y VAMONOS",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats_round": 9
     },
     {
       "id": "1691e89df602085e",
@@ -875,7 +940,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-18T22:48:44.563808+00:00",
+      "profile_updated_at": "2026-12-19T07:46:30.296719+00:00",
       "competition_summary": {
         "goals": 1,
         "starts": 4,
@@ -883,7 +948,8 @@
         "played": 9,
         "team": "C.D. APAGA Y VAMONOS",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats_round": 9
     },
     {
       "id": "a7eece5815105ed0",
@@ -896,7 +962,7 @@
           "rows": [
             [
               "Convocados",
-              "3"
+              "4"
             ],
             [
               "Titular",
@@ -904,11 +970,11 @@
             ],
             [
               "Suplente",
-              "3"
+              "4"
             ],
             [
               "Jugados",
-              "3"
+              "4"
             ]
           ]
         },
@@ -942,12 +1008,12 @@
             ],
             [
               "Goles por partido",
-              "0.7"
+              "0.5"
             ]
           ]
         }
       ],
-      "profile_updated_at": "2026-12-01T12:02:08.274687+00:00",
+      "profile_updated_at": "2026-12-19T07:55:09.993400+00:00",
       "competition_summary": {
         "goals": 2,
         "starts": 0,
@@ -955,7 +1021,8 @@
         "played": 4,
         "team": "C.D. APAGA Y VAMONOS",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats_round": 9
     },
     {
       "id": "2e6adca02bfbbb96",
@@ -968,7 +1035,7 @@
           "rows": [
             [
               "Convocados",
-              "5"
+              "7"
             ],
             [
               "Titular",
@@ -976,11 +1043,11 @@
             ],
             [
               "Suplente",
-              "5"
+              "7"
             ],
             [
               "Jugados",
-              "5"
+              "7"
             ]
           ]
         },
@@ -1019,7 +1086,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-01T12:02:10.296208+00:00",
+      "profile_updated_at": "2026-12-19T07:55:11.954337+00:00",
       "competition_summary": {
         "goals": 0,
         "starts": 0,
@@ -1027,7 +1094,8 @@
         "played": null,
         "team": "C.D. APAGA Y VAMONOS",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats_round": 9
     },
     {
       "id": "d4d3061d5e8b30a7",
@@ -1040,7 +1108,7 @@
           "rows": [
             [
               "Convocados",
-              "5"
+              "7"
             ],
             [
               "Titular",
@@ -1048,11 +1116,11 @@
             ],
             [
               "Suplente",
-              "5"
+              "7"
             ],
             [
               "Jugados",
-              "5"
+              "7"
             ]
           ]
         },
@@ -1091,7 +1159,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-01T12:02:13.239862+00:00",
+      "profile_updated_at": "2026-12-19T07:55:14.920229+00:00",
       "competition_summary": {
         "goals": 0,
         "starts": 0,
@@ -1099,7 +1167,8 @@
         "played": null,
         "team": "C.D. APAGA Y VAMONOS",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats_round": 9
     },
     {
       "id": "a149e8ba46d5ba0e",
@@ -1112,7 +1181,7 @@
           "rows": [
             [
               "Convocados",
-              "6"
+              "8"
             ],
             [
               "Titular",
@@ -1120,11 +1189,11 @@
             ],
             [
               "Suplente",
-              "4"
+              "6"
             ],
             [
               "Jugados",
-              "6"
+              "8"
             ]
           ]
         },
@@ -1163,7 +1232,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-01T12:02:14.113139+00:00",
+      "profile_updated_at": "2026-12-19T07:55:16.914989+00:00",
       "competition_summary": {
         "goals": 2,
         "starts": 2,
@@ -1171,7 +1240,8 @@
         "played": 8,
         "team": "C.D. APAGA Y VAMONOS",
         "source": "actas oficiales RFAF"
-      }
+      },
+      "stats_round": 9
     },
     {
       "id": "23fd0f7cd8cfab57",
