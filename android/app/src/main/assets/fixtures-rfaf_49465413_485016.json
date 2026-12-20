@@ -534,13 +534,13 @@
       "date": "2026-12-20",
       "time": "10:30",
       "venue": "Lucena - PABELLON MUNICIPAL ERNESTINA MAENZA",
-      "state": "Programado",
-      "played": false,
-      "home_score": null,
-      "away_score": null,
+      "state": "Finalizado",
+      "played": true,
+      "home_score": 1,
+      "away_score": 16,
       "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=49465203&CodGrupo=49465413&CodTemporada=22&CodJornada=9",
       "date_provisional": false,
-      "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPrevio?cod_primaria=1000120&CodActa=2718924",
+      "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2718924&cod_acta=2718924",
       "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=34035605",
       "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=485016"
     },
@@ -833,6 +833,14 @@
   "results_status": "verified",
   "scorers": [
     {
+      "name": "MONTES RECIO, SERGIO",
+      "team": "C.D. MENCIANA",
+      "played": 6,
+      "goals": 16,
+      "penalties": 1,
+      "average": 2.6667
+    },
+    {
       "name": "MONTES ZAMORANO, ANTONIO JOAQUIN",
       "team": "C.D. CARCABUEY",
       "played": 7,
@@ -841,15 +849,7 @@
       "average": 2.0
     },
     {
-      "name": "MONTES RECIO, SERGIO",
-      "team": "C.D. MENCIANA",
-      "played": 5,
-      "goals": 13,
-      "penalties": 1,
-      "average": 2.6
-    },
-    {
-      "name": "ARCOS MORENO, CARLOS",
+      "name": "AGUILAR HOYOS, ALVARO",
       "team": "C.D. ENCINAS REALES C.F.",
       "played": 7,
       "goals": 13,
@@ -857,7 +857,7 @@
       "average": 1.8571
     },
     {
-      "name": "AGUILAR HOYOS, ALVARO",
+      "name": "ARCOS MORENO, CARLOS",
       "team": "C.D. ENCINAS REALES C.F.",
       "played": 7,
       "goals": 13,
@@ -873,8 +873,8 @@
       "average": 1.375
     },
     {
-      "name": "VERA TORRES, RAFAEL",
-      "team": "C.D. MENCIANA",
+      "name": "ALONSO GAZQUEZ, KEVIN",
+      "team": "C.D. ENCINAS REALES C.F.",
       "played": 7,
       "goals": 10,
       "penalties": 0,
@@ -889,12 +889,20 @@
       "average": 1.4286
     },
     {
-      "name": "ALONSO GAZQUEZ, KEVIN",
-      "team": "C.D. ENCINAS REALES C.F.",
-      "played": 7,
+      "name": "VERA TORRES, RAFAEL",
+      "team": "C.D. MENCIANA",
+      "played": 8,
       "goals": 10,
       "penalties": 0,
-      "average": 1.4286
+      "average": 1.25
+    },
+    {
+      "name": "MARIN URBANO, ADRIAN",
+      "team": "C.D. MENCIANA",
+      "played": 7,
+      "goals": 9,
+      "penalties": 0,
+      "average": 1.2857
     },
     {
       "name": "SANCHEZ CAÑETE, ANGEL",
@@ -907,10 +915,18 @@
     {
       "name": "MARQUEZ QUERO, RAFAEL",
       "team": "C.D. SANTAELLA 2010",
-      "played": 7,
+      "played": 8,
+      "goals": 9,
+      "penalties": 0,
+      "average": 1.125
+    },
+    {
+      "name": "RUIZ GARCIA, RAFAEL",
+      "team": "C.D. MIRAGENIL F.S. CODIMAR",
+      "played": 6,
       "goals": 8,
       "penalties": 0,
-      "average": 1.1429
+      "average": 1.3333
     },
     {
       "name": "CASTRO MONTES, MANUEL",
@@ -929,20 +945,12 @@
       "average": 1.0
     },
     {
-      "name": "RUIZ GARCIA, RAFAEL",
-      "team": "C.D. MIRAGENIL F.S. CODIMAR",
+      "name": "GORDILLO MOLINA, JUAN JOSE",
+      "team": "C.D. MENCIANA",
       "played": 5,
       "goals": 6,
       "penalties": 0,
       "average": 1.2
-    },
-    {
-      "name": "MARIN URBANO, ADRIAN",
-      "team": "C.D. MENCIANA",
-      "played": 6,
-      "goals": 6,
-      "penalties": 0,
-      "average": 1.0
     },
     {
       "name": "ABOUELALAM EL BARHMI, ADAM",
@@ -959,6 +967,30 @@
       "goals": 6,
       "penalties": 0,
       "average": 0.8571
+    },
+    {
+      "name": "JURADO ORDOÑEZ, MARCOS",
+      "team": "C.D. MENCIANA",
+      "played": 7,
+      "goals": 6,
+      "penalties": 0,
+      "average": 0.8571
+    },
+    {
+      "name": "DE LA TORRE RAMIREZ, RODRIGO",
+      "team": "C.D. MENCIANA",
+      "played": 8,
+      "goals": 6,
+      "penalties": 0,
+      "average": 0.75
+    },
+    {
+      "name": "CAMPAÑA JARABA, JUAN",
+      "team": "C.D. SANTAELLA 2010",
+      "played": 8,
+      "goals": 6,
+      "penalties": 0,
+      "average": 0.75
     },
     {
       "name": "MOLINA AGUILERA, RAUL",
@@ -1009,30 +1041,6 @@
       "average": 0.6667
     },
     {
-      "name": "JURADO ORDOÑEZ, MARCOS",
-      "team": "C.D. MENCIANA",
-      "played": 6,
-      "goals": 4,
-      "penalties": 0,
-      "average": 0.6667
-    },
-    {
-      "name": "CAMPAÑA JARABA, JUAN",
-      "team": "C.D. SANTAELLA 2010",
-      "played": 7,
-      "goals": 4,
-      "penalties": 0,
-      "average": 0.5714
-    },
-    {
-      "name": "DE LA TORRE RAMIREZ, RODRIGO",
-      "team": "C.D. MENCIANA",
-      "played": 7,
-      "goals": 4,
-      "penalties": 0,
-      "average": 0.5714
-    },
-    {
       "name": "CAÑETE PEREA, CARLOS",
       "team": "C.D. CARCABUEY",
       "played": 7,
@@ -1067,10 +1075,10 @@
     {
       "name": "MAIRELES RAMÍREZ, MANUEL",
       "team": "C.D. ARAS FUTSAL A",
-      "played": 6,
+      "played": 7,
       "goals": 3,
       "penalties": 0,
-      "average": 0.5
+      "average": 0.4286
     },
     {
       "name": "MORAL SANCHEZ, RAFAEL",
@@ -1081,12 +1089,12 @@
       "average": 0.4286
     },
     {
-      "name": "JIMENEZ BORREGO, ISRAEL",
-      "team": "C.D. ENCINAS REALES C.F.",
-      "played": 8,
+      "name": "DOMINGUEZ SANCHEZ, DAVID",
+      "team": "C.D. MIRAGENIL F.S. CODIMAR",
+      "played": 7,
       "goals": 3,
       "penalties": 0,
-      "average": 0.375
+      "average": 0.4286
     },
     {
       "name": "ARJONA GARCIA, CARLOS",
@@ -1105,6 +1113,14 @@
       "average": 0.375
     },
     {
+      "name": "JIMENEZ BORREGO, ISRAEL",
+      "team": "C.D. ENCINAS REALES C.F.",
+      "played": 8,
+      "goals": 3,
+      "penalties": 0,
+      "average": 0.375
+    },
+    {
       "name": "RODRIGUEZ GÓMEZ, JOSE MANUEL",
       "team": "C.D. SANTAELLA 2010",
       "played": 2,
@@ -1113,12 +1129,12 @@
       "average": 1.0
     },
     {
-      "name": "GORDILLO MOLINA, JUAN JOSE",
+      "name": "MORENO JIMENEZ, DANIEL",
       "team": "C.D. MENCIANA",
-      "played": 4,
+      "played": 3,
       "goals": 2,
       "penalties": 0,
-      "average": 0.5
+      "average": 0.6667
     },
     {
       "name": "GENIL MENDOZA, JOSE",
@@ -1129,30 +1145,6 @@
       "average": 0.5
     },
     {
-      "name": "PEREZ MORON, MANUEL",
-      "team": "C.D. MIRAGENIL F.S. CODIMAR",
-      "played": 5,
-      "goals": 2,
-      "penalties": 0,
-      "average": 0.4
-    },
-    {
-      "name": "IZZA SÁNCHEZ, JORGE",
-      "team": "C.D. MIRAGENIL F.S. CODIMAR",
-      "played": 5,
-      "goals": 2,
-      "penalties": 0,
-      "average": 0.4
-    },
-    {
-      "name": "MONZON CAMPAÑA, RAFAEL",
-      "team": "C.D. SANTAELLA 2010",
-      "played": 5,
-      "goals": 2,
-      "penalties": 0,
-      "average": 0.4
-    },
-    {
       "name": "JIMENEZ DUARTE, MAURO",
       "team": "C.D. CARCABUEY",
       "played": 5,
@@ -1161,15 +1153,15 @@
       "average": 0.4
     },
     {
-      "name": "JIMENEZ POYATO, JOSE ANTONIO",
-      "team": "C.D. MENCIANA",
+      "name": "MARIN MEDINA, PABLO",
+      "team": "C.D. CARCABUEY",
       "played": 6,
       "goals": 2,
       "penalties": 0,
       "average": 0.3333
     },
     {
-      "name": "JIMENEZ LOPEZ, ANTONIO JESUS",
+      "name": "PEREZ MORON, MANUEL",
       "team": "C.D. MIRAGENIL F.S. CODIMAR",
       "played": 6,
       "goals": 2,
@@ -1185,15 +1177,7 @@
       "average": 0.3333
     },
     {
-      "name": "MARIN MEDINA, PABLO",
-      "team": "C.D. CARCABUEY",
-      "played": 6,
-      "goals": 2,
-      "penalties": 0,
-      "average": 0.3333
-    },
-    {
-      "name": "DOMINGUEZ SANCHEZ, DAVID",
+      "name": "JIMENEZ LOPEZ, ANTONIO JESUS",
       "team": "C.D. MIRAGENIL F.S. CODIMAR",
       "played": 6,
       "goals": 2,
@@ -1209,12 +1193,44 @@
       "average": 0.3333
     },
     {
-      "name": "RIVAS CARMONA, PEDRO",
+      "name": "JIMENEZ POYATO, JOSE ANTONIO",
+      "team": "C.D. MENCIANA",
+      "played": 6,
+      "goals": 2,
+      "penalties": 0,
+      "average": 0.3333
+    },
+    {
+      "name": "PALOMARES CANTILLO, JOSE",
+      "team": "C.D. SANTAELLA 2010",
+      "played": 6,
+      "goals": 2,
+      "penalties": 0,
+      "average": 0.3333
+    },
+    {
+      "name": "IZZA SÁNCHEZ, JORGE",
       "team": "C.D. MIRAGENIL F.S. CODIMAR",
       "played": 6,
       "goals": 2,
       "penalties": 0,
       "average": 0.3333
+    },
+    {
+      "name": "MONZON CAMPAÑA, RAFAEL",
+      "team": "C.D. SANTAELLA 2010",
+      "played": 6,
+      "goals": 2,
+      "penalties": 0,
+      "average": 0.3333
+    },
+    {
+      "name": "RIVAS CARMONA, PEDRO",
+      "team": "C.D. MIRAGENIL F.S. CODIMAR",
+      "played": 7,
+      "goals": 2,
+      "penalties": 0,
+      "average": 0.2857
     },
     {
       "name": "GUTIÉRREZ MATAS, MANUELA",
@@ -1241,14 +1257,6 @@
       "average": 0.3333
     },
     {
-      "name": "RAMÍREZ PÉREZ, DIEGO",
-      "team": "C.D. ARAS FUTSAL A",
-      "played": 4,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.25
-    },
-    {
       "name": "GONZALEZ ZAVOIANU, LEONARDO",
       "team": "C.D. BOCA F.S. PRIEGO",
       "played": 4,
@@ -1257,15 +1265,63 @@
       "average": 0.25
     },
     {
-      "name": "ARANDA MONTES, OMAR",
+      "name": "RAMÍREZ PÉREZ, DIEGO",
       "team": "C.D. ARAS FUTSAL A",
-      "played": 4,
+      "played": 5,
       "goals": 1,
       "penalties": 0,
-      "average": 0.25
+      "average": 0.2
+    },
+    {
+      "name": "CARRILLO ORTIZ, JOSÉ LUIS",
+      "team": "C.D. BOCA F.S. PRIEGO",
+      "played": 5,
+      "goals": 1,
+      "penalties": 0,
+      "average": 0.2
+    },
+    {
+      "name": "RODRIGUEZ GOMEZ, JOAQUIN",
+      "team": "C.D. SANTAELLA 2010",
+      "played": 5,
+      "goals": 1,
+      "penalties": 0,
+      "average": 0.2
+    },
+    {
+      "name": "ARANDA MONTES, OMAR",
+      "team": "C.D. ARAS FUTSAL A",
+      "played": 5,
+      "goals": 1,
+      "penalties": 0,
+      "average": 0.2
+    },
+    {
+      "name": "RUIZ FERNÁNDEZ, MARIO",
+      "team": "C.D. ARAS FUTSAL A",
+      "played": 5,
+      "goals": 1,
+      "penalties": 0,
+      "average": 0.2
+    },
+    {
+      "name": "NIETO PERDIGÓN, JOSE ÁNGEL",
+      "team": "C.D. SANTAELLA 2010",
+      "played": 5,
+      "goals": 1,
+      "penalties": 0,
+      "average": 0.2
     },
     {
       "name": "RUIZ MARTÍNEZ, JOSÉ ANTONIO",
+      "team": "C.D. MIRAGENIL F.S. CODIMAR",
+      "played": 5,
+      "goals": 1,
+      "penalties": 0,
+      "average": 0.2
+    },
+    {
+      "name": "VELASCO AGUILERA, IVAN",
       "team": "C.D. MIRAGENIL F.S. CODIMAR",
       "played": 5,
       "goals": 1,
@@ -1281,56 +1337,8 @@
       "average": 0.2
     },
     {
-      "name": "NIETO PERDIGÓN, JOSE ÁNGEL",
-      "team": "C.D. SANTAELLA 2010",
-      "played": 5,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.2
-    },
-    {
-      "name": "VELASCO AGUILERA, IVAN",
-      "team": "C.D. MIRAGENIL F.S. CODIMAR",
-      "played": 5,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.2
-    },
-    {
       "name": "LORA GOMEZ, RAFAEL",
       "team": "C.D. SANTAELLA 2010",
-      "played": 5,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.2
-    },
-    {
-      "name": "RODRIGUEZ GOMEZ, JOAQUIN",
-      "team": "C.D. SANTAELLA 2010",
-      "played": 5,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.2
-    },
-    {
-      "name": "PALOMARES CANTILLO, JOSE",
-      "team": "C.D. SANTAELLA 2010",
-      "played": 5,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.2
-    },
-    {
-      "name": "CARRILLO ORTIZ, JOSÉ LUIS",
-      "team": "C.D. BOCA F.S. PRIEGO",
-      "played": 5,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.2
-    },
-    {
-      "name": "PEREZ REYES, MARIO",
-      "team": "C.D. ARAS FUTSAL A",
       "played": 6,
       "goals": 1,
       "penalties": 0,
@@ -1353,6 +1361,14 @@
       "average": 0.1667
     },
     {
+      "name": "ROLDAN MONTES, CARLOS",
+      "team": "C.D. BOCA F.S. PRIEGO",
+      "played": 7,
+      "goals": 1,
+      "penalties": 0,
+      "average": 0.1429
+    },
+    {
       "name": "PÉREZ-ROSAS MONTES, CARLOS",
       "team": "C.D. BOCA F.S. PRIEGO",
       "played": 7,
@@ -1361,15 +1377,15 @@
       "average": 0.1429
     },
     {
-      "name": "ROLDAN MONTES, CARLOS",
-      "team": "C.D. BOCA F.S. PRIEGO",
+      "name": "PEREZ REYES, MARIO",
+      "team": "C.D. ARAS FUTSAL A",
       "played": 7,
       "goals": 1,
       "penalties": 0,
       "average": 0.1429
     }
   ],
-  "scorers_source": "https://www.rfaf.es/pnfg/NPcd/NFG_CMP_Goleadores?cod_primaria=1000120&CodJornada=8&codcompeticion=49465203&codtemporada=22&codgrupo=49465413",
+  "scorers_source": "https://www.rfaf.es/pnfg/NPcd/NFG_CMP_Goleadores?cod_primaria=1000120&CodJornada=9&codcompeticion=49465203&codtemporada=22&codgrupo=49465413",
   "roster": [
     {
       "name": "MONTILLA ALTEZ, ISMAEL",
@@ -3524,7 +3540,7 @@
   "season": "2026-2027",
   "team": "C.D. MENCIANA",
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=49465203&CodGrupo=49465413&CodTemporada=22",
-  "updated_at": "2026-12-20T06:20:00.217526+00:00",
+  "updated_at": "2026-12-20T12:29:36.797727+00:00",
   "rounds": [
     1,
     2,
@@ -3693,13 +3709,13 @@
       "date": "2026-12-20",
       "time": "10:30",
       "venue": "Lucena - PABELLON MUNICIPAL ERNESTINA MAENZA",
-      "state": "Programado",
-      "played": false,
-      "home_score": null,
-      "away_score": null,
+      "state": "Finalizado",
+      "played": true,
+      "home_score": 1,
+      "away_score": 16,
       "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=49465203&CodGrupo=49465413&CodTemporada=22&CodJornada=9",
       "date_provisional": false,
-      "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPrevio?cod_primaria=1000120&CodActa=2718924",
+      "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2718924&cod_acta=2718924",
       "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=34035605",
       "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=485016"
     },
@@ -3784,14 +3800,14 @@
     {
       "position": 1,
       "team": "C.D. MENCIANA",
-      "points": 21,
-      "played": 7,
-      "won": 7,
+      "points": 24,
+      "played": 8,
+      "won": 8,
       "drawn": 0,
       "lost": 0,
-      "gf": 59,
-      "ga": 10,
-      "gd": 49,
+      "gf": 75,
+      "ga": 11,
+      "gd": 64,
       "form": "G G G G G",
       "sanction": 0,
       "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001964732_MENCIANA_APAGA_COLOR.png"
@@ -3799,30 +3815,30 @@
     {
       "position": 2,
       "team": "C.D. ENCINAS REALES C.F.",
-      "points": 15,
-      "played": 7,
-      "won": 5,
+      "points": 18,
+      "played": 8,
+      "won": 6,
       "drawn": 0,
       "lost": 2,
-      "gf": 71,
+      "gf": 80,
       "ga": 30,
-      "gd": 41,
-      "form": "G G G P P",
+      "gd": 50,
+      "form": "G G P P G",
       "sanction": 0,
       "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001833559_ENCINAS_REALES_CF__logo_color_.png"
     },
     {
       "position": 3,
       "team": "C.D. SANTAELLA 2010",
-      "points": 15,
-      "played": 7,
-      "won": 5,
+      "points": 18,
+      "played": 8,
+      "won": 6,
       "drawn": 0,
       "lost": 2,
-      "gf": 37,
-      "ga": 26,
-      "gd": 11,
-      "form": "G G P G G",
+      "gf": 41,
+      "ga": 29,
+      "gd": 12,
+      "form": "G P G G G",
       "sanction": 0,
       "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000818866_escudo_c.d._santaella_2010__1_.jpg"
     },
@@ -3845,14 +3861,14 @@
       "position": 5,
       "team": "C.D. MIRAGENIL F.S. CODIMAR",
       "points": 6,
-      "played": 7,
+      "played": 8,
       "won": 2,
       "drawn": 0,
-      "lost": 5,
-      "gf": 27,
-      "ga": 47,
-      "gd": -20,
-      "form": "G P G P P",
+      "lost": 6,
+      "gf": 30,
+      "ga": 51,
+      "gd": -21,
+      "form": "P G P P P",
       "sanction": 0,
       "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000333205_ESCUDO_MIRAGENIL_3.jpg"
     },
@@ -3860,14 +3876,14 @@
       "position": 6,
       "team": "C.D. BOCA F.S. PRIEGO",
       "points": 4,
-      "played": 6,
+      "played": 7,
       "won": 1,
       "drawn": 1,
-      "lost": 4,
+      "lost": 5,
       "gf": 19,
-      "ga": 35,
-      "gd": -16,
-      "form": "P G E P P",
+      "ga": 44,
+      "gd": -25,
+      "form": "G E P P P",
       "sanction": 0,
       "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000225701_Escudo_Boca_blanco_Linea.jpg"
     },
@@ -3875,19 +3891,19 @@
       "position": 7,
       "team": "C.D. ARAS FUTSAL \"A\"",
       "points": 0,
-      "played": 7,
+      "played": 8,
       "won": 0,
       "drawn": 0,
-      "lost": 7,
-      "gf": 8,
-      "ga": 86,
-      "gd": -78,
+      "lost": 8,
+      "gf": 9,
+      "ga": 102,
+      "gd": -93,
       "form": "P P P P P",
       "sanction": 0,
       "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001351560_WhatsApp_Image_2023_08_11_at_18.10.09.jpeg"
     }
   ],
-  "standings_source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codjornada=8&codcompeticion=49465203&codgrupo=49465413&codjornada=8",
+  "standings_source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codjornada=9&codcompeticion=49465203&codgrupo=49465413&codjornada=9",
   "crest_assets": {
     "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001375486_Escudo_Olimpic.jpg": "crests/4cdb340d8ddf6745.jpg",
     "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001011207_LOGO_CD_BENALUP.jpg": "crests/7a50172f407cf933.jpg",
@@ -3937,7 +3953,7 @@
     }
   ],
   "staff_source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=485016",
-  "staff_updated_at": "2026-12-20T06:20:01.166029+00:00",
+  "staff_updated_at": "2026-12-20T12:29:37.771713+00:00",
   "staff_status": "verified",
   "details_status": "verified"
 }
