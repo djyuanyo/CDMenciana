@@ -26,7 +26,7 @@
         ],
         [
           "",
-          "1 - 10",
+          "2 - 14",
           ""
         ]
       ]
@@ -62,6 +62,79 @@
     {
       "kind": "text",
       "text": "Goles"
+    },
+    {
+      "kind": "table",
+      "rows": [
+        [
+          "Gol · 0 - 1",
+          "(1') BRAVO LOPEZ, YAGO"
+        ],
+        [
+          "Gol · 0 - 2",
+          "(2') BRAVO LOPEZ, YAGO"
+        ],
+        [
+          "Gol · 1 - 2",
+          "(6') CABALLERO MOLINA, JAVIER"
+        ],
+        [
+          "Gol · 1 - 3",
+          "(8') BONILLA FERNANDEZ, ALVARO"
+        ],
+        [
+          "Gol · 1 - 4",
+          "(12') BRAVO LOPEZ, YAGO"
+        ],
+        [
+          "Gol · 1 - 5",
+          "(12') JIMENEZ CORDOBA, ANGELA"
+        ],
+        [
+          "Gol · 1 - 6",
+          "(14') CAMACHO JIMENEZ, ALVARO"
+        ],
+        [
+          "Gol · 1 - 7",
+          "(15') ALMANSA POLO, ALEJANDRO"
+        ],
+        [
+          "Gol · 1 - 8",
+          "(17') NAVARRO ORTIZ, JAVIER"
+        ],
+        [
+          "Gol · 1 - 9",
+          "(18') ALMANSA POLO, ALEJANDRO"
+        ],
+        [
+          "Gol · 1 - 10",
+          "(19') BRAVO LOPEZ, YAGO"
+        ],
+        [
+          "Gol · 1 - 11",
+          "(32') JIMENEZ LAMA, ADRIAN"
+        ],
+        [
+          "Gol · 2 - 11",
+          "(35') MONTES MARTIN, ALEJANDRO"
+        ],
+        [
+          "Gol · 2 - 12",
+          "(37') ALMANSA POLO, ALEJANDRO"
+        ],
+        [
+          "Gol · 2 - 13",
+          "(37') NAVARRO ORTIZ, JAVIER"
+        ],
+        [
+          "Gol · 2 - 14",
+          "(39') CAMACHO JIMENEZ, ALVARO"
+        ]
+      ]
+    },
+    {
+      "kind": "text",
+      "text": "Gol G. Penalti G. Propia Puerta"
     },
     {
       "kind": "table",
@@ -429,6 +502,5 @@
   ],
   "id": "2745988",
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2745988",
-  "updated_at": "2026-12-20T12:30:22.716664+00:00",
-  "preview": true
+  "updated_at": "2026-12-20T14:55:19.401369+00:00"
 }
