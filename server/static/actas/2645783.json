@@ -873,19 +873,19 @@
           "rows": [
             [
               "Convocados",
-              "15"
+              "8"
             ],
             [
               "Titular",
-              "2"
+              "0"
             ],
             [
               "Suplente",
-              "13"
+              "8"
             ],
             [
               "Jugados",
-              "13"
+              "7"
             ]
           ]
         },
@@ -919,12 +919,12 @@
             ],
             [
               "Goles por partido",
-              "0.2"
+              "0.4"
             ]
           ]
         }
       ],
-      "profile_updated_at": "2026-12-20T17:52:56.064555+00:00"
+      "profile_updated_at": "2026-11-07T01:03:43.384196+00:00"
     },
     {
       "id": "8cc1cdf5fabd50a9",
@@ -1001,19 +1001,19 @@
           "rows": [
             [
               "Convocados",
-              "15"
+              "8"
             ],
             [
               "Titular",
-              "1"
+              "0"
             ],
             [
               "Suplente",
-              "14"
+              "8"
             ],
             [
               "Jugados",
-              "13"
+              "7"
             ]
           ]
         },
@@ -1043,16 +1043,16 @@
           "rows": [
             [
               "Total",
-              "1"
+              "0"
             ],
             [
               "Goles por partido",
-              "0.1"
+              "0.0"
             ]
           ]
         }
       ],
-      "profile_updated_at": "2026-12-20T17:52:57.037917+00:00"
+      "profile_updated_at": "2026-11-07T01:03:45.377086+00:00"
     },
     {
       "id": "e79458de3414b8e3",
@@ -1065,7 +1065,7 @@
           "rows": [
             [
               "Convocados",
-              "14"
+              "8"
             ],
             [
               "Titular",
@@ -1073,11 +1073,11 @@
             ],
             [
               "Suplente",
-              "14"
+              "8"
             ],
             [
               "Jugados",
-              "12"
+              "7"
             ]
           ]
         },
@@ -1086,11 +1086,11 @@
           "rows": [
             [
               "Total",
-              "4"
+              "1"
             ],
             [
               "Tarjeta amarilla",
-              "3"
+              "1"
             ],
             [
               "Doble tarjeta amarilla",
@@ -1098,7 +1098,7 @@
             ],
             [
               "Tarjeta roja",
-              "1"
+              "0"
             ]
           ]
         },
@@ -1107,7 +1107,7 @@
           "rows": [
             [
               "Total",
-              "2"
+              "1"
             ],
             [
               "Goles por partido",
@@ -1116,7 +1116,7 @@
           ]
         }
       ],
-      "profile_updated_at": "2026-12-20T17:52:48.510983+00:00"
+      "profile_updated_at": "2026-11-07T01:03:46.385370+00:00"
     },
     {
       "id": "811ab860f6f46489",
@@ -1257,7 +1257,7 @@
         "goals": 3,
         "starts": 11,
         "called": 14,
-        "played": 13,
+        "played": 14,
         "team": "CIRCULO MERCANTIL E INDUSTRIAL",
         "source": "actas oficiales RFAF"
       }
