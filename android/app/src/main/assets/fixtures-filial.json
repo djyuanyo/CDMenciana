@@ -713,13 +713,13 @@
       "date": "2026-12-22",
       "time": "22:15",
       "venue": "Puente Genil - NORTE QUINI32 (PABELLON)",
-      "state": "Programado",
-      "played": false,
-      "home_score": null,
-      "away_score": null,
+      "state": "Finalizado",
+      "played": true,
+      "home_score": 11,
+      "away_score": 2,
       "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=49113015&CodGrupo=49113036&CodTemporada=22&CodJornada=9",
       "date_provisional": false,
-      "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPrevio?cod_primaria=1000120&CodActa=2718149",
+      "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2718149&cod_acta=2718149",
       "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=484315",
       "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=48774334"
     },
@@ -1121,10 +1121,10 @@
     {
       "name": "SANTAELLA GOMEZ, JOSE ANTONIO",
       "team": "C.D. MIRAGENIL F.S. NOLITO'S",
-      "played": 7,
-      "goals": 7,
+      "played": 8,
+      "goals": 9,
       "penalties": 0,
-      "average": 1.0
+      "average": 1.125
     },
     {
       "name": "CASTRO VERA, MANUEL",
@@ -1143,28 +1143,20 @@
       "average": 0.875
     },
     {
+      "name": "LEON ALCAIDE, CRISTIAN",
+      "team": "C.D. MIRAGENIL F.S. NOLITO'S",
+      "played": 8,
+      "goals": 7,
+      "penalties": 0,
+      "average": 0.875
+    },
+    {
       "name": "CASTILLO RAMIREZ, VICTOR MANUEL",
       "team": "C.D. EGA FUTSAL",
       "played": 5,
       "goals": 6,
       "penalties": 0,
       "average": 1.2
-    },
-    {
-      "name": "LEON ALCAIDE, CRISTIAN",
-      "team": "C.D. MIRAGENIL F.S. NOLITO'S",
-      "played": 7,
-      "goals": 6,
-      "penalties": 0,
-      "average": 0.8571
-    },
-    {
-      "name": "RUIZ MARMOL, JUAN MANUEL",
-      "team": "C.D. ASOC. JUVENIL PALENCIANA",
-      "played": 8,
-      "goals": 6,
-      "penalties": 0,
-      "average": 0.75
     },
     {
       "name": "CABRERA ROLDAN, RAFAEL",
@@ -1183,8 +1175,16 @@
       "average": 0.75
     },
     {
-      "name": "HURTADO MOLINA, CRISTOBAL",
+      "name": "RUIZ MARMOL, JUAN MANUEL",
       "team": "C.D. ASOC. JUVENIL PALENCIANA",
+      "played": 8,
+      "goals": 6,
+      "penalties": 0,
+      "average": 0.75
+    },
+    {
+      "name": "LOPEZ CHAVARINO, SERGIO",
+      "team": "C.D. CARCABUEY",
       "played": 9,
       "goals": 6,
       "penalties": 0,
@@ -1199,8 +1199,8 @@
       "average": 0.6667
     },
     {
-      "name": "LOPEZ CHAVARINO, SERGIO",
-      "team": "C.D. CARCABUEY",
+      "name": "HURTADO MOLINA, CRISTOBAL",
+      "team": "C.D. ASOC. JUVENIL PALENCIANA",
       "played": 9,
       "goals": 6,
       "penalties": 0,
@@ -1239,12 +1239,12 @@
       "average": 0.625
     },
     {
-      "name": "MARTÍN BORREGO, SAMUEL",
-      "team": "C.D. ASOC. JUVENIL PALENCIANA",
-      "played": 9,
+      "name": "MILLAN MUÑOZ, ALEJANDRO",
+      "team": "C.D. MIRAGENIL F.S. NOLITO'S",
+      "played": 8,
       "goals": 5,
       "penalties": 0,
-      "average": 0.5556
+      "average": 0.625
     },
     {
       "name": "LEON ORTIZ, RAUL",
@@ -1263,6 +1263,22 @@
       "average": 0.5556
     },
     {
+      "name": "MARTÍN BORREGO, SAMUEL",
+      "team": "C.D. ASOC. JUVENIL PALENCIANA",
+      "played": 9,
+      "goals": 5,
+      "penalties": 0,
+      "average": 0.5556
+    },
+    {
+      "name": "MEMBIELA GARCIA, JORGE",
+      "team": "C.D. MIRAGENIL F.S. NOLITO'S",
+      "played": 4,
+      "goals": 4,
+      "penalties": 0,
+      "average": 1.0
+    },
+    {
       "name": "AGUNDO MEJIAS, DAVID",
       "team": "C.D. EGA FUTSAL",
       "played": 7,
@@ -1273,18 +1289,10 @@
     {
       "name": "TORREBLANCA SOLIS, CRISTIAN",
       "team": "C.D. MONTILLA FUTSAL",
-      "played": 3,
+      "played": 4,
       "goals": 3,
       "penalties": 0,
-      "average": 1.0
-    },
-    {
-      "name": "VELASCO AGUILAR, MANUEL JESUS",
-      "team": "C.D. ASOC. JUVENIL PALENCIANA",
-      "played": 5,
-      "goals": 3,
-      "penalties": 0,
-      "average": 0.6
+      "average": 0.75
     },
     {
       "name": "SANCHEZ CASTRO, DANIEL",
@@ -1295,8 +1303,16 @@
       "average": 0.6
     },
     {
-      "name": "MILLAN MUÑOZ, ALEJANDRO",
-      "team": "C.D. MIRAGENIL F.S. NOLITO'S",
+      "name": "VELASCO AGUILAR, MANUEL JESUS",
+      "team": "C.D. ASOC. JUVENIL PALENCIANA",
+      "played": 5,
+      "goals": 3,
+      "penalties": 0,
+      "average": 0.6
+    },
+    {
+      "name": "JIMENEZ POLO, RAFAEL",
+      "team": "C.D. FUTBOL SALA LUQUE",
       "played": 7,
       "goals": 3,
       "penalties": 0,
@@ -1311,8 +1327,8 @@
       "average": 0.4286
     },
     {
-      "name": "JIMENEZ POLO, RAFAEL",
-      "team": "C.D. FUTBOL SALA LUQUE",
+      "name": "CASADO RUZ, RAFAEL",
+      "team": "C.D. MONTILLA FUTSAL",
       "played": 7,
       "goals": 3,
       "penalties": 0,
@@ -1335,8 +1351,8 @@
       "average": 0.6667
     },
     {
-      "name": "ARCE CID, CARLOS",
-      "team": "C.D. MONTILLA FUTSAL",
+      "name": "CASTILLA TRUJILLO, JUAN CARLOS",
+      "team": "C.D. MIRAGENIL F.S. NOLITO'S",
       "played": 4,
       "goals": 2,
       "penalties": 0,
@@ -1345,6 +1361,14 @@
     {
       "name": "SOTO CORTES, RAMON",
       "team": "C.D. MIRAGENIL F.S. NOLITO'S",
+      "played": 4,
+      "goals": 2,
+      "penalties": 0,
+      "average": 0.5
+    },
+    {
+      "name": "ARCE CID, CARLOS",
+      "team": "C.D. MONTILLA FUTSAL",
       "played": 4,
       "goals": 2,
       "penalties": 0,
@@ -1361,22 +1385,6 @@
     {
       "name": "CORNEJO JIMENEZ, PABLO JESUS",
       "team": "C.D. MIRAGENIL F.S. NOLITO'S",
-      "played": 4,
-      "goals": 2,
-      "penalties": 0,
-      "average": 0.5
-    },
-    {
-      "name": "GAMIZ FERNANDEZ, FRANCISCO",
-      "team": "C.D. EGA FUTSAL",
-      "played": 5,
-      "goals": 2,
-      "penalties": 0,
-      "average": 0.4
-    },
-    {
-      "name": "CONTRERAS GOMEZ, DAVID",
-      "team": "C.D. APAGA Y VAMONOS",
       "played": 5,
       "goals": 2,
       "penalties": 0,
@@ -1391,6 +1399,30 @@
       "average": 0.4
     },
     {
+      "name": "CONTRERAS GOMEZ, DAVID",
+      "team": "C.D. APAGA Y VAMONOS",
+      "played": 5,
+      "goals": 2,
+      "penalties": 0,
+      "average": 0.4
+    },
+    {
+      "name": "LOPEZ PINTOR, CRISTIAN",
+      "team": "C.D. MONTILLA FUTSAL",
+      "played": 5,
+      "goals": 2,
+      "penalties": 0,
+      "average": 0.4
+    },
+    {
+      "name": "GAMIZ FERNANDEZ, FRANCISCO",
+      "team": "C.D. EGA FUTSAL",
+      "played": 5,
+      "goals": 2,
+      "penalties": 0,
+      "average": 0.4
+    },
+    {
       "name": "QUERO LUQUE, RUBEN",
       "team": "C.D. MIRAGENIL F.S. NOLITO'S",
       "played": 6,
@@ -1399,8 +1431,8 @@
       "average": 0.3333
     },
     {
-      "name": "CASADO RUZ, RAFAEL",
-      "team": "C.D. MONTILLA FUTSAL",
+      "name": "DOMINGUEZ POYATO, FRANCISCO MANUEL",
+      "team": "C.D. MIRAGENIL F.S. NOLITO'S",
       "played": 6,
       "goals": 2,
       "penalties": 0,
@@ -1409,10 +1441,10 @@
     {
       "name": "PULIDO CUENCA, MARIO",
       "team": "C.D. MONTILLA FUTSAL",
-      "played": 6,
+      "played": 7,
       "goals": 2,
       "penalties": 0,
-      "average": 0.3333
+      "average": 0.2857
     },
     {
       "name": "PULIDO MORAL, JOSÉ MARÍA",
@@ -1421,6 +1453,14 @@
       "goals": 2,
       "penalties": 0,
       "average": 0.2857
+    },
+    {
+      "name": "BAENA PEREZ, SAMUEL",
+      "team": "C.D. MIRAGENIL F.S. NOLITO'S",
+      "played": 8,
+      "goals": 2,
+      "penalties": 0,
+      "average": 0.25
     },
     {
       "name": "LARA GARCIA, JUAN FRANCISCO",
@@ -1455,16 +1495,16 @@
       "average": 0.25
     },
     {
-      "name": "BARBA VALVERDE, DIEGO",
-      "team": "C.D. APAGA Y VAMONOS",
+      "name": "LARA SEVILLA, JOSE DAVID",
+      "team": "C.D. VILLA DE BENAMEJI",
       "played": 9,
       "goals": 2,
       "penalties": 0,
       "average": 0.2222
     },
     {
-      "name": "LARA SEVILLA, JOSE DAVID",
-      "team": "C.D. VILLA DE BENAMEJI",
+      "name": "BARBA VALVERDE, DIEGO",
+      "team": "C.D. APAGA Y VAMONOS",
       "played": 9,
       "goals": 2,
       "penalties": 0,
@@ -1479,14 +1519,6 @@
       "average": 0.2222
     },
     {
-      "name": "LEON PEREZ, RUBEN",
-      "team": "C.D. FUTBOL SALA LUQUE",
-      "played": 2,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.5
-    },
-    {
       "name": "ACERO FLORES, ADRIAN",
       "team": "C.D. VILLA DE BENAMEJI",
       "played": 2,
@@ -1495,7 +1527,15 @@
       "average": 0.5
     },
     {
-      "name": "BERDUN SALERNO, RAFAEL",
+      "name": "LEON PEREZ, RUBEN",
+      "team": "C.D. FUTBOL SALA LUQUE",
+      "played": 2,
+      "goals": 1,
+      "penalties": 0,
+      "average": 0.5
+    },
+    {
+      "name": "OSUNA PRIETO, ISMAEL",
       "team": "C.D. VILLA DE BENAMEJI",
       "played": 3,
       "goals": 1,
@@ -1503,8 +1543,8 @@
       "average": 0.3333
     },
     {
-      "name": "MEMBIELA GARCIA, JORGE",
-      "team": "C.D. MIRAGENIL F.S. NOLITO'S",
+      "name": "BERDUN SALERNO, RAFAEL",
+      "team": "C.D. VILLA DE BENAMEJI",
       "played": 3,
       "goals": 1,
       "penalties": 0,
@@ -1527,31 +1567,7 @@
       "average": 0.3333
     },
     {
-      "name": "CASTILLA TRUJILLO, JUAN CARLOS",
-      "team": "C.D. MIRAGENIL F.S. NOLITO'S",
-      "played": 3,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.3333
-    },
-    {
-      "name": "OSUNA PRIETO, ISMAEL",
-      "team": "C.D. VILLA DE BENAMEJI",
-      "played": 3,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.3333
-    },
-    {
       "name": "MORALES MUÑOZ, JUAN CARLOS",
-      "team": "C.D. EGA FUTSAL",
-      "played": 4,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.25
-    },
-    {
-      "name": "LUQUE JIMENEZ, JACOB LUIS",
       "team": "C.D. EGA FUTSAL",
       "played": 4,
       "goals": 1,
@@ -1567,20 +1583,12 @@
       "average": 0.25
     },
     {
-      "name": "LOPEZ PINTOR, CRISTIAN",
-      "team": "C.D. MONTILLA FUTSAL",
+      "name": "LUQUE JIMENEZ, JACOB LUIS",
+      "team": "C.D. EGA FUTSAL",
       "played": 4,
       "goals": 1,
       "penalties": 0,
       "average": 0.25
-    },
-    {
-      "name": "DOMINGUEZ POYATO, FRANCISCO MANUEL",
-      "team": "C.D. MIRAGENIL F.S. NOLITO'S",
-      "played": 5,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.2
     },
     {
       "name": "BONILLA BONILLA, RAFAEL",
@@ -1591,6 +1599,14 @@
       "average": 0.2
     },
     {
+      "name": "GOMEZ CUBERO, DANIEL",
+      "team": "C.D. APAGA Y VAMONOS",
+      "played": 6,
+      "goals": 1,
+      "penalties": 0,
+      "average": 0.1667
+    },
+    {
       "name": "CUMPLIDO MESA, MIGUEL",
       "team": "C.D. EGA FUTSAL",
       "played": 6,
@@ -1599,7 +1615,7 @@
       "average": 0.1667
     },
     {
-      "name": "GOMEZ CUBERO, DANIEL",
+      "name": "PRIEGO LUNA, IVAN",
       "team": "C.D. APAGA Y VAMONOS",
       "played": 6,
       "goals": 1,
@@ -1615,28 +1631,12 @@
       "average": 0.1667
     },
     {
-      "name": "PRIEGO LUNA, IVAN",
-      "team": "C.D. APAGA Y VAMONOS",
-      "played": 6,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.1667
-    },
-    {
       "name": "ESQUIVEL FERNANDEZ, MARCELO",
       "team": "C.D. MONTILLA FUTSAL",
-      "played": 7,
+      "played": 8,
       "goals": 1,
       "penalties": 0,
-      "average": 0.1429
-    },
-    {
-      "name": "BAENA PEREZ, SAMUEL",
-      "team": "C.D. MIRAGENIL F.S. NOLITO'S",
-      "played": 7,
-      "goals": 1,
-      "penalties": 0,
-      "average": 0.1429
+      "average": 0.125
     },
     {
       "name": "GALISTEO ARREBOLA, ANTONIO",
@@ -1655,8 +1655,8 @@
       "average": 0.1111
     },
     {
-      "name": "RAMIREZ REINA, JOSE",
-      "team": "C.D. ASOC. JUVENIL PALENCIANA",
+      "name": "CABEZAS CORDOBA, RAUL",
+      "team": "C.D. APAGA Y VAMONOS",
       "played": 9,
       "goals": 1,
       "penalties": 0,
@@ -1687,8 +1687,8 @@
       "average": 0.1111
     },
     {
-      "name": "CABEZAS CORDOBA, RAUL",
-      "team": "C.D. APAGA Y VAMONOS",
+      "name": "RAMIREZ REINA, JOSE",
+      "team": "C.D. ASOC. JUVENIL PALENCIANA",
       "played": 9,
       "goals": 1,
       "penalties": 0,
@@ -3014,7 +3014,7 @@
   "season": "2026-2027",
   "team": "C.D. APAGA Y VAMONOS",
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=49113015&CodGrupo=49113036&CodTemporada=22",
-  "updated_at": "2026-12-22T15:01:14.376577+00:00",
+  "updated_at": "2026-12-22T23:25:07.589558+00:00",
   "rounds": [
     1,
     2,
@@ -3343,6 +3343,21 @@
     },
     {
       "position": 3,
+      "team": "C.D. MIRAGENIL F.S. NOLITO'S",
+      "points": 15,
+      "played": 9,
+      "won": 5,
+      "drawn": 0,
+      "lost": 4,
+      "gf": 45,
+      "ga": 35,
+      "gd": 10,
+      "form": "G P P P G",
+      "sanction": 0,
+      "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000333205_ESCUDO_MIRAGENIL_3.jpg"
+    },
+    {
+      "position": 4,
       "team": "C.D. ASOC. JUVENIL PALENCIANA",
       "points": 14,
       "played": 9,
@@ -3357,7 +3372,7 @@
       "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0002311673_img.png"
     },
     {
-      "position": 4,
+      "position": 5,
       "team": "C.D. FUTBOL SALA LUQUE",
       "points": 13,
       "played": 9,
@@ -3370,21 +3385,6 @@
       "form": "E E G G E",
       "sanction": 0,
       "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001362321_Escudo_C.D._F_tbol_Sala_Luque.jpg"
-    },
-    {
-      "position": 5,
-      "team": "C.D. MIRAGENIL F.S. NOLITO'S",
-      "points": 12,
-      "played": 8,
-      "won": 4,
-      "drawn": 0,
-      "lost": 4,
-      "gf": 34,
-      "ga": 33,
-      "gd": 1,
-      "form": "P G P P P",
-      "sanction": 0,
-      "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000333205_ESCUDO_MIRAGENIL_3.jpg"
     },
     {
       "position": 6,
@@ -3420,13 +3420,13 @@
       "position": 8,
       "team": "C.D. MONTILLA FUTSAL",
       "points": 0,
-      "played": 7,
+      "played": 8,
       "won": 0,
       "drawn": 0,
-      "lost": 7,
-      "gf": 12,
-      "ga": 43,
-      "gd": -31,
+      "lost": 8,
+      "gf": 14,
+      "ga": 54,
+      "gd": -40,
       "form": "P P P P P",
       "sanction": 0,
       "crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0002252458_IMG_1343__1_.jpg"
@@ -3476,7 +3476,7 @@
     }
   ],
   "staff_source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=48536795",
-  "staff_updated_at": "2026-12-22T15:01:15.061329+00:00",
+  "staff_updated_at": "2026-12-22T23:25:08.557879+00:00",
   "staff_status": "verified",
   "details_status": "verified"
 }
