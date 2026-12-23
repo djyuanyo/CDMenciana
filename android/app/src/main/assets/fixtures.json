@@ -2305,27 +2305,7 @@
       "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=1009518"
     },
     {
-      "id": "48466109-15",
-      "round": 15,
-      "home": "C.D. APAGA Y VAMONOS RAVI OBRAS & SERVICIOS",
-      "away": "C.D. DEPORTE Y OCIO (ADYO)",
-      "home_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000296951_Escudo_oficial_Apaga_y_Vamonos.JPG",
-      "away_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0002205899_logo_ADYO_512x512.jpg",
-      "date": "2026-12-19",
-      "time": "18:30",
-      "venue": "Doña Mencia - PMD ALCALDE JULIO PRIEGO (PABELLON)",
-      "state": "Programado",
-      "played": false,
-      "home_score": null,
-      "away_score": null,
-      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=48466108&CodGrupo=48466109&CodTemporada=22&CodJornada=15",
-      "date_provisional": false,
-      "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=2137495",
-      "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=5907625",
-      "acta_url": ""
-    },
-    {
-      "id": "48466109-15-5",
+      "id": "48466109-15-4",
       "round": 15,
       "home": "C.D. SANTAELLA 2010",
       "away": "C.D. ALCALA DE GUADAIRA F.S.",
@@ -2345,7 +2325,7 @@
       "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=187515"
     },
     {
-      "id": "48466109-15-6",
+      "id": "48466109-15-5",
       "round": 15,
       "home": "CIRCULO MERCANTIL E INDUSTRIAL",
       "away": "C.D. ISLEÑO SAN FERNANDO F.S.",
@@ -2365,7 +2345,7 @@
       "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=2065721"
     },
     {
-      "id": "48466109-15-7",
+      "id": "48466109-15-6",
       "round": 15,
       "home": "HAMAR CLUB DEPORTIVO GSPORT CIUDAD INMOBILIARIA",
       "away": "C.D. DECORSENECA",
@@ -2385,7 +2365,7 @@
       "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=20710155"
     },
     {
-      "id": "48466109-15-8",
+      "id": "48466109-15-7",
       "round": 15,
       "home": "C.D. CÓRDOBA FUTSAL PATRIMONIO",
       "away": "C.D. VILLALBA F.S.",
@@ -2403,6 +2383,26 @@
       "acta_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2645879&cod_acta=2645879",
       "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=12931043",
       "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=625715"
+    },
+    {
+      "id": "48466109-15",
+      "round": 15,
+      "home": "C.D. APAGA Y VAMONOS RAVI OBRAS & SERVICIOS",
+      "away": "C.D. DEPORTE Y OCIO (ADYO)",
+      "home_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000296951_Escudo_oficial_Apaga_y_Vamonos.JPG",
+      "away_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0002205899_logo_ADYO_512x512.jpg",
+      "date": "2027-01-04",
+      "time": "21:00",
+      "venue": "Doña Mencia - PMD ALCALDE JULIO PRIEGO (PABELLON)",
+      "state": "Programado",
+      "played": false,
+      "home_score": null,
+      "away_score": null,
+      "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=48466108&CodGrupo=48466109&CodTemporada=22&CodJornada=15",
+      "date_provisional": false,
+      "home_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=2137495",
+      "away_team_url": "https://www.rfaf.es/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=5907625",
+      "acta_url": ""
     },
     {
       "id": "48466109-16",
@@ -7924,7 +7924,7 @@
   "season": "2026-2027",
   "team": "C.D. APAGA Y VAMONOS RAVI OBRAS & SERVICIOS",
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=48466108&CodGrupo=48466109&CodTemporada=22",
-  "updated_at": "2026-12-22T15:01:07.140791+00:00",
+  "updated_at": "2026-12-23T10:49:08.815914+00:00",
   "rounds": [
     1,
     2,
@@ -8246,8 +8246,8 @@
       "away": "C.D. DEPORTE Y OCIO (ADYO)",
       "home_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000296951_Escudo_oficial_Apaga_y_Vamonos.JPG",
       "away_crest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0002205899_logo_ADYO_512x512.jpg",
-      "date": "2026-12-19",
-      "time": "18:30",
+      "date": "2027-01-04",
+      "time": "21:00",
       "venue": "Doña Mencia - PMD ALCALDE JULIO PRIEGO (PABELLON)",
       "state": "Programado",
       "played": false,
@@ -8869,7 +8869,7 @@
     }
   ],
   "staff_source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=2137495",
-  "staff_updated_at": "2026-12-22T15:01:08.247265+00:00",
+  "staff_updated_at": "2026-12-23T10:49:09.933249+00:00",
   "staff_status": "verified",
   "details_status": "verified"
 }
