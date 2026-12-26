@@ -2604,8 +2604,7 @@
         "played": 6,
         "team": "C.D. MENCIANA",
         "source": "actas oficiales RFAF"
-      },
-      "stats_round": 9
+      }
     },
     {
       "name": "MAIRELES RAMÍREZ, MANUEL",
@@ -2681,8 +2680,7 @@
         "played": null,
         "team": "C.D. BOCA F.S. PRIEGO",
         "source": "actas oficiales RFAF"
-      },
-      "stats_round": 9
+      }
     },
     {
       "name": "VERA TORRES, RAFAEL",
@@ -2758,8 +2756,7 @@
         "played": 8,
         "team": "C.D. MENCIANA",
         "source": "actas oficiales RFAF"
-      },
-      "stats_round": 9
+      }
     },
     {
       "name": "DELGADO ROMÁN, HUGO",
@@ -2835,8 +2832,7 @@
         "played": null,
         "team": "C.D. MENCIANA",
         "source": "actas oficiales RFAF"
-      },
-      "stats_round": 9
+      }
     },
     {
       "name": "MORENO JIMENEZ, DANIEL",
@@ -2912,8 +2908,7 @@
         "played": 3,
         "team": "C.D. MENCIANA",
         "source": "actas oficiales RFAF"
-      },
-      "stats_round": 9
+      }
     },
     {
       "name": "GOMEZ CUBERO, PABLO",
@@ -2989,8 +2984,7 @@
         "played": null,
         "team": "C.D. MENCIANA",
         "source": "actas oficiales RFAF"
-      },
-      "stats_round": 9
+      }
     },
     {
       "name": "JIMENEZ POYATO, JOSE ANTONIO",
@@ -3066,8 +3060,7 @@
         "played": 6,
         "team": "C.D. MENCIANA",
         "source": "actas oficiales RFAF"
-      },
-      "stats_round": 9
+      }
     },
     {
       "name": "RAMÍREZ PÉREZ, DIEGO",
@@ -3143,8 +3136,7 @@
         "played": null,
         "team": "C.D. BOCA F.S. PRIEGO",
         "source": "actas oficiales RFAF"
-      },
-      "stats_round": 9
+      }
     },
     {
       "name": "MONTES MESA, ALVARO",
@@ -3220,8 +3212,7 @@
         "played": 6,
         "team": "C.D. MENCIANA",
         "source": "actas oficiales RFAF"
-      },
-      "stats_round": 9
+      }
     },
     {
       "name": "ÉCIJA BUJALANCE, SERGIO",
@@ -3297,8 +3288,7 @@
         "played": null,
         "team": "C.D. MENCIANA",
         "source": "actas oficiales RFAF"
-      },
-      "stats_round": 9
+      }
     },
     {
       "name": "ABOUELALAM EL BARHMI, ADAM",
@@ -3374,8 +3364,7 @@
         "played": 6,
         "team": "C.D. MENCIANA",
         "source": "actas oficiales RFAF"
-      },
-      "stats_round": 9
+      }
     },
     {
       "name": "TORO BRIONES, DANIEL",
@@ -3451,8 +3440,7 @@
         "played": null,
         "team": "C.D. MENCIANA",
         "source": "actas oficiales RFAF"
-      },
-      "stats_round": 9
+      }
     },
     {
       "name": "GARCÍA PÉREZ, ADRIÁN",
@@ -3528,8 +3516,7 @@
         "played": null,
         "team": "C.D. BOCA F.S. PRIEGO",
         "source": "actas oficiales RFAF"
-      },
-      "stats_round": 9
+      }
     }
   ],
   "roster_source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=485016",
@@ -3556,7 +3543,7 @@
   "season": "2026-2027",
   "team": "C.D. MENCIANA",
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=49465203&CodGrupo=49465413&CodTemporada=22",
-  "updated_at": "2026-12-26T03:00:49.266028+00:00",
+  "updated_at": "2026-12-26T16:25:30.895022+00:00",
   "rounds": [
     1,
     2,
@@ -3947,7 +3934,7 @@
     "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0002252458_IMG_1343__1_.jpg": "crests/b35298dc2599e534.jpg"
   },
   "roster_status": "verified",
-  "roster_updated_at": "2026-12-26T10:01:35.119721+00:00",
+  "roster_updated_at": "2026-12-26T16:34:59.613267+00:00",
   "stats_updated_at": "2026-12-26T10:01:35.119721+00:00",
   "staff": [
     {
@@ -3970,7 +3957,7 @@
     }
   ],
   "staff_source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=485016",
-  "staff_updated_at": "2026-12-26T03:00:50.172017+00:00",
+  "staff_updated_at": "2026-12-26T16:25:31.967645+00:00",
   "staff_status": "verified",
   "details_status": "verified"
 }
